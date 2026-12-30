@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOT-23-3"
+		(property "Footprint" "digikey-footprints:TO-92-3_Formed_Leads"
 			(at 6.7564 9.6012 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -163,7 +163,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -199,7 +199,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -239,7 +239,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:SOT-23-3"
 			(at 7.62 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -388,7 +388,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -406,7 +406,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)

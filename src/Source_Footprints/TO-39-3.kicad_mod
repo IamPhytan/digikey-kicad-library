@@ -50,8 +50,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -4.4 3.725)
-		(end -3.725 4.4)
+		(start -4.4 -3.725)
+		(end -3.725 -4.4)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -60,9 +60,9 @@
 		(uuid "1a826cb6-b5c8-45f9-86af-2e99ddbdd130")
 	)
 	(fp_arc
-		(start -3.45 2.725)
-		(mid 3.105797 -3.111616)
-		(end -2.718538 3.455095)
+		(start -3.45 -2.725)
+		(mid 3.105797 3.1116)
+		(end -2.718538 -3.4551)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -71,8 +71,8 @@
 		(uuid "07bb1d10-627a-4d8b-8477-9d65ccef85d1")
 	)
 	(fp_line
-		(start -4.525 3.725)
-		(end -4.475 3.675)
+		(start -4.525 -3.725)
+		(end -4.475 -3.675)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -81,8 +81,8 @@
 		(uuid "cf6706a0-3b8a-408b-9593-101f11224624")
 	)
 	(fp_line
-		(start -4.475 3.675)
-		(end -3.575 2.775)
+		(start -4.475 -3.675)
+		(end -3.575 -2.775)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -91,8 +91,8 @@
 		(uuid "6a1211de-d598-456b-a463-ed816ee3f7e6")
 	)
 	(fp_line
-		(start -3.725 4.55)
-		(end -4.525 3.725)
+		(start -3.725 -4.55)
+		(end -4.525 -3.725)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -101,8 +101,8 @@
 		(uuid "c36a6e11-3f64-4496-86bc-ce14867423ff")
 	)
 	(fp_line
-		(start -3.675 4.5)
-		(end -3.725 4.55)
+		(start -3.675 -4.5)
+		(end -3.725 -4.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -111,8 +111,8 @@
 		(uuid "561b03ed-bc6e-4288-b896-be1af3ec1b9c")
 	)
 	(fp_line
-		(start -2.75 3.575)
-		(end -3.675 4.5)
+		(start -2.75 -3.575)
+		(end -3.675 -4.5)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -132,8 +132,8 @@
 		(uuid "03c450fb-a818-40d1-bd3c-9ed12a2b30d9")
 	)
 	(fp_line
-		(start -4.3 3.7)
-		(end -3.3 2.7)
+		(start -4.3 -3.7)
+		(end -3.3 -2.7)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -142,8 +142,8 @@
 		(uuid "03b05c56-d499-474c-8d95-98bc44ea2618")
 	)
 	(fp_line
-		(start -4 4)
-		(end -4.3 3.7)
+		(start -4 -4)
+		(end -4.3 -3.7)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -152,8 +152,8 @@
 		(uuid "5faac67d-af8d-4c12-a205-bb7724520c5f")
 	)
 	(fp_line
-		(start -4 4)
-		(end -3.7 4.3)
+		(start -4 -4)
+		(end -3.7 -4.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -162,8 +162,8 @@
 		(uuid "2274213f-1691-44d9-9087-f4fc98a5c62e")
 	)
 	(fp_line
-		(start -3.7 4.3)
-		(end -2.7 3.3)
+		(start -3.7 -4.3)
+		(end -2.7 -3.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -183,7 +183,7 @@
 		(uuid "1df1da1e-3a72-44f0-aba1-02dbc6a8dd2d")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0.075 2.425 0)
+		(at 0.075 -2.425 0)
 		(layer "F.Fab")
 		(uuid "eb5c2829-433d-4aab-8872-fba7767c65c3")
 		(effects
@@ -202,7 +202,7 @@
 		(uuid "1b16a750-9dd1-45eb-91a4-ad5392333b0c")
 	)
 	(pad "2" thru_hole circle
-		(at 0 -2.54)
+		(at 0 2.54)
 		(size 1.7 1.7)
 		(drill 0.73)
 		(layers "*.Cu" "*.Mask")
