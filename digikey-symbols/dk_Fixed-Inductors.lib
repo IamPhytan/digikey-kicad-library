@@ -40,7 +40,7 @@ ENDDEF
 DEF 82103C L 0 40 Y Y 1 F N
 F0 "L" -125 125 60 H V C C N N
 F1 "82103C" 200 -75 60 H V C C N N
-F2 "digikey-footprints:1206" 200 200 60 H I L C N N
+F2 "digikey-footprints:1210" 200 200 60 H I L C N N
 F3 "https://www.murata-ps.com/data/magnetics/kmp_8200c.pdf" 200 300 60 H I L C N N
 F4 "811-2473-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "82103C" 200 500 60 H I L CNN "MPN"

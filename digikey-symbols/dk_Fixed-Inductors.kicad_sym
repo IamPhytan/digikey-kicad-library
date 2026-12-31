@@ -389,7 +389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:1206"
+		(property "Footprint" "digikey-footprints:1210"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -72,7 +72,7 @@ ENDDEF
 DEF ~5011 U 0 40 N N 1 F N
 F0 "TP" -50 50 50 H V R C N N
 F1 "5011" 0 -100 50 H I C C N N
-F2 "digikey-footprints:Test_Point_D1.02mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:Test_Point_D1.6mm" 200 200 60 H I L C N N
 F3 "http://www.keyelco.com/product-pdf.cfm?p=1320" 200 300 60 H I L C N N
 F4 "36-5011-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "5011" 200 500 60 H I L CNN "MPN"
