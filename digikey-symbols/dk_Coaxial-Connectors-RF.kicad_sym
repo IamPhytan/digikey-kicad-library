@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "0734120114"
+	(symbol "0734120114_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -22,7 +22,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0734120114"
+		(property "Value" "0734120114_Obsolete"
 			(at 1.27 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -153,7 +153,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -176,7 +176,7 @@
 				)
 			)
 		)
-		(symbol "0734120114_0_1"
+		(symbol "0734120114_Obsolete_0_1"
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -213,7 +213,7 @@
 				)
 			)
 		)
-		(symbol "0734120114_1_1"
+		(symbol "0734120114_Obsolete_1_1"
 			(pin passive line
 				(at 0 -5.08 90)
 				(length 3.683)

@@ -2290,7 +2290,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "VEML6070"
+	(symbol "VEML6070_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2309,7 +2309,7 @@
 				)
 			)
 		)
-		(property "Value" "VEML6070"
+		(property "Value" "VEML6070_Obsolete"
 			(at 2.54 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2440,7 +2440,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2452,7 +2452,7 @@
 				(justify left)
 			)
 		)
-		(symbol "VEML6070_0_1"
+		(symbol "VEML6070_Obsolete_0_1"
 			(rectangle
 				(start -7.62 5.08)
 				(end 7.62 -5.08)
@@ -2465,7 +2465,7 @@
 				)
 			)
 		)
-		(symbol "VEML6070_1_1"
+		(symbol "VEML6070_Obsolete_1_1"
 			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)

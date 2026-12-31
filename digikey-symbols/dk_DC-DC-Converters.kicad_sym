@@ -479,7 +479,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "V7805-1000"
+	(symbol "V7805-1000_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -496,7 +496,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "V7805-1000"
+		(property "Value" "V7805-1000_Obsolete"
 			(at 1.27 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -627,7 +627,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -650,7 +650,7 @@
 				)
 			)
 		)
-		(symbol "V7805-1000_0_1"
+		(symbol "V7805-1000_Obsolete_0_1"
 			(rectangle
 				(start -6.35 5.08)
 				(end 6.35 -3.81)
@@ -663,7 +663,7 @@
 				)
 			)
 		)
-		(symbol "V7805-1000_1_1"
+		(symbol "V7805-1000_Obsolete_1_1"
 			(pin power_in line
 				(at -10.16 2.54 0)
 				(length 3.81)
@@ -721,7 +721,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "V7805-500"
+	(symbol "V7805-500_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -738,7 +738,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "V7805-500"
+		(property "Value" "V7805-500_Obsolete"
 			(at 1.27 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -869,7 +869,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -892,7 +892,7 @@
 				)
 			)
 		)
-		(symbol "V7805-500_0_1"
+		(symbol "V7805-500_Obsolete_0_1"
 			(rectangle
 				(start -6.35 5.08)
 				(end 6.35 -3.81)
@@ -905,7 +905,7 @@
 				)
 			)
 		)
-		(symbol "V7805-500_1_1"
+		(symbol "V7805-500_Obsolete_1_1"
 			(pin power_in line
 				(at -10.16 2.54 0)
 				(length 3.81)

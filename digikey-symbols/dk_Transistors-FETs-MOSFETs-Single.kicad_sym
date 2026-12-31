@@ -8279,7 +8279,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FQP30N06L"
+	(symbol "FQP30N06L_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -8299,7 +8299,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "FQP30N06L"
+		(property "Value" "FQP30N06L_Obsolete"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8429,7 +8429,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8441,7 +8441,7 @@
 				(justify left)
 			)
 		)
-		(symbol "FQP30N06L_0_1"
+		(symbol "FQP30N06L_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -8547,7 +8547,7 @@
 				)
 			)
 		)
-		(symbol "FQP30N06L_1_1"
+		(symbol "FQP30N06L_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)
@@ -10026,7 +10026,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IRLB3034PBF"
+	(symbol "IRLB3034PBF_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -10046,7 +10046,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "IRLB3034PBF"
+		(property "Value" "IRLB3034PBF_Obsolete"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10176,7 +10176,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10188,7 +10188,7 @@
 				(justify left)
 			)
 		)
-		(symbol "IRLB3034PBF_0_1"
+		(symbol "IRLB3034PBF_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -10318,7 +10318,7 @@
 				)
 			)
 		)
-		(symbol "IRLB3034PBF_1_1"
+		(symbol "IRLB3034PBF_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)
@@ -10472,7 +10472,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IRLB8721PBF"
+	(symbol "IRLB8721PBF_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -10492,7 +10492,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "IRLB8721PBF"
+		(property "Value" "IRLB8721PBF_Obsolete"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10622,7 +10622,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10634,7 +10634,7 @@
 				(justify left)
 			)
 		)
-		(symbol "IRLB8721PBF_0_1"
+		(symbol "IRLB8721PBF_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -10764,7 +10764,7 @@
 				)
 			)
 		)
-		(symbol "IRLB8721PBF_1_1"
+		(symbol "IRLB8721PBF_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)
@@ -10918,7 +10918,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IRLML2402TRPBF"
+	(symbol "IRLML2402TRPBF_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -10938,7 +10938,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "IRLML2402TRPBF"
+		(property "Value" "IRLML2402TRPBF_Obsolete"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11068,7 +11068,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11080,7 +11080,7 @@
 				(justify left)
 			)
 		)
-		(symbol "IRLML2402TRPBF_0_1"
+		(symbol "IRLML2402TRPBF_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -11186,7 +11186,7 @@
 				)
 			)
 		)
-		(symbol "IRLML2402TRPBF_1_1"
+		(symbol "IRLML2402TRPBF_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)
@@ -11340,7 +11340,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IRLML2502TRPBF"
+	(symbol "IRLML2502TRPBF_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -11359,7 +11359,7 @@
 				)
 			)
 		)
-		(property "Value" "IRLML2502TRPBF"
+		(property "Value" "IRLML2502TRPBF_Obsolete"
 			(at 3.6068 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11489,7 +11489,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11501,7 +11501,7 @@
 				(justify left)
 			)
 		)
-		(symbol "IRLML2502TRPBF_0_1"
+		(symbol "IRLML2502TRPBF_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -11607,7 +11607,7 @@
 				)
 			)
 		)
-		(symbol "IRLML2502TRPBF_1_1"
+		(symbol "IRLML2502TRPBF_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)
@@ -12183,7 +12183,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IRLML6401TRPBF"
+	(symbol "IRLML6401TRPBF_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -12203,7 +12203,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "IRLML6401TRPBF"
+		(property "Value" "IRLML6401TRPBF_Obsolete"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12333,7 +12333,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12345,7 +12345,7 @@
 				(justify left)
 			)
 		)
-		(symbol "IRLML6401TRPBF_0_1"
+		(symbol "IRLML6401TRPBF_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -12451,7 +12451,7 @@
 				)
 			)
 		)
-		(symbol "IRLML6401TRPBF_1_1"
+		(symbol "IRLML6401TRPBF_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)
@@ -12605,7 +12605,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IRLML6402TRPBF"
+	(symbol "IRLML6402TRPBF_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -12625,7 +12625,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "IRLML6402TRPBF"
+		(property "Value" "IRLML6402TRPBF_Obsolete"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12755,7 +12755,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12767,7 +12767,7 @@
 				(justify left)
 			)
 		)
-		(symbol "IRLML6402TRPBF_0_1"
+		(symbol "IRLML6402TRPBF_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -12873,7 +12873,7 @@
 				)
 			)
 		)
-		(symbol "IRLML6402TRPBF_1_1"
+		(symbol "IRLML6402TRPBF_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)

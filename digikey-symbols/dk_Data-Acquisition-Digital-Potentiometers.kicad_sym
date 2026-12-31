@@ -445,7 +445,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MCP4017T-103E_LT"
+	(symbol "MCP4017T-103E_LT_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -465,7 +465,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCP4017T-103E_LT"
+		(property "Value" "MCP4017T-103E_LT_Obsolete"
 			(at 1.27 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -596,7 +596,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -619,7 +619,7 @@
 				)
 			)
 		)
-		(symbol "MCP4017T-103E_LT_0_1"
+		(symbol "MCP4017T-103E_LT_Obsolete_0_1"
 			(rectangle
 				(start -6.35 6.35)
 				(end 6.35 -6.35)
@@ -632,7 +632,7 @@
 				)
 			)
 		)
-		(symbol "MCP4017T-103E_LT_1_1"
+		(symbol "MCP4017T-103E_LT_Obsolete_1_1"
 			(pin power_in line
 				(at 0 10.16 270)
 				(length 3.81)
@@ -744,7 +744,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MCP4018T-103E_LT"
+	(symbol "MCP4018T-103E_LT_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -764,7 +764,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCP4018T-103E_LT"
+		(property "Value" "MCP4018T-103E_LT_Obsolete"
 			(at 1.27 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -895,7 +895,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -918,7 +918,7 @@
 				)
 			)
 		)
-		(symbol "MCP4018T-103E_LT_0_1"
+		(symbol "MCP4018T-103E_LT_Obsolete_0_1"
 			(rectangle
 				(start -6.35 6.35)
 				(end 6.35 -6.35)
@@ -931,7 +931,7 @@
 				)
 			)
 		)
-		(symbol "MCP4018T-103E_LT_1_1"
+		(symbol "MCP4018T-103E_LT_Obsolete_1_1"
 			(pin power_in line
 				(at 0 10.16 270)
 				(length 3.81)

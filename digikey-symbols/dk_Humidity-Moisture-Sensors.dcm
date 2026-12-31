@@ -18,13 +18,13 @@ K 223-1595-1-ND HTU
 F https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=HPC199_6&DocType=Data+Sheet&DocLang=English
 $ENDCMP
 #
-$CMP HIH-4030-001
+$CMP HIH-4030-001_Obsolete
 D SENSOR HUMIDITY 5V ANLG 3.5% SMD
 K 480-3166-1-ND HIH-4030
 F http://sensing.honeywell.com/index.php/ci_id/51625/la_id/1/document/1/re_id/0
 $ENDCMP
 #
-$CMP HIH6130-021-001
+$CMP HIH6130-021-001_Obsolete
 D SENSOR HUMID/TEMP 5V I2C 4% SMD
 K 480-3651-1-ND HumidIcon™, HIH-6100
 F https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf

@@ -66,11 +66,11 @@ X OUT 5 300 0 150 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# IR2110PBF
+# IR2110PBF_NRND
 #
-DEF IR2110PBF U 0 20 Y Y 1 F N
+DEF IR2110PBF_NRND U 0 20 Y Y 1 F N
 F0 "U" -300 400 60 H V C C N N
-F1 "IR2110PBF" 550 -500 60 H V C C N N
+F1 "IR2110PBF_NRND" 550 -500 60 H V C C N N
 F2 "digikey-footprints:DIP-14_W3mm" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/ir2110.pdf?fileId=5546d462533600a4015355c80333167e" 200 300 60 H I L C N N
 F4 "IR2110PBF-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -81,7 +81,7 @@ F8 "https://www.infineon.com/dgdl/ir2110.pdf?fileId=5546d462533600a4015355c80333
 F9 "/product-detail/en/infineon-technologies/IR2110PBF/IR2110PBF-ND/811566" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC DRIVER HIGH/LOW SIDE 14DIP" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -250 250 250 -350 0 1 0 f
 X LO 1 400 -200 150 L 50 50 1 1 O

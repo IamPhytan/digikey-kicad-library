@@ -767,11 +767,11 @@ X S 3 0 -200 100 U 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# FQP30N06L
+# FQP30N06L_Obsolete
 #
-DEF FQP30N06L Q 0 0 Y Y 1 F N
+DEF FQP30N06L_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
-F1 "FQP30N06L" 136 0 60 V V C C N N
+F1 "FQP30N06L_Obsolete" 136 0 60 V V C C N N
 F2 "digikey-footprints:TO-220-3" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/FQP30N06L-D.pdf" 200 300 60 H I L C N N
 F4 "FQP30N06L-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -782,7 +782,7 @@ F8 "https://www.onsemi.com/pub/Collateral/FQP30N06L-D.pdf" 200 800 60 H I L CNN 
 F9 "/product-detail/en/on-semiconductor/FQP30N06L/FQP30N06L-ND/1055122" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET N-CH 60V 32A TO-220" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -931,11 +931,11 @@ X S 3 0 -200 100 U 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# IRLB3034PBF
+# IRLB3034PBF_Obsolete
 #
-DEF IRLB3034PBF Q 0 0 Y Y 1 F N
+DEF IRLB3034PBF_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
-F1 "IRLB3034PBF" 136 0 60 V V C C N N
+F1 "IRLB3034PBF_Obsolete" 136 0 60 V V C C N N
 F2 "digikey-footprints:TO-220-3" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/irlb3034pbf.pdf?fileId=5546d462533600a40153566027b22585" 200 300 60 H I L C N N
 F4 "IRLB3034PBF-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -946,7 +946,7 @@ F8 "https://www.infineon.com/dgdl/irlb3034pbf.pdf?fileId=5546d462533600a40153566
 F9 "/product-detail/en/infineon-technologies/IRLB3034PBF/IRLB3034PBF-ND/2096638" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET N-CH 40V 195A TO220AB" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -973,11 +973,11 @@ X S 3 0 -200 100 U 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# IRLB8721PBF
+# IRLB8721PBF_Obsolete
 #
-DEF IRLB8721PBF Q 0 0 Y Y 1 F N
+DEF IRLB8721PBF_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
-F1 "IRLB8721PBF" 136 0 60 V V C C N N
+F1 "IRLB8721PBF_Obsolete" 136 0 60 V V C C N N
 F2 "digikey-footprints:TO-220-3" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/irlb8721pbf.pdf?fileId=5546d462533600a40153566056732591" 200 300 60 H I L C N N
 F4 "IRLB8721PBF-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -988,7 +988,7 @@ F8 "https://www.infineon.com/dgdl/irlb8721pbf.pdf?fileId=5546d462533600a40153566
 F9 "/product-detail/en/infineon-technologies/IRLB8721PBF/IRLB8721PBF-ND/2127670" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET N-CH 30V 62A TO-220AB" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1015,11 +1015,11 @@ X S 3 0 -200 100 U 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# IRLML2402TRPBF
+# IRLML2402TRPBF_Obsolete
 #
-DEF IRLML2402TRPBF Q 0 0 Y Y 1 F N
+DEF IRLML2402TRPBF_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
-F1 "IRLML2402TRPBF" 136 0 60 V V C C N N
+F1 "IRLML2402TRPBF_Obsolete" 136 0 60 V V C C N N
 F2 "digikey-footprints:SOT-23-3" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/irlml2402pbf.pdf?fileId=5546d462533600a401535664e5ef25fa" 200 300 60 H I L C N N
 F4 "IRLML2402PBFCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1030,7 +1030,7 @@ F8 "https://www.infineon.com/dgdl/irlml2402pbf.pdf?fileId=5546d462533600a4015356
 F9 "/product-detail/en/infineon-technologies/IRLML2402TRPBF/IRLML2402PBFCT-ND/812508" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET N-CH 20V 1.2A SOT-23" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1055,11 +1055,11 @@ X D 3 0 200 100 D 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# IRLML2502TRPBF
+# IRLML2502TRPBF_Obsolete
 #
-DEF IRLML2502TRPBF Q 0 0 Y Y 1 F N
+DEF IRLML2502TRPBF_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -200 200 60 H V C C N N
-F1 "IRLML2502TRPBF" 142 0 60 V V C C N N
+F1 "IRLML2502TRPBF_Obsolete" 142 0 60 V V C C N N
 F2 "digikey-footprints:SOT-23-3" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/irlml2502pbf.pdf?fileId=5546d462533600a401535668048e2606" 200 300 60 H I L C N N
 F4 "IRLML2502TRPBFCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1070,7 +1070,7 @@ F8 "https://www.infineon.com/dgdl/irlml2502pbf.pdf?fileId=5546d462533600a4015356
 F9 "/product-detail/en/infineon-technologies/IRLML2502TRPBF/IRLML2502TRPBFCT-ND/812502" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET N-CH 20V 4.2A SOT-23" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1135,11 +1135,11 @@ X D 3 0 200 100 D 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# IRLML6401TRPBF
+# IRLML6401TRPBF_Obsolete
 #
-DEF IRLML6401TRPBF Q 0 0 Y Y 1 F N
+DEF IRLML6401TRPBF_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
-F1 "IRLML6401TRPBF" 136 0 60 V V C C N N
+F1 "IRLML6401TRPBF_Obsolete" 136 0 60 V V C C N N
 F2 "digikey-footprints:SOT-23-3" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/irlml6401pbf.pdf?fileId=5546d462533600a401535668b96d2634" 200 300 60 H I L C N N
 F4 "IRLML6401PBFCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1150,7 +1150,7 @@ F8 "https://www.infineon.com/dgdl/irlml6401pbf.pdf?fileId=5546d462533600a4015356
 F9 "/product-detail/en/infineon-technologies/IRLML6401TRPBF/IRLML6401PBFCT-ND/812509" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET P-CH 12V 4.3A SOT-23" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1175,11 +1175,11 @@ X D 3 0 200 100 D 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# IRLML6402TRPBF
+# IRLML6402TRPBF_Obsolete
 #
-DEF IRLML6402TRPBF Q 0 0 Y Y 1 F N
+DEF IRLML6402TRPBF_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
-F1 "IRLML6402TRPBF" 136 0 60 V V C C N N
+F1 "IRLML6402TRPBF_Obsolete" 136 0 60 V V C C N N
 F2 "digikey-footprints:SOT-23-3" 200 200 60 H I L C N N
 F3 "https://www.infineon.com/dgdl/irlml6402pbf.pdf?fileId=5546d462533600a401535668d5c2263c" 200 300 60 H I L C N N
 F4 "IRLML6402PBFCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1190,7 +1190,7 @@ F8 "https://www.infineon.com/dgdl/irlml6402pbf.pdf?fileId=5546d462533600a4015356
 F9 "/product-detail/en/infineon-technologies/IRLML6402TRPBF/IRLML6402PBFCT-ND/812500" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET P-CH 20V 3.7A SOT-23" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N

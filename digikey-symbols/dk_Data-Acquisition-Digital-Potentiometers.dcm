@@ -6,13 +6,13 @@ K MAX5481EUD+-ND
 F https://datasheets.maximintegrated.com/en/ds/MAX5481-MAX5484.pdf
 $ENDCMP
 #
-$CMP MCP4017T-103E_LT
+$CMP MCP4017T-103E_LT_Obsolete
 D IC DGTL POT 10KOHM 128TAP SC70-6
 K MCP4017T-103E/LTCT-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en540631
 $ENDCMP
 #
-$CMP MCP4018T-103E_LT
+$CMP MCP4018T-103E_LT_Obsolete
 D IC DGTL POT 10KOHM 128TAP SC70-6
 K MCP4018T-103E/LTCT-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en540631

@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "54602-908LF"
+	(symbol "54602-908LF_LTB"
 		(pin_names
 			(offset 1.016)
 		)
@@ -22,7 +22,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "54602-908LF"
+		(property "Value" "54602-908LF_LTB"
 			(at 1.27 -2.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -152,7 +152,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Last Time Buy"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -175,7 +175,7 @@
 				)
 			)
 		)
-		(symbol "54602-908LF_0_1"
+		(symbol "54602-908LF_LTB_0_1"
 			(rectangle
 				(start -10.795 7.62)
 				(end 13.335 -10.795)
@@ -386,7 +386,7 @@
 				)
 			)
 		)
-		(symbol "54602-908LF_1_1"
+		(symbol "54602-908LF_LTB_1_1"
 			(pin passive line
 				(at -7.62 10.16 270)
 				(length 2.54)

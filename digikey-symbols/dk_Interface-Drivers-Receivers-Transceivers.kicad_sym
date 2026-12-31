@@ -957,7 +957,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MCP2551-I_SN"
+	(symbol "MCP2551-I_SN_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -976,7 +976,7 @@
 				)
 			)
 		)
-		(property "Value" "MCP2551-I_SN"
+		(property "Value" "MCP2551-I_SN_NRND"
 			(at 2.54 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,7 +1107,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1130,7 +1130,7 @@
 				)
 			)
 		)
-		(symbol "MCP2551-I_SN_0_1"
+		(symbol "MCP2551-I_SN_NRND_0_1"
 			(rectangle
 				(start -7.62 7.62)
 				(end 7.62 -5.08)
@@ -1143,7 +1143,7 @@
 				)
 			)
 		)
-		(symbol "MCP2551-I_SN_1_1"
+		(symbol "MCP2551-I_SN_NRND_1_1"
 			(pin input line
 				(at -10.16 5.08 0)
 				(length 2.54)

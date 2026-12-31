@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "CPC1002NTR"
+	(symbol "CPC1002NTR_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -21,7 +21,7 @@
 				)
 			)
 		)
-		(property "Value" "CPC1002NTR"
+		(property "Value" "CPC1002NTR_Obsolete"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -151,7 +151,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -163,7 +163,7 @@
 				(justify left)
 			)
 		)
-		(symbol "CPC1002NTR_0_1"
+		(symbol "CPC1002NTR_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -6.35 5.08) (xy -3.175 5.08) (xy -3.175 -5.08) (xy -6.35 -5.08)
@@ -356,7 +356,7 @@
 				)
 			)
 		)
-		(symbol "CPC1002NTR_1_1"
+		(symbol "CPC1002NTR_Obsolete_1_1"
 			(pin passive line
 				(at -10.16 5.08 0)
 				(length 3.81)
@@ -432,7 +432,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CPC1017NTR"
+	(symbol "CPC1017NTR_Obsolete"
 		(pin_names
 			(offset 0)
 			(hide yes)
@@ -452,7 +452,7 @@
 				)
 			)
 		)
-		(property "Value" "CPC1017NTR"
+		(property "Value" "CPC1017NTR_Obsolete"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -582,7 +582,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -594,7 +594,7 @@
 				(justify left)
 			)
 		)
-		(symbol "CPC1017NTR_0_1"
+		(symbol "CPC1017NTR_Obsolete_0_1"
 			(rectangle
 				(start -5.715 6.985)
 				(end 5.715 -6.985)
@@ -919,7 +919,7 @@
 				)
 			)
 		)
-		(symbol "CPC1017NTR_1_1"
+		(symbol "CPC1017NTR_Obsolete_1_1"
 			(pin passive line
 				(at -10.16 5.08 0)
 				(length 3.81)

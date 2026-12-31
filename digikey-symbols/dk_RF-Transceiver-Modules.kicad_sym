@@ -4271,7 +4271,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BL600-SA"
+	(symbol "BL600-SA_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -4290,7 +4290,7 @@
 				)
 			)
 		)
-		(property "Value" "BL600-SA"
+		(property "Value" "BL600-SA_Obsolete"
 			(at 2.54 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,7 +4420,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,7 +4443,7 @@
 				)
 			)
 		)
-		(symbol "BL600-SA_0_1"
+		(symbol "BL600-SA_Obsolete_0_1"
 			(rectangle
 				(start -12.7 25.4)
 				(end 17.78 -30.48)
@@ -4456,7 +4456,7 @@
 				)
 			)
 		)
-		(symbol "BL600-SA_1_1"
+		(symbol "BL600-SA_Obsolete_1_1"
 			(pin power_in line
 				(at -7.62 -35.56 90)
 				(length 5.08)
@@ -10797,7 +10797,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CYBLE-022001-00"
+	(symbol "CYBLE-022001-00_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10817,7 +10817,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CYBLE-022001-00"
+		(property "Value" "CYBLE-022001-00_Obsolete"
 			(at 0.5842 -21.6916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10948,7 +10948,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10960,7 +10960,7 @@
 				(justify left)
 			)
 		)
-		(symbol "CYBLE-022001-00_0_1"
+		(symbol "CYBLE-022001-00_Obsolete_0_1"
 			(rectangle
 				(start -10.16 7.62)
 				(end 7.62 -20.32)
@@ -10973,7 +10973,7 @@
 				)
 			)
 		)
-		(symbol "CYBLE-022001-00_1_1"
+		(symbol "CYBLE-022001-00_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 -22.86 90)
 				(length 2.54)
@@ -21974,7 +21974,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN42-I_RM"
+	(symbol "RN42-I_RM_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -21994,7 +21994,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN42-I_RM"
+		(property "Value" "RN42-I_RM_NRND"
 			(at 3.302 -11.5062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22125,7 +22125,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22148,7 +22148,7 @@
 				)
 			)
 		)
-		(symbol "RN42-I_RM_0_1"
+		(symbol "RN42-I_RM_NRND_0_1"
 			(rectangle
 				(start -12.7 27.94)
 				(end 12.7 -10.16)
@@ -22161,7 +22161,7 @@
 				)
 			)
 		)
-		(symbol "RN42-I_RM_1_0"
+		(symbol "RN42-I_RM_NRND_1_0"
 			(pin unspecified line
 				(at -15.24 -7.62 0)
 				(length 2.54)
@@ -22181,7 +22181,7 @@
 				)
 			)
 		)
-		(symbol "RN42-I_RM_1_1"
+		(symbol "RN42-I_RM_NRND_1_1"
 			(pin power_in line
 				(at -5.08 -12.7 90)
 				(length 2.54)
@@ -22761,7 +22761,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN42HID-I_RM"
+	(symbol "RN42HID-I_RM_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -22781,7 +22781,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN42HID-I_RM"
+		(property "Value" "RN42HID-I_RM_NRND"
 			(at 3.1242 -24.3078 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22912,7 +22912,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22935,7 +22935,7 @@
 				)
 			)
 		)
-		(symbol "RN42HID-I_RM_1_0"
+		(symbol "RN42HID-I_RM_NRND_1_0"
 			(pin unspecified line
 				(at 15.24 -20.32 180)
 				(length 2.54)
@@ -22955,7 +22955,7 @@
 				)
 			)
 		)
-		(symbol "RN42HID-I_RM_1_1"
+		(symbol "RN42HID-I_RM_NRND_1_1"
 			(rectangle
 				(start -12.7 15.24)
 				(end 12.7 -22.86)
@@ -24331,7 +24331,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN52-I_RM"
+	(symbol "RN52-I_RM_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -24351,7 +24351,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN52-I_RM"
+		(property "Value" "RN52-I_RM_Obsolete"
 			(at 0.0762 -9.7536 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24481,7 +24481,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24504,7 +24504,7 @@
 				)
 			)
 		)
-		(symbol "RN52-I_RM_0_1"
+		(symbol "RN52-I_RM_Obsolete_0_1"
 			(rectangle
 				(start -20.32 15.24)
 				(end 20.32 -38.1)
@@ -24517,7 +24517,7 @@
 				)
 			)
 		)
-		(symbol "RN52-I_RM_1_1"
+		(symbol "RN52-I_RM_Obsolete_1_1"
 			(pin power_in line
 				(at -7.62 -40.64 90)
 				(length 2.54)
@@ -27434,7 +27434,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WF121-A-V2"
+	(symbol "WF121-A-V2_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -27454,7 +27454,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WF121-A-V2"
+		(property "Value" "WF121-A-V2_Obsolete"
 			(at 1.143 -8.5344 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27584,7 +27584,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27607,7 +27607,7 @@
 				)
 			)
 		)
-		(symbol "WF121-A-V2_0_1"
+		(symbol "WF121-A-V2_Obsolete_0_1"
 			(rectangle
 				(start 17.78 15.24)
 				(end -15.24 -50.8)
@@ -27620,7 +27620,7 @@
 				)
 			)
 		)
-		(symbol "WF121-A-V2_1_0"
+		(symbol "WF121-A-V2_Obsolete_1_0"
 			(pin unspecified line
 				(at -17.78 -40.64 0)
 				(length 2.54)
@@ -27694,7 +27694,7 @@
 				)
 			)
 		)
-		(symbol "WF121-A-V2_1_1"
+		(symbol "WF121-A-V2_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 -53.34 90)
 				(length 2.54)
@@ -31332,7 +31332,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CAWIT-001"
+	(symbol "XB24CAWIT-001_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -31352,7 +31352,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CAWIT-001"
+		(property "Value" "XB24CAWIT-001_NRND"
 			(at -1.651 -14.0462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31483,7 +31483,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31495,7 +31495,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CAWIT-001_0_1"
+		(symbol "XB24CAWIT-001_NRND_0_1"
 			(rectangle
 				(start -15.24 12.7)
 				(end 15.24 -12.7)
@@ -31508,7 +31508,7 @@
 				)
 			)
 		)
-		(symbol "XB24CAWIT-001_1_1"
+		(symbol "XB24CAWIT-001_NRND_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)
@@ -31873,7 +31873,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CZ7PIT-004"
+	(symbol "XB24CZ7PIT-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -31893,7 +31893,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CZ7PIT-004"
+		(property "Value" "XB24CZ7PIT-004_NRND"
 			(at -2.0828 -8.9408 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32024,7 +32024,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32036,7 +32036,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CZ7PIT-004_0_1"
+		(symbol "XB24CZ7PIT-004_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
 				(end 12.7 -7.62)
@@ -32049,7 +32049,7 @@
 				)
 			)
 		)
-		(symbol "XB24CZ7PIT-004_1_1"
+		(symbol "XB24CZ7PIT-004_NRND_1_1"
 			(pin power_in line
 				(at -2.54 20.32 270)
 				(length 2.54)
@@ -32414,7 +32414,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CZ7UIS-004"
+	(symbol "XB24CZ7UIS-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -32434,7 +32434,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CZ7UIS-004"
+		(property "Value" "XB24CZ7UIS-004_NRND"
 			(at 2.54 -25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32564,7 +32564,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32576,7 +32576,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CZ7UIS-004_0_1"
+		(symbol "XB24CZ7UIS-004_NRND_0_1"
 			(rectangle
 				(start -20.32 0)
 				(end 25.4 -48.26)
@@ -32589,7 +32589,7 @@
 				)
 			)
 		)
-		(symbol "XB24CZ7UIS-004_1_1"
+		(symbol "XB24CZ7UIS-004_NRND_1_1"
 			(pin power_in line
 				(at -5.08 -50.8 90)
 				(length 2.54)
@@ -33268,7 +33268,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CZ7WIT-004"
+	(symbol "XB24CZ7WIT-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -33288,7 +33288,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CZ7WIT-004"
+		(property "Value" "XB24CZ7WIT-004_NRND"
 			(at 0.4318 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33419,7 +33419,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33431,7 +33431,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CZ7WIT-004_0_1"
+		(symbol "XB24CZ7WIT-004_NRND_0_1"
 			(rectangle
 				(start -15.24 12.7)
 				(end 17.78 -12.7)
@@ -33444,7 +33444,7 @@
 				)
 			)
 		)
-		(symbol "XB24CZ7WIT-004_1_1"
+		(symbol "XB24CZ7WIT-004_NRND_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)
@@ -33809,7 +33809,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB2B-WFST-001"
+	(symbol "XB2B-WFST-001_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -33829,7 +33829,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB2B-WFST-001"
+		(property "Value" "XB2B-WFST-001_NRND"
 			(at 0.8128 -11.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33960,7 +33960,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33972,7 +33972,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XB2B-WFST-001_0_1"
+		(symbol "XB2B-WFST-001_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
 				(end 17.78 -10.16)
@@ -33985,7 +33985,7 @@
 				)
 			)
 		)
-		(symbol "XB2B-WFST-001_1_1"
+		(symbol "XB2B-WFST-001_NRND_1_1"
 			(pin power_in line
 				(at 0 20.32 270)
 				(length 2.54)
@@ -34349,7 +34349,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB2B-WFWT-001"
+	(symbol "XB2B-WFWT-001_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -34369,7 +34369,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB2B-WFWT-001"
+		(property "Value" "XB2B-WFWT-001_NRND"
 			(at -2.1082 -11.3792 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34500,7 +34500,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34512,7 +34512,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XB2B-WFWT-001_0_1"
+		(symbol "XB2B-WFWT-001_NRND_0_1"
 			(rectangle
 				(start -15.24 15.24)
 				(end 15.24 -10.16)
@@ -34525,7 +34525,7 @@
 				)
 			)
 		)
-		(symbol "XB2B-WFWT-001_1_1"
+		(symbol "XB2B-WFWT-001_NRND_1_1"
 			(pin power_in line
 				(at 0 17.78 270)
 				(length 2.54)
@@ -35430,7 +35430,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XBP24CZ7SIT-004"
+	(symbol "XBP24CZ7SIT-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -35450,7 +35450,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XBP24CZ7SIT-004"
+		(property "Value" "XBP24CZ7SIT-004_NRND"
 			(at -1.9558 -11.2776 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35581,7 +35581,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35593,7 +35593,7 @@
 				(justify left)
 			)
 		)
-		(symbol "XBP24CZ7SIT-004_0_1"
+		(symbol "XBP24CZ7SIT-004_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
 				(end 17.78 -10.16)
@@ -35606,7 +35606,7 @@
 				)
 			)
 		)
-		(symbol "XBP24CZ7SIT-004_1_1"
+		(symbol "XBP24CZ7SIT-004_NRND_1_1"
 			(pin power_in line
 				(at -2.54 20.32 270)
 				(length 2.54)

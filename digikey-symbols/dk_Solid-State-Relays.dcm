@@ -1,12 +1,12 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP CPC1002NTR
+$CMP CPC1002NTR_Obsolete
 D SSR RELAY SPST-NO 700MA 0-60V
 K CLA230CT-ND CPC, OptoMOS®
 F http://www.ixysic.com/home/pdfs.nsf/www/CPC1002N.pdf/$file/CPC1002N.pdf
 $ENDCMP
 #
-$CMP CPC1017NTR
+$CMP CPC1017NTR_Obsolete
 D SSR RELAY SPST-NO 100MA 0-60V
 K CLA233CT-ND CPC, OptoMOS®
 F http://www.ixysic.com/home/pdfs.nsf/www/CPC1017N.pdf/$file/CPC1017N.pdf

@@ -38,11 +38,11 @@ X + 4 400 0 150 L 50 50 1 1 w
 ENDDRAW
 ENDDEF
 #
-# DF04M
+# DF04M_Obsolete
 #
-DEF DF04M D 0 30 Y Y 1 F N
+DEF DF04M_Obsolete D 0 30 Y Y 1 F N
 F0 "D" -300 250 60 H V L C N N
-F1 "DF04M" 50 -300 60 H V L C N N
+F1 "DF04M_Obsolete" 50 -300 60 H V L C N N
 F2 "digikey-footprints:DIP-4_W7.62mm_P5.08mm" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/DF10M-D.pdf" 200 300 60 H I L C N N
 F4 "DF04M-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -53,7 +53,7 @@ F8 "https://www.onsemi.com/pub/Collateral/DF10M-D.pdf" 200 800 60 H I L CNN "DK_
 F9 "/product-detail/en/on-semiconductor/DF04M/DF04M-ND/965265" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "BRIDGE RECT 1P 400V 1.5A 4DIP" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 P 2 0 1 0 -150 200 -50 100 N
 P 2 0 1 0 -50 -100 -150 -200 N

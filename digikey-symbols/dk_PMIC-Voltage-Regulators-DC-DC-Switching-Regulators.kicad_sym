@@ -677,7 +677,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TPS61200DRCR_Discontinued"
+	(symbol "TPS61200DRCR"
 		(pin_names
 			(offset 1.016)
 		)
@@ -697,7 +697,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TPS61200DRCR_Discontinued"
+		(property "Value" "TPS61200DRCR"
 			(at 3.302 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -828,7 +828,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Discontinued at Digi-Key NonStock"
+		(property "Status" "Active"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -851,7 +851,7 @@
 				)
 			)
 		)
-		(symbol "TPS61200DRCR_Discontinued_0_1"
+		(symbol "TPS61200DRCR_0_1"
 			(rectangle
 				(start -7.62 2.54)
 				(end 5.08 -15.24)
@@ -864,7 +864,7 @@
 				)
 			)
 		)
-		(symbol "TPS61200DRCR_Discontinued_1_1"
+		(symbol "TPS61200DRCR_1_1"
 			(pin bidirectional line
 				(at -10.16 -12.7 0)
 				(length 2.54)

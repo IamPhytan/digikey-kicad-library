@@ -36,7 +36,7 @@ K MAX3232CPE+-ND
 F https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf
 $ENDCMP
 #
-$CMP MCP2551-I_SN
+$CMP MCP2551-I_SN_NRND
 D IC TRANSCEIVER CAN HI-SPD 8-SOIC
 K MCP2551-I/SN-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en011797

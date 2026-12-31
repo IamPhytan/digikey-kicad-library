@@ -33,11 +33,11 @@ X EN 9 -400 -100 100 R 50 50 0 1 I
 ENDDRAW
 ENDDEF
 #
-# TPS61200DRCR_Discontinued
+# TPS61200DRCR
 #
-DEF TPS61200DRCR_Discontinued U 0 40 Y Y 1 F N
+DEF TPS61200DRCR U 0 40 Y Y 1 F N
 F0 "U" -200 150 60 H V R C N N
-F1 "TPS61200DRCR_Discontinued" 130 -650 60 H V L C N N
+F1 "TPS61200DRCR" 130 -650 60 H V L C N N
 F2 "digikey-footprints:VSON-10-1EP_3x3mm" 200 200 60 H I L C N N
 F3 "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftps61202" 200 300 60 H I L C N N
 F4 "296-27017-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -48,7 +48,7 @@ F8 "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A
 F9 "/product-detail/en/texas-instruments/TPS61200DRCR/296-27017-1-ND/2255303" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC REG BOOST ADJ 1.2A 10VSON" 200 1000 60 H I L CNN "Description"
 F11 "Texas Instruments" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Discontinued at Digi-Key NonStock" 200 1200 60 H I L CNN "Status"
+F12 "Active" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 100 200 -600 0 1 0 f
 X VAUX 1 -400 -500 100 R 50 50 1 1 B

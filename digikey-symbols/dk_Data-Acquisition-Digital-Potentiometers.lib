@@ -36,11 +36,11 @@ X VSS 14 100 -600 150 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# MCP4017T-103E_LT
+# MCP4017T-103E_LT_Obsolete
 #
-DEF MCP4017T-103E_LT U 0 40 Y Y 1 F N
+DEF MCP4017T-103E_LT_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -250 300 60 H V L C N N
-F1 "MCP4017T-103E_LT" 50 -300 60 H V L C N N
+F1 "MCP4017T-103E_LT_Obsolete" 50 -300 60 H V L C N N
 F2 "digikey-footprints:SOT-363" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en540631" 200 300 60 H I L C N N
 F4 "MCP4017T-103E/LTCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -51,7 +51,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en540631" 200
 F9 "/product-detail/en/microchip-technology/MCP4017T-103E-LT/MCP4017T-103E-LTCT-ND/2060166" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC DGTL POT 10KOHM 128TAP SC70-6" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -250 250 250 -250 0 1 0 f
 X VDD 1 0 400 150 D 50 50 1 1 W
@@ -63,11 +63,11 @@ X W 6 400 0 150 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# MCP4018T-103E_LT
+# MCP4018T-103E_LT_Obsolete
 #
-DEF MCP4018T-103E_LT U 0 40 Y Y 1 F N
+DEF MCP4018T-103E_LT_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -250 300 60 H V L C N N
-F1 "MCP4018T-103E_LT" 50 -300 60 H V L C N N
+F1 "MCP4018T-103E_LT_Obsolete" 50 -300 60 H V L C N N
 F2 "digikey-footprints:SOT-363" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en540631" 200 300 60 H I L C N N
 F4 "MCP4018T-103E/LTCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -78,7 +78,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en540631" 200
 F9 "/product-detail/en/microchip-technology/MCP4018T-103E-LT/MCP4018T-103E-LTCT-ND/2060161" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC DGTL POT 10KOHM 128TAP SC70-6" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -250 250 250 -250 0 1 0 f
 X VDD 1 0 400 150 D 50 50 1 1 W

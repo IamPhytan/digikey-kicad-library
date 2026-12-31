@@ -6,7 +6,7 @@ K 296-1368-1-ND
 F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fuln2003a
 $ENDCMP
 #
-$CMP ULN2803ADWR
+$CMP ULN2803ADWR_Obsolete
 D TRANS 8NPN DARL 50V 0.5A 18SO
 K 296-15777-1-ND 
 F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fuln2803a

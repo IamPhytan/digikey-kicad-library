@@ -348,7 +348,7 @@ K BC557BTACT-ND
 F https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf
 $ENDCMP
 #
-$CMP BC560CTA
+$CMP BC560CTA_Obsolete
 D TRANS PNP 45V 0.1A TO-92
 K BC560CTACT-ND 
 F https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf
@@ -384,7 +384,7 @@ K FMMT493CT-ND
 F https://www.diodes.com/assets/Datasheets/FMMT493.pdf
 $ENDCMP
 #
-$CMP KSA1220AYS
+$CMP KSA1220AYS_Obsolete
 D TRANS PNP 160V 1.2A TO-126
 K KSA1220AYSFS-ND 
 F https://www.onsemi.com/pub/Collateral/KSA1220A-D.pdf
@@ -648,7 +648,7 @@ K MPSA06-ND
 F https://www.onsemi.com/pub/Collateral/MPSA05-D.PDF
 $ENDCMP
 #
-$CMP MPSA42-AP
+$CMP MPSA42-AP_Obsolete
 D TRANS NPN 300V 0.625A TO-92
 K MPSA42-APMSCT-ND 
 F https://www.mccsemi.com/pdf/Products/MPSA42~MPSA43(TO-92).pdf
@@ -666,7 +666,7 @@ K MPSA56-APMSCT-ND
 F https://www.mccsemi.com/pdf/Products/MPSA55-MPSA56(TO-92).pdf
 $ENDCMP
 #
-$CMP MPSA92-AP
+$CMP MPSA92-AP_Obsolete
 D TRANS PNP 300V 0.3A TO-92
 K MPSA92-APMSCT-ND 
 F https://www.mccsemi.com/pdf/Products/MPSA92(TO-92).pdf
@@ -696,7 +696,7 @@ K PN2222ATFCT-ND
 F https://www.onsemi.com/pub/Collateral/PN2222A-D.pdf
 $ENDCMP
 #
-$CMP PN2907A-AP
+$CMP PN2907A-AP_Obsolete
 D TRANS PNP 60V 0.6A TO92
 K PN2907A-APCT-ND 
 F https://www.mccsemi.com/pdf/Products/PN2907A(TO-92).pdf

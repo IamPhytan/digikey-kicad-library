@@ -59,11 +59,11 @@ X G 3 -300 0 200 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# J175-D26Z
+# J175-D26Z_Obsolete
 #
-DEF J175-D26Z Q 0 0 Y Y 1 F N
+DEF J175-D26Z_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -100 200 60 H V C C N N
-F1 "J175-D26Z" 0 -250 60 H V R B N N
+F1 "J175-D26Z_Obsolete" 0 -250 60 H V R B N N
 F2 "digikey-footprints:TO-92-3_Formed_Leads" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/J175-D.PDF" 200 300 60 H I L C N N
 F4 "J175-D26ZCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -74,7 +74,7 @@ F8 "https://www.onsemi.com/pub/Collateral/J175-D.PDF" 200 800 60 H I L CNN "DK_D
 F9 "/product-detail/en/on-semiconductor/J175-D26Z/J175-D26ZCT-ND/3504321" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "JFET P-CH 30V 0.35W TO92" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 P 2 0 1 0 -25 -100 -25 100 N
 P 2 0 1 0 -25 0 -175 0 N

@@ -13885,7 +13885,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BC560CTA"
+	(symbol "BC560CTA_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -13904,7 +13904,7 @@
 				)
 			)
 		)
-		(property "Value" "BC560CTA"
+		(property "Value" "BC560CTA_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14034,7 +14034,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14057,7 +14057,7 @@
 				)
 			)
 		)
-		(symbol "BC560CTA_0_1"
+		(symbol "BC560CTA_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -14142,7 +14142,7 @@
 				)
 			)
 		)
-		(symbol "BC560CTA_1_1"
+		(symbol "BC560CTA_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 -5.08 90)
 				(length 2.54)
@@ -17673,7 +17673,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "KSA1220AYS"
+	(symbol "KSA1220AYS_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -17692,7 +17692,7 @@
 				)
 			)
 		)
-		(property "Value" "KSA1220AYS"
+		(property "Value" "KSA1220AYS_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17822,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17845,7 +17845,7 @@
 				)
 			)
 		)
-		(symbol "KSA1220AYS_0_1"
+		(symbol "KSA1220AYS_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -17930,7 +17930,7 @@
 				)
 			)
 		)
-		(symbol "KSA1220AYS_1_1"
+		(symbol "KSA1220AYS_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -32510,7 +32510,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MPSA42-AP"
+	(symbol "MPSA42-AP_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -32530,7 +32530,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MPSA42-AP"
+		(property "Value" "MPSA42-AP_Obsolete"
 			(at 5.2324 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32660,7 +32660,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32683,7 +32683,7 @@
 				)
 			)
 		)
-		(symbol "MPSA42-AP_0_1"
+		(symbol "MPSA42-AP_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -32768,7 +32768,7 @@
 				)
 			)
 		)
-		(symbol "MPSA42-AP_1_1"
+		(symbol "MPSA42-AP_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 -5.08 90)
 				(length 2.54)
@@ -33141,7 +33141,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MPSA92-AP"
+	(symbol "MPSA92-AP_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -33160,7 +33160,7 @@
 				)
 			)
 		)
-		(property "Value" "MPSA92-AP"
+		(property "Value" "MPSA92-AP_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33290,7 +33290,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33313,7 +33313,7 @@
 				)
 			)
 		)
-		(symbol "MPSA92-AP_0_1"
+		(symbol "MPSA92-AP_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -33398,7 +33398,7 @@
 				)
 			)
 		)
-		(symbol "MPSA92-AP_1_1"
+		(symbol "MPSA92-AP_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -35351,7 +35351,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PN2907A-AP"
+	(symbol "PN2907A-AP_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -35370,7 +35370,7 @@
 				)
 			)
 		)
-		(property "Value" "PN2907A-AP"
+		(property "Value" "PN2907A-AP_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35500,7 +35500,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35523,7 +35523,7 @@
 				)
 			)
 		)
-		(symbol "PN2907A-AP_0_1"
+		(symbol "PN2907A-AP_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -35608,7 +35608,7 @@
 				)
 			)
 		)
-		(symbol "PN2907A-AP_1_1"
+		(symbol "PN2907A-AP_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)

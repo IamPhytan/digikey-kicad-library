@@ -176,11 +176,11 @@ X ~ 2 0 -200 145 U 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# 0734120114
+# 0734120114_Obsolete
 #
-DEF 0734120114 J 0 40 Y Y 1 F N
+DEF 0734120114_Obsolete J 0 40 Y Y 1 F N
 F0 "J" -50 50 60 H V R C N N
-F1 "0734120114" 50 -100 60 H V L C N N
+F1 "0734120114_Obsolete" 50 -100 60 H V L C N N
 F2 "digikey-footprints:Molex_734120114_UMC_RF_CONN_Vertical" 200 200 60 H I L C N N
 F3 "https://www.molex.com/pdm_docs/sd/734120110_sd.pdf" 200 300 60 H I L C N N
 F4 "WM3894CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -191,7 +191,7 @@ F8 "https://www.molex.com/pdm_docs/sd/734120110_sd.pdf" 200 800 60 H I L CNN "DK
 F9 "/product-detail/en/molex/0734120114/WM3894CT-ND/2421931" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "CONN UMC RCPT STR 50 OHM SMD" 200 1000 60 H I L CNN "Description"
 F11 "Molex" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 A 2 -1 52 1789 -266 0 1 0 N -50 0 50 -25
 A 3 1 53 271 -1789 0 1 0 N 50 25 -50 0

@@ -2065,7 +2065,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FT2232D-REEL"
+	(symbol "FT2232D-REEL_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2084,7 +2084,7 @@
 				)
 			)
 		)
-		(property "Value" "FT2232D-REEL"
+		(property "Value" "FT2232D-REEL_Obsolete"
 			(at -5.08 -35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2215,7 +2215,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2238,7 +2238,7 @@
 				)
 			)
 		)
-		(symbol "FT2232D-REEL_0_1"
+		(symbol "FT2232D-REEL_Obsolete_0_1"
 			(rectangle
 				(start -17.78 15.24)
 				(end 7.62 -71.12)
@@ -2251,7 +2251,7 @@
 				)
 			)
 		)
-		(symbol "FT2232D-REEL_1_1"
+		(symbol "FT2232D-REEL_Obsolete_1_1"
 			(pin output line
 				(at 10.16 -5.08 180)
 				(length 2.54)
@@ -10769,7 +10769,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WIZ820IO"
+	(symbol "WIZ820IO_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10788,7 +10788,7 @@
 				)
 			)
 		)
-		(property "Value" "WIZ820IO"
+		(property "Value" "WIZ820IO_NRND"
 			(at 7.62 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10919,7 +10919,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10942,7 +10942,7 @@
 				)
 			)
 		)
-		(symbol "WIZ820IO_0_1"
+		(symbol "WIZ820IO_NRND_0_1"
 			(rectangle
 				(start -10.16 5.08)
 				(end 7.62 -10.16)
@@ -10955,7 +10955,7 @@
 				)
 			)
 		)
-		(symbol "WIZ820IO_1_1"
+		(symbol "WIZ820IO_NRND_1_1"
 			(pin power_in line
 				(at 0 -12.7 90)
 				(length 2.54)

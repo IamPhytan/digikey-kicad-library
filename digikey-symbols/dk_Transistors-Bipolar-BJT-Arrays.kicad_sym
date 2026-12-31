@@ -5534,7 +5534,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ULN2803ADWR"
+	(symbol "ULN2803ADWR_Obsolete"
 		(pin_names
 			(offset 0.0254)
 		)
@@ -5553,7 +5553,7 @@
 				)
 			)
 		)
-		(property "Value" "ULN2803ADWR"
+		(property "Value" "ULN2803ADWR_Obsolete"
 			(at -7.112 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5684,7 +5684,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5707,7 +5707,7 @@
 				)
 			)
 		)
-		(symbol "ULN2803ADWR_0_1"
+		(symbol "ULN2803ADWR_Obsolete_0_1"
 			(rectangle
 				(start -20.32 22.86)
 				(end 2.54 -5.08)
@@ -6673,7 +6673,7 @@
 				)
 			)
 		)
-		(symbol "ULN2803ADWR_1_1"
+		(symbol "ULN2803ADWR_Obsolete_1_1"
 			(pin input line
 				(at -22.86 20.32 0)
 				(length 2.54)

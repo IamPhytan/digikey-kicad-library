@@ -1,11 +1,11 @@
 EESchema-LIBRARY Version 2.3
 #encoding utf-8
 #
-# ICL7107CPLZ
+# ICL7107CPLZ_Obsolete
 #
-DEF ICL7107CPLZ U 0 40 Y Y 1 F N
+DEF ICL7107CPLZ_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -350 1300 60 H V L C N N
-F1 "ICL7107CPLZ" 100 0 60 V V C C N N
+F1 "ICL7107CPLZ_Obsolete" 100 0 60 V V C C N N
 F2 "digikey-footprints:DIP-40_W15.24mm" 200 200 60 H I L C N N
 F3 "http://www.intersil.com/content/dam/intersil/documents/icl7/icl7106-07-07s.pdf" 200 300 60 H I L C N N
 F4 "ICL7107CPLZ-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -16,7 +16,7 @@ F8 "http://www.intersil.com/content/dam/intersil/documents/icl7/icl7106-07-07s.p
 F9 "/product-detail/en/renesas-electronics-america-inc/ICL7107CPLZ/ICL7107CPLZ-ND/821475" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC DISPLAY DRIVER 3.5DIGIT 40DIP" 200 1000 60 H I L CNN "Description"
 F11 "Renesas Electronics America Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -350 1250 450 -1150 0 1 0 f
 X V+ 1 0 1400 150 D 50 50 1 1 W

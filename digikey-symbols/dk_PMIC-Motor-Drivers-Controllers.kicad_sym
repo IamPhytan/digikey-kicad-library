@@ -2047,7 +2047,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "DRV8871DDA"
+	(symbol "DRV8871DDA_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2063,7 +2063,7 @@
 				)
 			)
 		)
-		(property "Value" "DRV8871DDA"
+		(property "Value" "DRV8871DDA_Obsolete"
 			(at -2.54 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2194,7 +2194,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2217,7 +2217,7 @@
 				)
 			)
 		)
-		(symbol "DRV8871DDA_0_1"
+		(symbol "DRV8871DDA_Obsolete_0_1"
 			(rectangle
 				(start -7.62 2.54)
 				(end 7.62 -7.62)
@@ -2230,7 +2230,7 @@
 				)
 			)
 		)
-		(symbol "DRV8871DDA_1_1"
+		(symbol "DRV8871DDA_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 -10.16 90)
 				(length 2.54)

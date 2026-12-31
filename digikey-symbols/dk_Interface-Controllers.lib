@@ -1,11 +1,11 @@
 EESchema-LIBRARY Version 2.3
 #encoding utf-8
 #
-# WIZ820IO
+# WIZ820IO_NRND
 #
-DEF WIZ820IO U 0 40 Y Y 1 F N
+DEF WIZ820IO_NRND U 0 40 Y Y 1 F N
 F0 "U" -300 300 60 H V C C N N
-F1 "WIZ820IO" 300 -500 60 H V L C N N
+F1 "WIZ820IO_NRND" 300 -500 60 H V L C N N
 F2 "digikey-footprints:Mag_Jack_Module_WIZ820IO" 200 200 60 H I L C N N
 F3 "https://www.wiznet.io/wp-content/uploads/wiznethome/Network%20Module/WIZ820io/Document/WIZ820io_User_Manual_V1.0.pdf" 200 300 60 H I L C N N
 F4 "1278-1015-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -16,7 +16,7 @@ F8 "https://www.wiznet.io/wp-content/uploads/wiznethome/Network%20Module/WIZ820i
 F9 "/product-detail/en/wiznet/WIZ820IO/1278-1015-ND/3829655" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC MODULE W5200+MAG JACK" 200 1000 60 H I L CNN "Description"
 F11 "WIZnet" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 200 300 -400 0 1 0 f
 X GND J1-1 0 -500 100 U 50 50 1 1 W
@@ -352,11 +352,11 @@ X NC 29 200 -1300 100 L 50 50 1 1 N N
 ENDDRAW
 ENDDEF
 #
-# FT2232D-REEL
+# FT2232D-REEL_Obsolete
 #
-DEF FT2232D-REEL U 0 40 Y Y 1 F N
+DEF FT2232D-REEL_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -600 650 60 H V C C N N
-F1 "FT2232D-REEL" -200 -1400 60 V V L C N N
+F1 "FT2232D-REEL_Obsolete" -200 -1400 60 V V L C N N
 F2 "digikey-footprints:LQFP-48_7x7mm" 200 200 60 V I L C N N
 F3 "http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232D.pdf" 200 300 60 H I L C N N
 F4 "768-1010-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -367,7 +367,7 @@ F8 "http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232D.pdf" 200
 F9 "/product-detail/en/ftdi-future-technology-devices-international-ltd/FT2232D-REEL/768-1010-1-ND/1836405" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC USB FS DUAL UART/FIFO 48-LQFP" 200 1000 60 H I L CNN "Description"
 F11 "FTDI, Future Technology Devices International Ltd" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -700 600 300 -2800 0 1 0 f
 X EESK 1 400 -200 100 L 50 50 1 1 O
