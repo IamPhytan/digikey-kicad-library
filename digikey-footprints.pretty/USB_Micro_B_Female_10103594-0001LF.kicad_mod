@@ -244,6 +244,27 @@
 		(layer "F.Fab")
 		(uuid "e4ac28e5-573e-463f-a02f-e41581b993c0")
 	)
+	(fp_line
+		(start -4.6 1.7)
+		(end 4.6 1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "6102bfbb-92fc-4040-b6e8-e1d08605571a")
+	)
+	(fp_text user "PCB Edge"
+		(at 0 2.1 0)
+		(layer "Dwgs.User")
+		(uuid "0c709124-6333-475f-b85d-d8a70f0667b8")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
 	(pad "1" smd rect
 		(at -1.3 -2.825)
 		(size 0.4 1.75)
@@ -281,10 +302,10 @@
 		(uuid "340e78bd-852f-4523-aaf7-02d6c6b44e58")
 	)
 	(pad "SH" thru_hole rect
-		(at -2.9 -3.03)
+		(at -2.425 -3.03)
 		(size 2 1.4)
 		(drill oval 0.7 1.05
-			(offset -0.525 0)
+			(offset -0.475 0)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -323,10 +344,10 @@
 		(uuid "8269799f-7d81-43f0-bcf8-b8127b0e36dd")
 	)
 	(pad "SH" thru_hole rect
-		(at 2.9 -3.03)
+		(at 2.425 -3.03)
 		(size 2 1.4)
 		(drill oval 0.7 1.05
-			(offset 0.525 0)
+			(offset 0.475 0)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)

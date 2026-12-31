@@ -255,6 +255,27 @@
 			)
 		)
 	)
+	(fp_line
+		(start -4.6 4.15)
+		(end 4.6 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "49d762ef-4e08-4a6d-a734-d8fff5277ca7")
+	)
+	(fp_text user "PCB Edge"
+		(at 0 4.6 0)
+		(layer "Dwgs.User")
+		(uuid "92db8fdb-6811-4c9b-bb0b-19b27c8bbfbf")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
 	(pad "1" smd rect
 		(at -1.3 0)
 		(size 0.4 1.35)
@@ -285,9 +306,45 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8e09cf05-f916-433b-a45b-043df86cd64f")
 	)
+	(pad "SH" smd rect
+		(at -1 2.7)
+		(size 1.5 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6587c25a-62cc-4858-a404-24aa6f08eac2")
+	)
+	(pad "SH" smd rect
+		(at 1 2.7)
+		(size 1.5 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c6095c06-c921-4f09-9fe5-3a63159fb162")
+	)
+	(pad "SH" smd rect
+		(at -2.8725 2.7)
+		(size 1.145 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "dd343472-91af-4dc4-8128-2d5e498bf647")
+	)
+	(pad "" smd rect
+		(at -2.725 2.7)
+		(size 0.85 1.55)
+		(layers "F.Paste")
+		(uuid "d54a14ac-0499-4645-b681-8831ab0eab54")
+	)
+	(pad "SH" smd rect
+		(at 2.8725 2.7)
+		(size 1.145 1.55)
+		(layers "F.Cu" "F.Mask")
+		(uuid "07393733-fcdf-4873-839f-e972afd22a55")
+	)
+	(pad "" smd rect
+		(at 2.725 2.7)
+		(size 0.85 1.55)
+		(layers "F.Paste")
+		(uuid "a4c1c7bb-a234-4919-913d-59c64ff5fa5e")
+	)
 	(pad "SH" thru_hole oval
 		(at -3.5 2.7)
-		(size 1 1.55)
+		(size 0.89 1.55)
 		(drill oval 0.5 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -311,7 +368,7 @@
 	)
 	(pad "SH" thru_hole oval
 		(at 3.5 2.7)
-		(size 1 1.55)
+		(size 0.89 1.55)
 		(drill oval 0.5 1.15)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
