@@ -54,8 +54,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -19.8 -13.45)
-		(end -19.8 -12.7)
+		(start -17.985 -13.45)
+		(end -17.985 -12.7)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -64,8 +64,8 @@
 		(uuid "07099085-8111-46b0-ad5b-fea5dc580a4e")
 	)
 	(fp_line
-		(start -19.8 12.575)
-		(end -19.8 13.45)
+		(start -17.985 12.575)
+		(end -17.985 13.45)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -74,8 +74,8 @@
 		(uuid "5d6d2f45-b7e2-4598-946f-9e65f34cd167")
 	)
 	(fp_line
-		(start -19.8 13.45)
-		(end -18.85 13.45)
+		(start -17.985 13.45)
+		(end -17.035 13.45)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -84,8 +84,8 @@
 		(uuid "63e3967c-96d9-408e-95ce-32d6817934df")
 	)
 	(fp_line
-		(start -18.725 -13.45)
-		(end -19.8 -13.45)
+		(start -16.91 -13.45)
+		(end -17.985 -13.45)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -94,8 +94,8 @@
 		(uuid "8c5500e5-f2d8-4f60-baa1-7b7668f73a96")
 	)
 	(fp_line
-		(start 18.175 -13.45)
-		(end 19.8 -13.45)
+		(start 19.99 -13.45)
+		(end 21.615 -13.45)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -104,8 +104,8 @@
 		(uuid "e53e735c-4cff-44dc-af87-cc7dbff3e1a1")
 	)
 	(fp_line
-		(start 19.8 -13.45)
-		(end 19.8 -11.925)
+		(start 21.615 -13.45)
+		(end 21.615 -11.925)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -114,8 +114,8 @@
 		(uuid "d3af76be-1d93-46d2-a32a-fa6d6c6e4de3")
 	)
 	(fp_line
-		(start 19.8 12.925)
-		(end 19.8 13.45)
+		(start 21.615 12.925)
+		(end 21.615 13.45)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -124,8 +124,8 @@
 		(uuid "590a0100-8f79-4c4f-8d3c-e5aba0ebc5a5")
 	)
 	(fp_line
-		(start 19.8 13)
-		(end 19.8 12.55)
+		(start 21.615 13)
+		(end 21.615 12.55)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -134,8 +134,8 @@
 		(uuid "729e573e-c15c-4fb8-8e1f-d17406f2b08e")
 	)
 	(fp_line
-		(start 19.8 13.45)
-		(end 18.775 13.45)
+		(start 21.615 13.45)
+		(end 20.59 13.45)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -144,8 +144,8 @@
 		(uuid "d4ecb3e0-01bc-4515-93e3-01ff53d6f9e6")
 	)
 	(fp_line
-		(start -19.975 -13.625)
-		(end 19.975 -13.625)
+		(start -18.16 -13.625)
+		(end 21.79 -13.625)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -154,8 +154,8 @@
 		(uuid "67ae1153-7126-498b-b2f7-8284d8e51651")
 	)
 	(fp_line
-		(start -19.975 13.625)
-		(end -19.975 -13.625)
+		(start -18.16 13.625)
+		(end -18.16 -13.625)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -164,8 +164,8 @@
 		(uuid "ef1a9717-551d-4b7a-abcc-3b02717a3c75")
 	)
 	(fp_line
-		(start 19.975 -13.625)
-		(end 19.975 13.625)
+		(start 21.79 -13.625)
+		(end 21.79 13.625)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -174,8 +174,8 @@
 		(uuid "4abd7945-33ca-43d7-b573-f475637e7535")
 	)
 	(fp_line
-		(start 19.975 13.625)
-		(end -19.975 13.625)
+		(start 21.79 13.625)
+		(end -18.16 13.625)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -184,8 +184,8 @@
 		(uuid "2152dd86-6b6f-4615-bdf4-55d6b26db8a9")
 	)
 	(fp_line
-		(start -19.685 -13.335)
-		(end 19.685 -13.335)
+		(start -17.87 -13.335)
+		(end 21.5 -13.335)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -194,8 +194,8 @@
 		(uuid "ecae2d97-f3d3-4d3c-baea-0e2e962f6f9c")
 	)
 	(fp_line
-		(start -19.685 13.335)
-		(end -19.685 -13.335)
+		(start -17.87 13.335)
+		(end -17.87 -13.335)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -204,8 +204,8 @@
 		(uuid "71aa3a47-2056-4d13-b6f4-48d5f038224d")
 	)
 	(fp_line
-		(start 19.685 -13.335)
-		(end 19.685 13.335)
+		(start 21.5 -13.335)
+		(end 21.5 13.335)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -214,8 +214,8 @@
 		(uuid "412cc060-a9c8-48c8-b328-96369999260f")
 	)
 	(fp_line
-		(start 19.685 13.335)
-		(end -19.685 13.335)
+		(start 21.5 13.335)
+		(end -17.87 13.335)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -251,7 +251,7 @@
 		(uuid "79beb5b6-1594-422a-9d77-2b50700d2367")
 	)
 	(pad "3" thru_hole circle
-		(at -14.26 0)
+		(at -13.26 0)
 		(size 5 5)
 		(drill 4.2)
 		(layers "*.Cu" "*.Mask")
@@ -267,4 +267,15 @@
 		(uuid "578e7b56-5a98-4bfc-a3a0-b101eb62947d")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-3.step"
+		(offset
+			(xyz 0 5.46 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

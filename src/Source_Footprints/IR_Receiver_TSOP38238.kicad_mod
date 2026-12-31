@@ -277,4 +277,15 @@
 		(uuid "bd680779-6c38-4b9b-ad3d-bcad06f59c9a")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/OptoDevice.3dshapes/Vishay_MINICAST-3Pin.step"
+		(offset
+			(xyz 0.013 0.013 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

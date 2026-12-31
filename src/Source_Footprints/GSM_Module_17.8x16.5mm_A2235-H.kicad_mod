@@ -240,7 +240,7 @@
 		(uuid "0da374e9-20a2-4b7c-9ed0-c3a702f179ce")
 	)
 	(pad "" np_thru_hole circle
-		(at -0.605 -0.63)
+		(at 0.605 -0.63)
 		(size 3 3)
 		(drill 3)
 		(layers "*.Cu" "*.Mask")

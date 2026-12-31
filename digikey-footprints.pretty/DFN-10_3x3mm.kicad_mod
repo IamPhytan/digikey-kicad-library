@@ -306,4 +306,15 @@
 		(uuid "90711049-1a06-4a43-8599-610bd31ffdab")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/ST_DFN-10-1EP_3x3mm_P0.5mm_EP0.62x0.98mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

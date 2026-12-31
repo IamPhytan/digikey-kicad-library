@@ -320,4 +320,15 @@
 		(uuid "02127282-4b4d-4627-bc59-93d559f71295")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-11_P3.4x5.08mm_StaggerOdd_Lead4.58mm_Vertical.step"
+		(offset
+			(xyz -8.5 -5.08 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

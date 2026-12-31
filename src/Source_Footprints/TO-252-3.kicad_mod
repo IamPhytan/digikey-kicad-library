@@ -260,4 +260,15 @@
 		(uuid "3eaf648d-ac28-47a2-a900-86cf4cb97f48")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-252-3_TabPin2.step"
+		(offset
+			(xyz 0.96 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

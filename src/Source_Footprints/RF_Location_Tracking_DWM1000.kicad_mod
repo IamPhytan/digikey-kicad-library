@@ -396,4 +396,15 @@
 		(uuid "60310a24-9cd5-4b4e-bac4-5933618fedc9")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/DWM1000.step"
+		(offset
+			(xyz 0 0.001 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

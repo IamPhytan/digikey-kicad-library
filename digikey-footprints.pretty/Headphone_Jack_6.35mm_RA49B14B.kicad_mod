@@ -242,7 +242,7 @@
 		(uuid "915b51d5-68dd-44dd-95e1-1cfed2a65b83")
 	)
 	(pad "R" thru_hole circle
-		(at 5.08 -4.955)
+		(at 5.08 -4.75)
 		(size 3 3)
 		(drill 2.08)
 		(layers "*.Cu" "*.Mask")
@@ -250,7 +250,7 @@
 		(uuid "24d47ade-b445-4b4a-bbb0-840ba98c7af5")
 	)
 	(pad "RB" thru_hole circle
-		(at 5.08 4.955)
+		(at 5.08 5.16)
 		(size 3 3)
 		(drill 2.08)
 		(layers "*.Cu" "*.Mask")
@@ -258,7 +258,7 @@
 		(uuid "9ab4aa7d-c36e-4445-9d6a-f945270508b3")
 	)
 	(pad "S" thru_hole circle
-		(at 12.7 -4.955)
+		(at 12.7 -4.75)
 		(size 3 3)
 		(drill 2.08)
 		(layers "*.Cu" "*.Mask")
@@ -266,7 +266,7 @@
 		(uuid "7e07e6aa-3847-47d1-8baa-f65e20df8754")
 	)
 	(pad "T" thru_hole circle
-		(at -5.08 -4.955)
+		(at -5.08 -4.75)
 		(size 3 3)
 		(drill 2.08)
 		(layers "*.Cu" "*.Mask")
@@ -274,7 +274,7 @@
 		(uuid "f73d38c3-bd18-4360-ae2c-0b4891418fdb")
 	)
 	(pad "TB" thru_hole circle
-		(at -5.08 4.955)
+		(at -5.08 5.16)
 		(size 3 3)
 		(drill 2.08)
 		(layers "*.Cu" "*.Mask")

@@ -277,4 +277,15 @@
 		(uuid "7d163481-1795-43b3-8532-d7f71577b60a")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/USON-6_1x1.45mm_P0.5mm.step"
+		(offset
+			(xyz 0 -0.008 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

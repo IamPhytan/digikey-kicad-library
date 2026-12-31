@@ -234,4 +234,15 @@
 		(uuid "e9c29d0f-33b4-4e3c-b8a1-a3e44f5b4c01")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H4.3mm.step"
+		(offset
+			(xyz 0.001 -0.011 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

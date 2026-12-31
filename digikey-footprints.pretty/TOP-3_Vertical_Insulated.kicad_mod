@@ -239,4 +239,15 @@
 		(uuid "b6d63d56-5b34-4669-a4f8-645e6bb70bd0")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-3P-3_Vertical.step"
+		(offset
+			(xyz 0.05 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

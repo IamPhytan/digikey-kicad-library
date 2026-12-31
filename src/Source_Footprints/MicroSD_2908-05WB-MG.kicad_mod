@@ -287,7 +287,7 @@
 		(uuid "653ac534-0354-4d5d-866f-1a07e8bbae10")
 	)
 	(pad "9" smd rect
-		(at 8.85 -2.85)
+		(at 8.49 -2.85)
 		(size 1.4 1.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a9bbaa83-c410-4508-8894-669fd6236fac")
