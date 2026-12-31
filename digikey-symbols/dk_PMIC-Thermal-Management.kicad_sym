@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "AD595AQ"
+	(symbol "AD595AQ_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -21,7 +21,7 @@
 				)
 			)
 		)
-		(property "Value" "AD595AQ"
+		(property "Value" "AD595AQ_NRND"
 			(at -2.54 -15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -152,7 +152,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -175,7 +175,7 @@
 				)
 			)
 		)
-		(symbol "AD595AQ_0_1"
+		(symbol "AD595AQ_NRND_0_1"
 			(rectangle
 				(start -10.16 7.62)
 				(end 7.62 -17.78)
@@ -188,7 +188,7 @@
 				)
 			)
 		)
-		(symbol "AD595AQ_1_1"
+		(symbol "AD595AQ_NRND_1_1"
 			(pin input line
 				(at -12.7 2.54 0)
 				(length 2.54)

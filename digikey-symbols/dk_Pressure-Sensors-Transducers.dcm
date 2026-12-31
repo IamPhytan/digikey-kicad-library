@@ -18,7 +18,7 @@ K 497-15070-1-ND
 F http://www.st.com/content/ccc/resource/technical/document/datasheet/9a/4c/aa/72/1f/45/4e/24/DM00141379.pdf/files/DM00141379.pdf/jcr:content/translations/en.DM00141379.pdf
 $ENDCMP
 #
-$CMP BMP280
+$CMP BMP280_Obsolete
 D SENSOR PRESSURE ABS
 K 828-1064-1-ND 
 F https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMP280-DS001.pdf
@@ -30,13 +30,13 @@ K MPL115A1-ND
 F https://www.nxp.com/docs/en/data-sheet/MPL115A1.pdf
 $ENDCMP
 #
-$CMP MPL3115A2
+$CMP MPL3115A2_Obsolete
 D IC ALTIMETER I2C VERSION 8LGA
 K MPL3115A2-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MPL3115A2.pdf
 $ENDCMP
 #
-$CMP MPL3115A2R1
+$CMP MPL3115A2R1_Obsolete
 D IC ALTIMETER I2C VERSION 8LGA
 K MPL3115A2R1CT-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MPL3115A2.pdf

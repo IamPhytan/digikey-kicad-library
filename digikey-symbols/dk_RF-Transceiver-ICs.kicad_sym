@@ -7664,7 +7664,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51422-QFAC-R"
+	(symbol "NRF51422-QFAC-R_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -7683,7 +7683,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51422-QFAC-R"
+		(property "Value" "NRF51422-QFAC-R_NRND"
 			(at 25.4 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7813,7 +7813,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7836,7 +7836,7 @@
 				)
 			)
 		)
-		(symbol "NRF51422-QFAC-R_0_1"
+		(symbol "NRF51422-QFAC-R_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -7849,7 +7849,7 @@
 				)
 			)
 		)
-		(symbol "NRF51422-QFAC-R_1_1"
+		(symbol "NRF51422-QFAC-R_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -10050,7 +10050,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAA-R7"
+	(symbol "NRF51822-QFAA-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10069,7 +10069,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAA-R7"
+		(property "Value" "NRF51822-QFAA-R7_NRND"
 			(at 24.13 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10199,7 +10199,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10222,7 +10222,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-R7_0_1"
+		(symbol "NRF51822-QFAA-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -10235,7 +10235,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-R7_1_1"
+		(symbol "NRF51822-QFAA-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -11121,7 +11121,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAA-T"
+	(symbol "NRF51822-QFAA-T_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -11140,7 +11140,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAA-T"
+		(property "Value" "NRF51822-QFAA-T_NRND"
 			(at 22.86 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11270,7 +11270,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11293,7 +11293,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-T_0_1"
+		(symbol "NRF51822-QFAA-T_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -11306,7 +11306,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-T_1_1"
+		(symbol "NRF51822-QFAA-T_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -12192,7 +12192,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAB-R7"
+	(symbol "NRF51822-QFAB-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -12211,7 +12211,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAB-R7"
+		(property "Value" "NRF51822-QFAB-R7_NRND"
 			(at 20.32 -62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12341,7 +12341,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12364,7 +12364,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAB-R7_0_1"
+		(symbol "NRF51822-QFAB-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -12377,7 +12377,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAB-R7_1_1"
+		(symbol "NRF51822-QFAB-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -13263,7 +13263,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAC-R"
+	(symbol "NRF51822-QFAC-R_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -13282,7 +13282,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAC-R"
+		(property "Value" "NRF51822-QFAC-R_NRND"
 			(at 21.59 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13412,7 +13412,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13435,7 +13435,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R_0_1"
+		(symbol "NRF51822-QFAC-R_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -13448,7 +13448,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R_1_1"
+		(symbol "NRF51822-QFAC-R_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -14334,7 +14334,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAC-R7"
+	(symbol "NRF51822-QFAC-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -14353,7 +14353,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAC-R7"
+		(property "Value" "NRF51822-QFAC-R7_NRND"
 			(at 22.86 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14483,7 +14483,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14506,7 +14506,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R7_0_1"
+		(symbol "NRF51822-QFAC-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -14519,7 +14519,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R7_1_1"
+		(symbol "NRF51822-QFAC-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)

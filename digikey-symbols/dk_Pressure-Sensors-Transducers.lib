@@ -91,11 +91,11 @@ X VDD 10 200 300 100 D 50 45 1 1 W
 ENDDRAW
 ENDDEF
 #
-# BMP280
+# BMP280_Obsolete
 #
-DEF BMP280 U 0 30 Y Y 1 F N
+DEF BMP280_Obsolete U 0 30 Y Y 1 F N
 F0 "U" -250 350 60 H V C C N N
-F1 "BMP280" 200 -250 60 H V L C N N
+F1 "BMP280_Obsolete" 200 -250 60 H V L C N N
 F2 "digikey-footprints:LGA-8_2x2.5mm_BMP280" 200 200 60 H I L C N N
 F3 "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMP280-DS001.pdf" 200 300 60 H I L C N N
 F4 "828-1064-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -106,7 +106,7 @@ F8 "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMP280-DS
 F9 "/product-detail/en/bosch-sensortec/BMP280/828-1064-1-ND/6136315" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SENSOR PRESSURE ABS" 200 1000 60 H I L CNN "Description"
 F11 "Bosch Sensortec" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S 300 300 -300 -200 0 1 0 f
 X GND 1 0 -300 100 U 50 50 1 1 W
@@ -149,11 +149,11 @@ X SCLK 8 -400 -100 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# MPL3115A2
+# MPL3115A2_Obsolete
 #
-DEF MPL3115A2 U 0 40 Y Y 1 F N
+DEF MPL3115A2_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 350 60 H V C C N N
-F1 "MPL3115A2" 250 -300 60 H V L C N N
+F1 "MPL3115A2_Obsolete" 250 -300 60 H V L C N N
 F2 "digikey-footprints:TLGA-8_3x5" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MPL3115A2.pdf" 200 300 60 H I L C N N
 F4 "MPL3115A2-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -164,7 +164,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MPL3115A2.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MPL3115A2/MPL3115A2-ND/2817529" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC ALTIMETER I2C VERSION 8LGA" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 300 400 -200 0 1 0 f
 X VDD 1 0 400 100 D 50 50 1 1 W
@@ -178,11 +178,11 @@ X SCL 8 -400 -100 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# MPL3115A2R1
+# MPL3115A2R1_Obsolete
 #
-DEF MPL3115A2R1 U 0 40 Y Y 1 F N
+DEF MPL3115A2R1_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 350 60 H V C C N N
-F1 "MPL3115A2R1" 300 -300 60 H V L C N N
+F1 "MPL3115A2R1_Obsolete" 300 -300 60 H V L C N N
 F2 "digikey-footprints:TLGA-8_3x5" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MPL3115A2.pdf" 200 300 60 H I L C N N
 F4 "MPL3115A2R1CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -193,7 +193,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MPL3115A2.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MPL3115A2R1/MPL3115A2R1CT-ND/4754470" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC ALTIMETER I2C VERSION 8LGA" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 300 400 -200 0 1 0 f
 X VDD 1 0 400 100 D 50 50 1 1 W

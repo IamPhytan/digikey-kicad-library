@@ -353,11 +353,11 @@ X LED12 19 400 -500 100 L 50 50 1 1 w
 ENDDRAW
 ENDDEF
 #
-# PCA9685PW_112
+# PCA9685PW_112_Obsolete
 #
-DEF PCA9685PW_112 U 0 40 Y Y 1 F N
+DEF PCA9685PW_112_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -300 840 60 H V R C N N
-F1 "PCA9685PW_112" 0 0 60 V V C C N N
+F1 "PCA9685PW_112_Obsolete" 0 0 60 V V C C N N
 F2 "digikey-footprints:TSSOP-28_W4.40mm" 200 200 60 H I L C N N
 F3 "https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf" 200 300 60 H I L C N N
 F4 "568-8366-5-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -368,7 +368,7 @@ F8 "https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf" 200 800 60 H I L CNN "DK
 F9 "/product-detail/en/nxp-usa-inc/PCA9685PW,112/568-8366-5-ND/2034324" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC LED DRVR LIN DIM 25MA 28TSSOP" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 800 300 -900 0 1 0 f
 X A0 1 -500 500 100 R 50 50 1 1 I

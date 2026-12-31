@@ -18,7 +18,7 @@ K 296-21929-1-ND
 F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftxb0104
 $ENDCMP
 #
-$CMP PCA9306D_118
+$CMP PCA9306D_118_Obsolete
 D IC TRNSLTR BIDIRECTIONAL 8SO
 K 568-4215-1-ND 
 F https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf

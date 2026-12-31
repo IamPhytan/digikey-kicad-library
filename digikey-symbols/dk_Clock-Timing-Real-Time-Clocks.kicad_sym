@@ -1230,7 +1230,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PCF8523T_1_118"
+	(symbol "PCF8523T_1_118_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -1250,7 +1250,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PCF8523T_1_118"
+		(property "Value" "PCF8523T_1_118_Obsolete"
 			(at -1.27 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1381,7 +1381,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1404,7 +1404,7 @@
 				)
 			)
 		)
-		(symbol "PCF8523T_1_118_0_1"
+		(symbol "PCF8523T_1_118_Obsolete_0_1"
 			(rectangle
 				(start -8.89 6.35)
 				(end 11.43 -7.62)
@@ -1417,7 +1417,7 @@
 				)
 			)
 		)
-		(symbol "PCF8523T_1_118_1_1"
+		(symbol "PCF8523T_1_118_Obsolete_1_1"
 			(pin input line
 				(at -12.7 2.54 0)
 				(length 3.81)

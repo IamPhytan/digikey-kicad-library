@@ -1,6 +1,6 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP PESD1CAN-UX
+$CMP PESD1CAN-UX_NRND
 D TVS DIODE 24V 50V SOT323-3
 K 1727-1306-1-ND 
 F https://assets.nexperia.com/documents/data-sheet/PESD1CAN-U.pdf
@@ -12,7 +12,7 @@ K 1727-3578-1-ND
 F https://assets.nexperia.com/documents/data-sheet/IP4220CZ6.pdf
 $ENDCMP
 #
-$CMP PESD1CAN_215
+$CMP PESD1CAN_215_NRND
 D TVS DIODE 24V 70V SOT23
 K 1727-3817-1-ND 
 F https://assets.nexperia.com/documents/data-sheet/PESD1CAN.pdf
@@ -24,7 +24,7 @@ K 1727-3884-1-ND
 F https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf
 $ENDCMP
 #
-$CMP PESD2CAN_215
+$CMP PESD2CAN_215_NRND
 D TVS DIODE 24V 41V SOT23
 K 1727-3891-1-ND Automotive, AEC-Q101
 F https://assets.nexperia.com/documents/data-sheet/PESD2CAN.pdf

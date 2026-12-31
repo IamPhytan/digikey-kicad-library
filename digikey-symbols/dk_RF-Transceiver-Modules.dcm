@@ -12,7 +12,7 @@ K 1446-1017-1-ND
 F https://www.silabs.com/documents/login/data-sheets/BLE112-DataSheet.pdf
 $ENDCMP
 #
-$CMP BLE113-A-V1
+$CMP BLE113-A-V1_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1446-1028-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113.pdf
@@ -30,7 +30,7 @@ K 1446-1033-1-ND
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/WF121_Datasheet.pdf
 $ENDCMP
 #
-$CMP BLE113-A-M256K
+$CMP BLE113-A-M256K_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1446-1035-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113_DS_V1.45.pdf
@@ -78,7 +78,7 @@ K 1495-1000-1-ND
 F 
 $ENDCMP
 #
-$CMP BC118_1103394
+$CMP BC118_1103394_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1495-1003-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueCreation%20PDFs/BC118_DS.pdf
@@ -258,7 +258,7 @@ K BL600-SA-ND BL600
 F https://assets.lairdtech.com/home/brandworld/files/Product%20Brief%20-%20Bx600%20Breakout%20Boards%20and%20DVK-BL600.pdf
 $ENDCMP
 #
-$CMP BM77SPPS3MC2-0007AA
+$CMP BM77SPPS3MC2-0007AA_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K BM77SPPS3MC2-0007AA-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572189
@@ -276,7 +276,7 @@ K MRF24J40MD-I/RM-ND
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en568918
 $ENDCMP
 #
-$CMP MRF24WG0MA-I_RM
+$CMP MRF24WG0MA-I_RM_Obsolete
 D RF TXRX MODULE WIFI TRACE ANT
 K MRF24WG0MA-I/RM-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342
@@ -318,7 +318,7 @@ K RN42HID-I/RM-ND
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993
 $ENDCMP
 #
-$CMP RN4677-V_RM100
+$CMP RN4677-V_RM100_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K RN4677-V/RM100-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en574083

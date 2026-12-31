@@ -12,7 +12,7 @@ K 1490-1019-ND
 F https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF24L01PPSv10.pdf
 $ENDCMP
 #
-$CMP NRF51822-QFAA-T
+$CMP NRF51822-QFAA-T_NRND
 D IC RF TXRX+MCU BLUETOOTH 48VFQFN
 K 1490-1024-ND 
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf
@@ -24,13 +24,13 @@ K 1490-1026-ND
 F https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF8001PSv13.pdf
 $ENDCMP
 #
-$CMP NRF51822-QFAA-R7
+$CMP NRF51822-QFAA-R7_NRND
 D IC RF TXRX+MCU BLUETOOTH 48VFQFN
 K 1490-1031-1-ND 
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf
 $ENDCMP
 #
-$CMP NRF51822-QFAB-R7
+$CMP NRF51822-QFAB-R7_NRND
 D IC RF TXRX+MCU BLUETOOTH 48VFQFN
 K 1490-1032-1-ND 
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf
@@ -42,7 +42,7 @@ K 1490-1033-1-ND
 F https://www.digikey.com/api/videos/videoplayer/smallplayer/6002293756001
 $ENDCMP
 #
-$CMP NRF51422-QFAC-R
+$CMP NRF51422-QFAC-R_NRND
 D IC RF TXRX+MCU BLUETOOTH 48VFQFN
 K 1490-1040-1-ND 
 F https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF51422PSv32.pdf
@@ -54,13 +54,13 @@ K 1490-1041-1-ND
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf
 $ENDCMP
 #
-$CMP NRF51822-QFAC-R
+$CMP NRF51822-QFAC-R_NRND
 D IC RF TXRX+MCU BLUETOOTH 48VFQFN
 K 1490-1042-1-ND 
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf
 $ENDCMP
 #
-$CMP NRF51822-QFAC-R7
+$CMP NRF51822-QFAC-R7_NRND
 D IC RF TXRX+MCU BLUETOOTH 48VFQFN
 K 1490-1049-1-ND 
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf

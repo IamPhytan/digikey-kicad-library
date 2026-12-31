@@ -55,8 +55,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -1.8 -2.75)
-		(end 1.8 -2.75)
+		(start -1.85 -2.75)
+		(end 1.85 -2.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -65,8 +65,8 @@
 		(uuid "bd74865d-338a-4185-a988-ec42507c801b")
 	)
 	(fp_line
-		(start 1.8 -2.75)
-		(end 1.8 2.75)
+		(start 1.85 -2.75)
+		(end 1.85 2.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -75,8 +75,8 @@
 		(uuid "b108e30c-2357-4f2b-8c9b-aaaf135d01bf")
 	)
 	(fp_line
-		(start 1.8 2.75)
-		(end -1.8 2.75)
+		(start 1.85 2.75)
+		(end -1.85 2.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -85,8 +85,8 @@
 		(uuid "74f6f413-82d5-45be-afc9-d7200db0ef1c")
 	)
 	(fp_line
-		(start -1.8 2.75)
-		(end -1.8 -2.75)
+		(start -1.85 2.75)
+		(end -1.85 -2.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -237,49 +237,49 @@
 	)
 	(pad "1" smd rect
 		(at -1.075 -1.875)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "74c74677-8e0e-4fd4-a50f-08dbcc619a2c")
 	)
 	(pad "2" smd rect
 		(at -1.075 -0.625)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "bebc4baf-9594-44df-a3e6-b9a62ca94a79")
 	)
 	(pad "3" smd rect
 		(at -1.075 0.625)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0a717fb4-2079-48a5-9587-151ce0a7ebaf")
 	)
 	(pad "4" smd rect
 		(at -1.075 1.875)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b3a4d538-c17b-4879-a6a1-ad89ce1f7971")
 	)
 	(pad "5" smd rect
 		(at 1.075 1.875)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b8153cbc-b99f-4d4d-87b1-020aba2349eb")
 	)
 	(pad "6" smd rect
 		(at 1.075 0.625)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "da071558-84de-477a-aef9-b4f1754a08eb")
 	)
 	(pad "7" smd rect
 		(at 1.075 -0.625)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "94af9b08-0b8a-480f-9728-b556e8e72255")
 	)
 	(pad "8" smd rect
 		(at 1.075 -1.875)
-		(size 0.95 0.55)
+		(size 1.05 0.55)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "02579e08-9bd0-4898-93f6-a5ff75661714")
 	)

@@ -125,11 +125,11 @@ X Iout 4 300 0 150 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# VL6180XV0NR_1
+# VL6180XV0NR_1_Obsolete
 #
-DEF VL6180XV0NR_1 U 0 20 Y Y 1 F N
+DEF VL6180XV0NR_1_Obsolete U 0 20 Y Y 1 F N
 F0 "U" -250 450 60 H V C C N N
-F1 "VL6180XV0NR_1" 100 -400 60 H V L C N N
+F1 "VL6180XV0NR_1_Obsolete" 100 -400 60 H V L C N N
 F2 "digikey-footprints:LGA-12_4.8x2.8_VL6180" 200 200 60 H I L C N N
 F3 "http://www.st.com/content/ccc/resource/technical/document/datasheet/c4/11/28/86/e6/26/44/b3/DM00112632.pdf/files/DM00112632.pdf/jcr:content/translations/en.DM00112632.pdf" 200 300 60 H I L C N N
 F4 "497-14702-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -140,7 +140,7 @@ F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/c4/11/28
 F9 "/product-detail/en/stmicroelectronics/VL6180XV0NR-1/497-14702-1-ND/4854910" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SENSOR OPT AMBIENT 12SMD" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 400 200 -300 0 1 0 f
 X GPIO1 1 300 100 100 L 50 50 1 1 B
@@ -158,11 +158,11 @@ X AVSS 12 0 -400 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# APDS-9960
+# APDS-9960_Obsolete
 #
-DEF APDS-9960 U 0 20 Y Y 1 F N
+DEF APDS-9960_Obsolete U 0 20 Y Y 1 F N
 F0 "U" 100 350 60 H V C C N N
-F1 "APDS-9960" 0 -350 60 H V L C N N
+F1 "APDS-9960_Obsolete" 0 -350 60 H V L C N N
 F2 "digikey-footprints:Ambient_Prox_APDS-9960" 200 200 60 H I L C N N
 F3 "https://docs.broadcom.com/docs/AV02-4191EN" 200 300 60 H I L C N N
 F4 "516-3480-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -173,7 +173,7 @@ F8 "https://docs.broadcom.com/docs/AV02-4191EN" 200 800 60 H I L CNN "DK_Datashe
 F9 "/product-detail/en/broadcom-limited/APDS-9960/516-3480-1-ND/6677150" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SENSOR OPT 560NM AMBIENT MODULE" 200 1000 60 H I L CNN "Description"
 F11 "Broadcom Limited" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -200 300 200 -300 0 1 0 f
 X SDA 1 -300 100 100 R 50 50 1 1 B

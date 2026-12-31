@@ -2341,7 +2341,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BC118_1103394"
+	(symbol "BC118_1103394_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2361,7 +2361,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC118_1103394"
+		(property "Value" "BC118_1103394_Obsolete"
 			(at -1.1938 14.0716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2492,7 +2492,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2515,7 +2515,7 @@
 				)
 			)
 		)
-		(symbol "BC118_1103394_0_1"
+		(symbol "BC118_1103394_Obsolete_0_1"
 			(rectangle
 				(start -20.32 12.7)
 				(end 17.78 -20.32)
@@ -2528,7 +2528,7 @@
 				)
 			)
 		)
-		(symbol "BC118_1103394_1_1"
+		(symbol "BC118_1103394_Obsolete_1_1"
 			(pin power_in line
 				(at -17.78 -22.86 90)
 				(length 2.54)
@@ -5983,7 +5983,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BLE113-A-M256K"
+	(symbol "BLE113-A-M256K_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -6003,7 +6003,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BLE113-A-M256K"
+		(property "Value" "BLE113-A-M256K_Obsolete"
 			(at -7.62 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6133,7 +6133,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,7 +6156,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-M256K_0_1"
+		(symbol "BLE113-A-M256K_Obsolete_0_1"
 			(rectangle
 				(start -22.86 15.24)
 				(end 5.08 -20.32)
@@ -6169,7 +6169,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-M256K_1_1"
+		(symbol "BLE113-A-M256K_Obsolete_1_1"
 			(pin power_in line
 				(at -20.32 -22.86 90)
 				(length 2.54)
@@ -6823,7 +6823,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BLE113-A-V1"
+	(symbol "BLE113-A-V1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -6842,7 +6842,7 @@
 				)
 			)
 		)
-		(property "Value" "BLE113-A-V1"
+		(property "Value" "BLE113-A-V1_Obsolete"
 			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6972,7 +6972,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6995,7 +6995,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-V1_0_1"
+		(symbol "BLE113-A-V1_Obsolete_0_1"
 			(rectangle
 				(start -12.7 20.32)
 				(end 15.24 -20.32)
@@ -7008,7 +7008,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-V1_1_1"
+		(symbol "BLE113-A-V1_Obsolete_1_1"
 			(pin power_in line
 				(at -10.16 -22.86 90)
 				(length 2.54)
@@ -8500,7 +8500,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BM77SPPS3MC2-0007AA"
+	(symbol "BM77SPPS3MC2-0007AA_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -8520,7 +8520,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BM77SPPS3MC2-0007AA"
+		(property "Value" "BM77SPPS3MC2-0007AA_Obsolete"
 			(at 6.0198 -31.8516 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +8651,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8674,7 @@
 				)
 			)
 		)
-		(symbol "BM77SPPS3MC2-0007AA_1_1"
+		(symbol "BM77SPPS3MC2-0007AA_Obsolete_1_1"
 			(rectangle
 				(start -10.16 12.7)
 				(end 12.7 -30.48)
@@ -13687,7 +13687,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MRF24WG0MA-I_RM"
+	(symbol "MRF24WG0MA-I_RM_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -13707,7 +13707,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MRF24WG0MA-I_RM"
+		(property "Value" "MRF24WG0MA-I_RM_Obsolete"
 			(at 8.255 -19.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13838,7 +13838,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13861,7 +13861,7 @@
 				)
 			)
 		)
-		(symbol "MRF24WG0MA-I_RM_0_1"
+		(symbol "MRF24WG0MA-I_RM_Obsolete_0_1"
 			(rectangle
 				(start -15.24 17.78)
 				(end 15.24 -17.78)
@@ -13874,7 +13874,7 @@
 				)
 			)
 		)
-		(symbol "MRF24WG0MA-I_RM_1_1"
+		(symbol "MRF24WG0MA-I_RM_Obsolete_1_1"
 			(pin power_in line
 				(at -10.16 -20.32 90)
 				(length 2.54)
@@ -23546,7 +23546,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN4677-V_RM100"
+	(symbol "RN4677-V_RM100_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -23566,7 +23566,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RN4677-V_RM100"
+		(property "Value" "RN4677-V_RM100_Obsolete"
 			(at 7.8994 -16.4592 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23697,7 +23697,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23720,7 +23720,7 @@
 				)
 			)
 		)
-		(symbol "RN4677-V_RM100_0_1"
+		(symbol "RN4677-V_RM100_Obsolete_0_1"
 			(rectangle
 				(start -7.62 27.94)
 				(end 12.7 -15.24)
@@ -23733,7 +23733,7 @@
 				)
 			)
 		)
-		(symbol "RN4677-V_RM100_1_1"
+		(symbol "RN4677-V_RM100_Obsolete_1_1"
 			(pin power_in line
 				(at -5.08 -17.78 90)
 				(length 2.54)

@@ -1,6 +1,6 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP PCF8523T_1_118
+$CMP PCF8523T_1_118_Obsolete
 D IC RTC CLK/CALENDAR I2C 8-SOIC
 K 568-5306-1-ND 
 F https://www.nxp.com/docs/en/data-sheet/PCF8523.pdf

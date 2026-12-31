@@ -24,13 +24,13 @@ K 475-1259-1-ND
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2496447/SFH%205711.pdf
 $ENDCMP
 #
-$CMP VL6180XV0NR_1
+$CMP VL6180XV0NR_1_Obsolete
 D SENSOR OPT AMBIENT 12SMD
 K 497-14702-1-ND FlightSense™
 F http://www.st.com/content/ccc/resource/technical/document/datasheet/c4/11/28/86/e6/26/44/b3/DM00112632.pdf/files/DM00112632.pdf/jcr:content/translations/en.DM00112632.pdf
 $ENDCMP
 #
-$CMP APDS-9960
+$CMP APDS-9960_Obsolete
 D SENSOR OPT 560NM AMBIENT MODULE
 K 516-3480-1-ND 
 F https://docs.broadcom.com/docs/AV02-4191EN

@@ -17742,7 +17742,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "2040210-1_NonStock"
+	(symbol "2040210-1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -17761,7 +17761,7 @@
 				)
 			)
 		)
-		(property "Value" "2040210-1_NonStock"
+		(property "Value" "2040210-1_Obsolete"
 			(at 0.635 -31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17891,7 +17891,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active NonStock"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17914,7 +17914,7 @@
 				)
 			)
 		)
-		(symbol "2040210-1_NonStock_0_1"
+		(symbol "2040210-1_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -10.16 10.16) (xy -2.54 8.89)
@@ -19677,7 +19677,7 @@
 				)
 			)
 		)
-		(symbol "2040210-1_NonStock_1_1"
+		(symbol "2040210-1_Obsolete_1_1"
 			(pin passive line
 				(at -12.7 10.16 0)
 				(length 2.54)
@@ -48971,7 +48971,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "UX60-MB-5ST"
+	(symbol "UX60-MB-5ST_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -48990,7 +48990,7 @@
 				)
 			)
 		)
-		(property "Value" "UX60-MB-5ST"
+		(property "Value" "UX60-MB-5ST_Obsolete"
 			(at -8.255 -5.715 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49120,7 +49120,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49143,7 +49143,7 @@
 				)
 			)
 		)
-		(symbol "UX60-MB-5ST_0_1"
+		(symbol "UX60-MB-5ST_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -4.445 5.588) (xy -4.445 -5.588)
@@ -49409,7 +49409,7 @@
 				)
 			)
 		)
-		(symbol "UX60-MB-5ST_1_1"
+		(symbol "UX60-MB-5ST_Obsolete_1_1"
 			(pin passive line
 				(at 7.62 5.08 180)
 				(length 2.667)

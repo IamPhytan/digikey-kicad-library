@@ -184,11 +184,11 @@ X VCCB 14 0 500 100 D 50 40 1 1 W
 ENDDRAW
 ENDDEF
 #
-# PCA9306D_118
+# PCA9306D_118_Obsolete
 #
-DEF PCA9306D_118 U 0 20 Y Y 1 F N
+DEF PCA9306D_118_Obsolete U 0 20 Y Y 1 F N
 F0 "U" -200 450 60 H V C C N N
-F1 "PCA9306D_118" -100 550 60 H V R C N N
+F1 "PCA9306D_118_Obsolete" -100 550 60 H V R C N N
 F2 "digikey-footprints:SOIC-8_W3.9mm" 200 200 60 H I L C N N
 F3 "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf" 200 300 60 H I L C N N
 F4 "568-4215-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -199,7 +199,7 @@ F8 "https://www.nxp.com/docs/en/data-sheet/PCA9306.pdf" 200 800 60 H I L CNN "DK
 F9 "/product-detail/en/nxp-usa-inc/PCA9306D,118/568-4215-1-ND/1638362" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC TRNSLTR BIDIRECTIONAL 8SO" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 400 200 -200 0 1 0 f
 X GND 1 0 -300 100 U 50 50 1 1 W

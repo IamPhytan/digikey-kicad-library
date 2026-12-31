@@ -2714,11 +2714,11 @@ X ~ SH -300 -875 100 U 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# 2040210-1_NonStock
+# 2040210-1_Obsolete
 #
-DEF 2040210-1_NonStock J 0 40 Y Y 1 F N
+DEF 2040210-1_Obsolete J 0 40 Y Y 1 F N
 F0 "J" -325 800 60 H V C C N N
-F1 "2040210-1_NonStock" 25 -1250 60 H V C C N N
+F1 "2040210-1_Obsolete" 25 -1250 60 H V C C N N
 F2 "digikey-footprints:DisplayPort_2040210-1" 200 200 60 H I L C N N
 F3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2040210&DocType=Customer+Drawing&DocLang=Japanese" 200 300 60 H I L C N N
 F4 "A99344-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2729,7 +2729,7 @@ F8 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&D
 F9 "/product-detail/en/te-connectivity-amp-connectors/2040210-1/A99344-ND/1930791" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "CONN RCP 1.1A DISPLAYPORT 20P RA" 200 1000 60 H I L CNN "Description"
 F11 "TE Connectivity AMP Connectors" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active NonStock" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 P 2 0 1 0 -400 -500 -100 -550 N
 P 2 0 1 0 -400 -400 -100 -450 N
@@ -3273,11 +3273,11 @@ X ~ SH -200 -950 110 U 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# UX60-MB-5ST
+# UX60-MB-5ST_Obsolete
 #
-DEF UX60-MB-5ST J 0 40 Y Y 1 F N
+DEF UX60-MB-5ST_Obsolete J 0 40 Y Y 1 F N
 F0 "J" -225 500 60 H V C C N N
-F1 "UX60-MB-5ST" -325 -225 60 V V C C N N
+F1 "UX60-MB-5ST_Obsolete" -325 -225 60 V V C C N N
 F2 "digikey-footprints:USB_Mini_B_Female_UX60-MB-5ST" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Hirose%20PDFs/UX%20Series.pdf" 200 300 60 H I L C N N
 F4 "H2959CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -3288,7 +3288,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/Hirose%20PDFs/UX%20Series.pdf" 2
 F9 "/product-detail/en/hirose-electric-co-ltd/UX60-MB-5ST/H2959CT-ND/597538" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "CONN RCPT USB2.0 MINI B SMD R/A" 200 1000 60 H I L CNN "Description"
 F11 "Hirose Electric Co Ltd" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -15 -225 -105 -175 0 1 0 F
 S -15 -125 -105 -75 0 1 0 F

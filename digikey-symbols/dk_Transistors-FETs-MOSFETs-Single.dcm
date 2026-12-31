@@ -1,6 +1,6 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP 2N7002P_215
+$CMP 2N7002P_215_NRND
 D MOSFET N-CH 60V 0.36A SOT-23
 K 1727-4692-1-ND 
 F https://assets.nexperia.com/documents/data-sheet/2N7002P.pdf

@@ -2589,7 +2589,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "2N7002P_215"
+	(symbol "2N7002P_215_NRND"
 		(pin_names
 			(offset 0)
 		)
@@ -2609,7 +2609,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2N7002P_215"
+		(property "Value" "2N7002P_215_NRND"
 			(at 3.4544 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2739,7 +2739,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2762,7 +2762,7 @@
 				)
 			)
 		)
-		(symbol "2N7002P_215_0_1"
+		(symbol "2N7002P_215_NRND_0_1"
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -2868,7 +2868,7 @@
 				)
 			)
 		)
-		(symbol "2N7002P_215_1_1"
+		(symbol "2N7002P_215_NRND_1_1"
 			(polyline
 				(pts
 					(xy -2.54 1.905) (xy -2.54 0.889)

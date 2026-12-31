@@ -26,11 +26,11 @@ X DOUT 4 400 0 200 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# 28086
+# 28086_Obsolete
 #
-DEF 28086 D 0 40 Y Y 1 F N
+DEF 28086_Obsolete D 0 40 Y Y 1 F N
 F0 "D" -250 200 60 H V L C N N
-F1 "28086" 150 -350 60 H V L B N N
+F1 "28086_Obsolete" 150 -350 60 H V L B N N
 F2 "digikey-footprints:LED_Breakout_Parallax_WS2812B" 200 200 60 H I L C N N
 F3 "https://www.parallax.com/sites/default/files/downloads/28085-WS2812B-RGB-LED-Datasheet.pdf" 200 300 60 H I L C N N
 F4 "28086-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -41,7 +41,7 @@ F8 "https://www.parallax.com/sites/default/files/downloads/28085-WS2812B-RGB-LED
 F9 "/product-detail/en/parallax-inc/28086/28086-ND/5030529" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ADDRESS LED MODULE SER RGB 10PK" 200 1000 60 H I L CNN "Description"
 F11 "Parallax Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -250 150 350 -250 0 1 0 f
 X SI 1 -400 0 150 R 50 50 1 1 I

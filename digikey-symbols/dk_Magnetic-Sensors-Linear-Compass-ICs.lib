@@ -25,11 +25,11 @@ X GND 3 100 -300 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# LIS3MDLTR
+# LIS3MDLTR_Obsolete
 #
-DEF LIS3MDLTR U 0 40 Y Y 1 F N
+DEF LIS3MDLTR_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -350 450 60 H V C C N N
-F1 "LIS3MDLTR" 200 -600 60 H V L C N N
+F1 "LIS3MDLTR_Obsolete" 200 -600 60 H V L C N N
 F2 "digikey-footprints:VFLGA-12_2x2mm" 200 200 60 H I L C N N
 F3 "http://www.st.com/content/ccc/resource/technical/document/datasheet/54/2a/85/76/e3/97/42/18/DM00075867.pdf/files/DM00075867.pdf/jcr:content/translations/en.DM00075867.pdf" 200 300 60 H I L C N N
 F4 "497-13892-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -40,7 +40,7 @@ F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/54/2a/85
 F9 "/product-detail/en/stmicroelectronics/LIS3MDLTR/497-13892-1-ND/4309737" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SENSOR MR I2C/SPI 12LGA" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 400 400 -500 0 1 0 f
 X SCL/SPC 1 -500 100 100 R 50 50 1 1 I

@@ -1689,7 +1689,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PCA9685PW_112"
+	(symbol "PCA9685PW_112_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -1709,7 +1709,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PCA9685PW_112"
+		(property "Value" "PCA9685PW_112_Obsolete"
 			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1839,7 +1839,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1862,7 +1862,7 @@
 				)
 			)
 		)
-		(symbol "PCA9685PW_112_0_1"
+		(symbol "PCA9685PW_112_Obsolete_0_1"
 			(rectangle
 				(start -10.16 20.32)
 				(end 7.62 -22.86)
@@ -1875,7 +1875,7 @@
 				)
 			)
 		)
-		(symbol "PCA9685PW_112_1_1"
+		(symbol "PCA9685PW_112_Obsolete_1_1"
 			(pin input line
 				(at -12.7 12.7 0)
 				(length 2.54)

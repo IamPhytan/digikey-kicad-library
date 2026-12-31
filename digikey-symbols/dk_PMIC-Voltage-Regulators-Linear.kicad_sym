@@ -1184,7 +1184,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "L4931CD120-TR"
+	(symbol "L4931CD120-TR_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1200,7 +1200,7 @@
 				)
 			)
 		)
-		(property "Value" "L4931CD120-TR"
+		(property "Value" "L4931CD120-TR_Obsolete"
 			(at -2.54 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1331,7 +1331,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1354,7 +1354,7 @@
 				)
 			)
 		)
-		(symbol "L4931CD120-TR_0_1"
+		(symbol "L4931CD120-TR_Obsolete_0_1"
 			(rectangle
 				(start -5.08 5.08)
 				(end 7.62 -7.62)
@@ -1367,7 +1367,7 @@
 				)
 			)
 		)
-		(symbol "L4931CD120-TR_1_1"
+		(symbol "L4931CD120-TR_Obsolete_1_1"
 			(pin power_out line
 				(at 10.16 2.54 180)
 				(length 2.54)

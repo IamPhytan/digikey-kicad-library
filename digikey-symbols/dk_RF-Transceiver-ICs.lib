@@ -113,11 +113,11 @@ X DVDD 19 700 -400 200 L 50 50 1 1 w
 ENDDRAW
 ENDDEF
 #
-# NRF51822-QFAA-T
+# NRF51822-QFAA-T_NRND
 #
-DEF NRF51822-QFAA-T U 0 40 Y Y 1 F N
+DEF NRF51822-QFAA-T_NRND U 0 40 Y Y 1 F N
 F0 "U" -650 1800 60 H V C C N N
-F1 "NRF51822-QFAA-T" 900 -2400 60 H V C C N N
+F1 "NRF51822-QFAA-T_NRND" 900 -2400 60 H V C C N N
 F2 "digikey-footprints:QFN-48-1EP_6x6mm" 200 200 60 H I L C N N
 F3 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 300 60 H I L C N N
 F4 "1490-1024-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -128,7 +128,7 @@ F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L 
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAA-T/1490-1024-ND/4626388" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -237,11 +237,11 @@ X AVDD 29 100 800 200 D 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# NRF51822-QFAA-R7
+# NRF51822-QFAA-R7_NRND
 #
-DEF NRF51822-QFAA-R7 U 0 40 Y Y 1 F N
+DEF NRF51822-QFAA-R7_NRND U 0 40 Y Y 1 F N
 F0 "U" -700 1800 60 H V C C N N
-F1 "NRF51822-QFAA-R7" 950 -2400 60 H V C C N N
+F1 "NRF51822-QFAA-R7_NRND" 950 -2400 60 H V C C N N
 F2 "digikey-footprints:QFN-48-1EP_6x6mm" 200 200 60 H I L C N N
 F3 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 300 60 H I L C N N
 F4 "1490-1031-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -252,7 +252,7 @@ F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L 
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAA-R7/1490-1031-1-ND/4626399" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -307,11 +307,11 @@ X EP_GND 49 300 -2300 200 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# NRF51822-QFAB-R7
+# NRF51822-QFAB-R7_NRND
 #
-DEF NRF51822-QFAB-R7 U 0 40 Y Y 1 F N
+DEF NRF51822-QFAB-R7_NRND U 0 40 Y Y 1 F N
 F0 "U" -650 1800 60 H V C C N N
-F1 "NRF51822-QFAB-R7" 800 -2450 60 H V C C N N
+F1 "NRF51822-QFAB-R7_NRND" 800 -2450 60 H V C C N N
 F2 "digikey-footprints:QFN-48-1EP_6x6mm" 200 200 60 H I L C N N
 F3 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 300 60 H I L C N N
 F4 "1490-1032-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -322,7 +322,7 @@ F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L 
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAB-R7/1490-1032-1-ND/4626400" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -419,11 +419,11 @@ X DVDD 19 500 -400 200 L 50 50 1 1 w
 ENDDRAW
 ENDDEF
 #
-# NRF51422-QFAC-R
+# NRF51422-QFAC-R_NRND
 #
-DEF NRF51422-QFAC-R U 0 40 Y Y 1 F N
+DEF NRF51422-QFAC-R_NRND U 0 40 Y Y 1 F N
 F0 "U" -700 1800 60 H V C C N N
-F1 "NRF51422-QFAC-R" 1000 -2400 60 H V C C N N
+F1 "NRF51422-QFAC-R_NRND" 1000 -2400 60 H V C C N N
 F2 "digikey-footprints:QFN-48-1EP_6x6mm" 200 200 60 H I L C N N
 F3 "https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF51422PSv32.pdf" 200 300 60 H I L C N N
 F4 "1490-1040-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -434,7 +434,7 @@ F8 "https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF51422PSv32.p
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51422-QFAC-R/1490-1040-1-ND/5044280" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -572,11 +572,11 @@ X P0.05 H9 -500 -2300 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# NRF51822-QFAC-R
+# NRF51822-QFAC-R_NRND
 #
-DEF NRF51822-QFAC-R U 0 40 Y Y 1 F N
+DEF NRF51822-QFAC-R_NRND U 0 40 Y Y 1 F N
 F0 "U" -700 1800 60 H V C C N N
-F1 "NRF51822-QFAC-R" 850 -2400 60 H V C C N N
+F1 "NRF51822-QFAC-R_NRND" 850 -2400 60 H V C C N N
 F2 "digikey-footprints:QFN-48-1EP_6x6mm" 200 200 60 H I L C N N
 F3 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 300 60 H I L C N N
 F4 "1490-1042-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -587,7 +587,7 @@ F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L 
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R/1490-1042-1-ND/5044282" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -642,11 +642,11 @@ X EP_GND 49 200 -2300 200 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# NRF51822-QFAC-R7
+# NRF51822-QFAC-R7_NRND
 #
-DEF NRF51822-QFAC-R7 U 0 40 Y Y 1 F N
+DEF NRF51822-QFAC-R7_NRND U 0 40 Y Y 1 F N
 F0 "U" -700 1750 60 H V C C N N
-F1 "NRF51822-QFAC-R7" 900 -2400 60 H V C C N N
+F1 "NRF51822-QFAC-R7_NRND" 900 -2400 60 H V C C N N
 F2 "digikey-footprints:QFN-48-1EP_6x6mm" 200 200 60 H I L C N N
 F3 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 300 60 H I L C N N
 F4 "1490-1049-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -657,7 +657,7 @@ F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L 
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R7/1490-1049-1-ND/5125206" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W

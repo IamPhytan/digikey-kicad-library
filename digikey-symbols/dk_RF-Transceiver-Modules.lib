@@ -104,11 +104,11 @@ X RESET 29 -500 200 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# BLE113-A-V1
+# BLE113-A-V1_Obsolete
 #
-DEF BLE113-A-V1 MOD 0 40 Y Y 1 F N
+DEF BLE113-A-V1_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -450 850 60 H V C C N N
-F1 "BLE113-A-V1" 0 0 60 V V C C N N
+F1 "BLE113-A-V1_Obsolete" 0 0 60 V V C C N N
 F2 "digikey-footprints:Bluetooth_Module_BLE113-A-V1" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113.pdf" 200 300 60 H I L C N N
 F4 "1446-1028-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -119,7 +119,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113.pdf" 200 
 F9 "/product-detail/en/silicon-labs/BLE113-A-V1/1446-1028-1-ND/4245526" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Silicon Labs" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -500 800 600 -800 0 1 0 f
 X GND 1 -400 -900 100 U 50 50 1 1 W
@@ -291,11 +291,11 @@ X ANT 49 800 400 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# BLE113-A-M256K
+# BLE113-A-M256K_Obsolete
 #
-DEF BLE113-A-M256K MOD 0 40 Y Y 1 F N
+DEF BLE113-A-M256K_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -903 646 60 H V L C N N
-F1 "BLE113-A-M256K" -300 0 60 V V C C N N
+F1 "BLE113-A-M256K_Obsolete" -300 0 60 V V C C N N
 F2 "digikey-footprints:Bluetooth_Module_BLE113-A-M256K" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113_DS_V1.45.pdf" 200 300 60 H I L C N N
 F4 "1446-1035-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -306,7 +306,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113_DS_V1.45.
 F9 "/product-detail/en/silicon-labs/BLE113-A-M256K/1446-1035-1-ND/4806562" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Silicon Labs" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -900 600 200 -800 0 1 0 f
 X GND 1 -800 -900 100 U 50 50 1 1 W
@@ -716,11 +716,11 @@ X PCM_IN 49 -700 -900 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# BC118_1103394
+# BC118_1103394_Obsolete
 #
-DEF BC118_1103394 MOD 0 40 Y Y 1 F N
+DEF BC118_1103394_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -807 554 60 H V L C N N
-F1 "BC118_1103394" -47 554 60 H V L C N N
+F1 "BC118_1103394_Obsolete" -47 554 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_BC118" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueCreation%20PDFs/BC118_DS.pdf" 200 300 60 H I L C N N
 F4 "1495-1003-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -731,7 +731,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueCreation%20PDFs/BC118_DS.pdf
 F9 "/product-detail/en/sierra-wireless/BC118_1103394/1495-1003-1-ND/4860037" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Sierra Wireless" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 500 700 -800 0 1 0 f
 X GND 1 -700 -900 100 U 50 50 1 1 W
@@ -2145,11 +2145,11 @@ X SIO_27/NC 39 900 -900 200 L 50 50 1 1 N
 ENDDRAW
 ENDDEF
 #
-# BM77SPPS3MC2-0007AA
+# BM77SPPS3MC2-0007AA_Obsolete
 #
-DEF BM77SPPS3MC2-0007AA MOD 0 40 Y Y 1 F N
+DEF BM77SPPS3MC2-0007AA_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -177 552 60 H V R C N N
-F1 "BM77SPPS3MC2-0007AA" 237 -1254 60 H V L C N N
+F1 "BM77SPPS3MC2-0007AA_Obsolete" 237 -1254 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_BM77" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572189" 200 300 60 H I L C N N
 F4 "BM77SPPS3MC2-0007AA-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2160,7 +2160,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572189" 200
 F9 "/product-detail/en/microchip-technology/BM77SPPS3MC2-0007AA/BM77SPPS3MC2-0007AA-ND/5032945" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 500 500 -1200 1 1 0 f
 X GND 1 -300 -1300 100 U 50 50 1 1 W
@@ -2265,11 +2265,11 @@ X GND 12 0 -400 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# MRF24WG0MA-I_RM
+# MRF24WG0MA-I_RM_Obsolete
 #
-DEF MRF24WG0MA-I_RM MOD 0 40 Y Y 1 F N
+DEF MRF24WG0MA-I_RM_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -602 748 60 H V L C N N
-F1 "MRF24WG0MA-I_RM" 325 -749 60 H V L C N N
+F1 "MRF24WG0MA-I_RM_Obsolete" 325 -749 60 H V L C N N
 F2 "digikey-footprints:WiFi_Module_MRF24WG0MA" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342" 200 300 60 H I L C N N
 F4 "MRF24WG0MA-I/RM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2280,7 +2280,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342" 200
 F9 "/product-detail/en/microchip-technology/MRF24WG0MA-I-RM/MRF24WG0MA-I-RM-ND/3872301" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -600 700 600 -700 0 1 0 f
 X GND 1 -400 -800 100 U 50 50 1 1 W
@@ -2606,11 +2606,11 @@ X GND 29 100 -1000 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# RN4677-V_RM100
+# RN4677-V_RM100_Obsolete
 #
-DEF RN4677-V_RM100 MOD 0 40 Y Y 1 F N
+DEF RN4677-V_RM100_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -168 1143 60 H V R C N N
-F1 "RN4677-V_RM100" 311 -648 60 H V L C N N
+F1 "RN4677-V_RM100_Obsolete" 311 -648 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN4677-VRM100" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en574083" 200 300 60 H I L C N N
 F4 "RN4677-V/RM100-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2621,7 +2621,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en574083" 200
 F9 "/product-detail/en/microchip-technology/RN4677-V-RM100/RN4677-V-RM100-ND/5323580" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 1100 500 -600 0 1 0 f
 X GND 1 -200 -700 100 U 50 50 1 1 W

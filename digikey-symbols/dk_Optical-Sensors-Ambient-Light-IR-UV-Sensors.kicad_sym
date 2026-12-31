@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "APDS-9960"
+	(symbol "APDS-9960_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "APDS-9960"
+		(property "Value" "APDS-9960_Obsolete"
 			(at 0 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149,7 +149,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(symbol "APDS-9960_0_1"
+		(symbol "APDS-9960_Obsolete_0_1"
 			(rectangle
 				(start -5.08 7.62)
 				(end 5.08 -7.62)
@@ -185,7 +185,7 @@
 				)
 			)
 		)
-		(symbol "APDS-9960_1_1"
+		(symbol "APDS-9960_Obsolete_1_1"
 			(pin bidirectional line
 				(at -7.62 2.54 0)
 				(length 2.54)
@@ -2577,7 +2577,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "VL6180XV0NR_1"
+	(symbol "VL6180XV0NR_1_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2593,7 +2593,7 @@
 				)
 			)
 		)
-		(property "Value" "VL6180XV0NR_1"
+		(property "Value" "VL6180XV0NR_1_Obsolete"
 			(at 2.54 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2724,7 +2724,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2736,7 +2736,7 @@
 				(justify left)
 			)
 		)
-		(symbol "VL6180XV0NR_1_0_1"
+		(symbol "VL6180XV0NR_1_Obsolete_0_1"
 			(rectangle
 				(start -7.62 10.16)
 				(end 5.08 -7.62)
@@ -2749,7 +2749,7 @@
 				)
 			)
 		)
-		(symbol "VL6180XV0NR_1_1_1"
+		(symbol "VL6180XV0NR_1_Obsolete_1_1"
 			(pin bidirectional line
 				(at 7.62 2.54 180)
 				(length 2.54)
