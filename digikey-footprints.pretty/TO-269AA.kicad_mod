@@ -5,7 +5,7 @@
 	(layer "F.Cu")
 	(descr "http://www.mccsemi.com/up_pdf/MB05S-MB10S(MBS-1).pdf")
 	(property "Reference" "REF**"
-		(at 0 -4.9 0)
+		(at 0 -5.5 0)
 		(layer "F.SilkS")
 		(uuid "ddae1a30-0fe0-4d2c-83b9-3d6783bd26b4")
 		(effects
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "TO-269AA"
-		(at 0 5 0)
+		(at 0 5.6 0)
 		(layer "F.Fab")
 		(uuid "b499fcec-6a69-443e-9460-74117b4dadc4")
 		(effects
@@ -95,8 +95,8 @@
 		(uuid "d922f615-302e-4823-8abc-3fd9fb47c2e1")
 	)
 	(fp_line
-		(start -2.18186 2.19202)
-		(end -2.18186 2.42824)
+		(start -2.1819 2.192)
+		(end -2.1819 2.4282)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -105,7 +105,7 @@
 		(uuid "65bacae1-526a-4c1d-a73b-050a55231986")
 	)
 	(fp_line
-		(start 2.1 -2.2)
+		(start 2.2 -2.2)
 		(end 2.6 -2.2)
 		(stroke
 			(width 0.1)
@@ -145,8 +145,8 @@
 		(uuid "d5854dce-0711-49d8-9328-103872077de5")
 	)
 	(fp_line
-		(start -2.75 -4)
-		(end -2.75 4)
+		(start -2.75 -4.55)
+		(end -2.75 4.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -155,8 +155,8 @@
 		(uuid "96aa3c82-dae1-4b0c-95ba-9ce4c7f06185")
 	)
 	(fp_line
-		(start 2.75 -4)
-		(end -2.75 -4)
+		(start 2.75 -4.55)
+		(end -2.75 -4.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -165,8 +165,8 @@
 		(uuid "cd3a27d5-53c4-4a63-a36d-2f249b150277")
 	)
 	(fp_line
-		(start 2.75 -4)
-		(end 2.75 4)
+		(start 2.75 -4.55)
+		(end 2.75 4.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -175,8 +175,8 @@
 		(uuid "b657166e-f185-4620-b308-503a96591a47")
 	)
 	(fp_line
-		(start 2.75 4)
-		(end -2.75 4)
+		(start 2.75 4.55)
+		(end -2.75 4.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -236,26 +236,26 @@
 		)
 	)
 	(pad "1" smd rect
-		(at -1.335 2.85)
-		(size 0.8 1.4)
+		(at -1.27 3.25)
+		(size 1.55 2.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c044f7ef-a751-40bb-817e-9a1295eb17ee")
 	)
 	(pad "2" smd rect
-		(at 1.335 2.85)
-		(size 0.8 1.4)
+		(at 1.27 3.25)
+		(size 1.55 2.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "78ab2100-745e-44ae-819a-6bc7c1f00d94")
 	)
 	(pad "3" smd rect
-		(at 1.335 -2.85)
-		(size 0.8 1.4)
+		(at 1.27 -3.25)
+		(size 1.55 2.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ea93ffee-88bc-4afd-a1dc-8ac00a7f6f0f")
 	)
 	(pad "4" smd rect
-		(at -1.335 -2.85)
-		(size 0.8 1.4)
+		(at -1.27 -3.25)
+		(size 1.55 2.1)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "fb1b3364-2f7e-4810-98a2-1637ccb21a42")
 	)

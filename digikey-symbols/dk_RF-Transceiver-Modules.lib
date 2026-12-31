@@ -1049,11 +1049,11 @@ X PO.21 39 800 -200 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# ESP32-WROOM-32
+# ESP32-WROOM-32_NRND
 #
-DEF ESP32-WROOM-32 MOD 0 40 Y Y 1 F N
+DEF ESP32-WROOM-32_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -400 50 60 H V L C N N
-F1 "ESP32-WROOM-32" 200 -1000 60 V V C C N N
+F1 "ESP32-WROOM-32_NRND" 200 -1000 60 V V C C N N
 F2 "digikey-footprints:ESP32-WROOM-32" 200 200 60 H I L C N N
 F3 "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf" 200 300 60 H I L C N N
 F4 "1904-1010-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1064,7 +1064,7 @@ F8 "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_d
 F9 "/product-detail/en/espressif-systems/ESP32-WROOM-32/1904-1010-1-ND/8544305" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SMD MODULE, ESP32-D0WDQ6, 32MBIT" 200 1000 60 H I L CNN "Description"
 F11 "Espressif Systems" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 0 800 -2000 0 1 0 f
 X GND 1 0 -2100 100 U 50 50 1 1 W

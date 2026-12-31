@@ -120,7 +120,7 @@ K 1604-1006-1-ND BMD-300
 F http://go.rigado.com/BMD-300-Data-Sheet
 $ENDCMP
 #
-$CMP ESP32-WROOM-32
+$CMP ESP32-WROOM-32_NRND
 D SMD MODULE, ESP32-D0WDQ6, 32MBIT
 K 1904-1010-1-ND *
 F https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf

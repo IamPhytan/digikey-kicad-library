@@ -746,7 +746,7 @@ ENDDEF
 DEF LTST-C230KFKT D 0 0 Y Y 1 F N
 F0 "D" -150 100 60 H V C C N N
 F1 "LTST-C230KFKT" -50 -150 60 H V C C N N
-F2 "digikey-footprints:1206" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_1206_ReverseMount_Hole2.0x2.6mm" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C230KFKT_5-24-06.pdf" 200 300 60 H I L C N N
 F4 "160-2025-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C230KFKT" 200 500 60 H I L CNN "MPN"

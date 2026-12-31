@@ -242,7 +242,7 @@
 		(uuid "26c44862-b0be-49ea-ad69-20c0d5df8ab9")
 	)
 	(pad "" smd trapezoid
-		(at 3.6 -2.25)
+		(at 3.4 -2.25)
 		(size 1.6 3)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5d156397-2f92-44ff-8670-cd015ec38fb6")

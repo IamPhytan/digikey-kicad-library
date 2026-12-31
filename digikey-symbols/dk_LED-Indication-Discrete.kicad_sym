@@ -9208,7 +9208,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:1206"
+		(property "Footprint" "digikey-footprints:LED_1206_ReverseMount_Hole2.0x2.6mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -11978,7 +11978,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ESP32-WROOM-32"
+	(symbol "ESP32-WROOM-32_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -11998,7 +11998,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-WROOM-32"
+		(property "Value" "ESP32-WROOM-32_NRND"
 			(at 5.08 -25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12128,7 +12128,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12151,7 +12151,7 @@
 				)
 			)
 		)
-		(symbol "ESP32-WROOM-32_0_1"
+		(symbol "ESP32-WROOM-32_NRND_0_1"
 			(rectangle
 				(start -10.16 0)
 				(end 20.32 -50.8)
@@ -12164,7 +12164,7 @@
 				)
 			)
 		)
-		(symbol "ESP32-WROOM-32_1_1"
+		(symbol "ESP32-WROOM-32_NRND_1_1"
 			(pin power_in line
 				(at 0 -53.34 90)
 				(length 2.54)

@@ -1,0 +1,188 @@
+(footprint "LED_1206_ReverseMount_Hole2.0x2.6mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "http://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C230KFKT_5-24-06.pdf")
+	(property "Reference" "REF**"
+		(at 0.1 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "bf0021d4-3710-4ae2-a478-6eec32657092")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_1206_ReverseMount_Hole2.0x2.6mm"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "daa1c90f-75ee-4426-b3ac-96f39e96f19d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "245a91ab-11d9-4368-b162-b588b9f2a112")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4c37e1e-e5b0-4c9e-9717-f902032f221f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.75 -0.3)
+		(end -2.75 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ff55b9d-10c6-4ba6-b76f-20d1871a7c0a")
+	)
+	(fp_line
+		(start 2.75 -0.3)
+		(end 2.75 0.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a781f514-e1c2-463f-a498-220133aa1853")
+	)
+	(fp_line
+		(start -2.95 -1.55)
+		(end -2.95 1.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0658eef8-66bb-4989-b0cd-7574349691cc")
+	)
+	(fp_line
+		(start -2.95 1.55)
+		(end 2.95 1.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6d2e46ae-e9ad-4643-a5c7-34ae046124ca")
+	)
+	(fp_line
+		(start 2.95 -1.55)
+		(end -2.95 -1.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "08b60b9b-2625-4d60-8ec5-452968f0736b")
+	)
+	(fp_line
+		(start 2.95 1.55)
+		(end 2.95 -1.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "99e3576b-25f3-4b9c-a335-a3a2c7a55042")
+	)
+	(fp_line
+		(start -1.6 -0.8)
+		(end -1.6 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bdfe8d2d-d707-49fb-9193-80fb24352fe6")
+	)
+	(fp_line
+		(start -1.6 -0.8)
+		(end 1.6 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "11067ce4-8611-4eb1-ba9a-af6d31f07661")
+	)
+	(fp_line
+		(start -1.6 0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "075e6516-929b-491f-92a3-27c23a2bf3b1")
+	)
+	(fp_line
+		(start 1.6 -0.8)
+		(end 1.6 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "62185dd0-c237-414a-b615-52b691c83b2c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2683f735-c4c5-49a8-9a69-6909f8dfd182")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.9 0)
+		(size 1.3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7ea740bc-bb31-4acd-b682-89d3c547c723")
+	)
+	(pad "2" smd rect
+		(at 1.9 0)
+		(size 1.3 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0f7d4ccb-6baf-48fb-9cc3-fd3ac2dedafc")
+	)
+	(pad "" np_thru_hole oval
+		(at 0 0)
+		(size 2 2.6)
+		(drill oval 2 2.6)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0b74a35f-65da-4c48-bfa5-5f8508a50758")
+	)
+	(embedded_fonts no)
+)

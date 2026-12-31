@@ -51,8 +51,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -3.2 -2.25)
-		(end -3.35 -2.25)
+		(start -3.2 -2.4)
+		(end -3.35 -2.4)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -82,7 +82,7 @@
 	)
 	(fp_line
 		(start -2.8 -2.65)
-		(end -3.2 -2.25)
+		(end -3.2 -2.4)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -141,8 +141,8 @@
 		(uuid "0611ff3b-bd70-4ecd-a308-8ff5a5967842")
 	)
 	(fp_line
-		(start -3.6 -2.8)
-		(end -3.6 2.8)
+		(start -3.65 -2.8)
+		(end -3.65 2.8)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -151,8 +151,8 @@
 		(uuid "aa5d6838-9ecc-4b09-b075-72f2c5e891cf")
 	)
 	(fp_line
-		(start -3.6 -2.8)
-		(end 3.6 -2.8)
+		(start -3.65 -2.8)
+		(end 3.65 -2.8)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -161,8 +161,8 @@
 		(uuid "e495f89f-8bcc-4821-a783-163b2e0148bb")
 	)
 	(fp_line
-		(start -3.6 2.8)
-		(end 3.6 2.8)
+		(start -3.65 2.8)
+		(end 3.65 2.8)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -171,8 +171,8 @@
 		(uuid "ff6e5908-50c6-48e7-8bf1-b0ab37cf7a6d")
 	)
 	(fp_line
-		(start 3.6 2.8)
-		(end 3.6 -2.8)
+		(start 3.65 2.8)
+		(end 3.65 -2.8)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -242,52 +242,93 @@
 		)
 	)
 	(pad "1" smd rect
-		(at -2.7 -1.905)
-		(size 1.25 0.6)
+		(at -2.875 -1.905)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "28e2646d-f50b-45dc-a5f9-ab47ac40077d")
 	)
 	(pad "2" smd rect
-		(at -2.7 -0.635)
-		(size 1.25 0.6)
+		(at -2.875 -0.635)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ce870d5a-b593-4d6c-b82e-1c26d8f6b929")
 	)
 	(pad "3" smd rect
-		(at -2.7 0.635)
-		(size 1.25 0.6)
+		(at -2.875 0.635)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "748d2d8c-e9f0-418d-a196-c86a4c9af92c")
 	)
 	(pad "4" smd rect
-		(at -2.7 1.905)
-		(size 1.25 0.6)
+		(at -2.875 1.905)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ce3fd343-782e-49df-898c-ab5312e7b735")
 	)
 	(pad "5" smd rect
-		(at 2.7 1.905)
-		(size 1.25 0.6)
+		(at 2.875 1.905)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "3e91e9a9-448c-458e-a29e-733621e92f6b")
 	)
 	(pad "6" smd rect
-		(at 2.7 0.635)
-		(size 1.25 0.6)
+		(at 2.875 0.635)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0987bc6d-0c1e-4ee1-8c04-0d519ccfe8ca")
 	)
 	(pad "7" smd rect
-		(at 2.7 -0.635)
-		(size 1.25 0.6)
+		(at 2.875 -0.635)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ea7e1b96-be27-44ae-8f77-8da834725eff")
 	)
 	(pad "8" smd rect
-		(at 2.7 -1.905)
-		(size 1.25 0.6)
+		(at 2.875 -1.905)
+		(size 1.05 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8c34e48c-8190-4c75-b91a-e63cfd626597")
 	)
+	(pad "4" smd rect
+		(at 0 0)
+		(size 4 4)
+		(layers "F.Cu" "F.Mask")
+		(uuid "7209f204-0c61-4a73-93bb-1b3c23a73bb5")
+	)
+	(pad "" smd rect
+		(at -1 -1)
+		(size 1.55 1.55)
+		(layers "F.Paste")
+		(uuid "7c26e433-bb1b-450c-a306-438a53e62905")
+	)
+	(pad "" smd rect
+		(at -1 1)
+		(size 1.55 1.55)
+		(layers "F.Paste")
+		(uuid "ffdfa49d-8fee-4eca-ae73-5efb0620be92")
+	)
+	(pad "" smd rect
+		(at 1 -1)
+		(size 1.55 1.55)
+		(layers "F.Paste")
+		(uuid "3ebcb1f1-41b6-4780-84a9-8074b18d5f7e")
+	)
+	(pad "" smd rect
+		(at 1 1)
+		(size 1.55 1.55)
+		(layers "F.Paste")
+		(uuid "77f92157-e345-447a-9f10-79a62942683b")
+	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_6x5mm_P1.27mm_EP4x4mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
