@@ -224,6 +224,27 @@
 			)
 		)
 	)
+	(fp_line
+		(start -3.2 3.18)
+		(end 35 3.18)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8c6703ef-3b5f-446a-a333-18a5b93b27b7")
+	)
+	(fp_text user "PCB Edge"
+		(at 29 3.95 0)
+		(layer "Dwgs.User")
+		(uuid "d1707488-9fb6-4fe9-97d6-b46c1f18a396")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
 	(pad "1" thru_hole rect
 		(at 6.38 -5.34)
 		(size 1.4 1.4)
