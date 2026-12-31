@@ -31,11 +31,11 @@ X SHLD 9 -600 -500 100 R 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# 5045200691
+# 5045200691_Obsolete
 #
-DEF 5045200691 J 0 40 Y Y 1 F N
+DEF 5045200691_Obsolete J 0 40 Y Y 1 F N
 F0 "J" -200 400 60 H V C C N N
-F1 "5045200691" 200 -500 60 V V L C N N
+F1 "5045200691_Obsolete" 200 -500 60 V V L C N N
 F2 "digikey-footprints:SIM_Nano_5045200691" 200 200 60 H I L C N N
 F3 "https://www.molex.com/pdm_docs/sd/5045200691_sd.pdf" 200 300 60 H I L C N N
 F4 "WM12731CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -46,7 +46,7 @@ F8 "https://www.molex.com/pdm_docs/sd/5045200691_sd.pdf" 200 800 60 H I L CNN "D
 F9 "/product-detail/en/molex/5045200691/WM12731CT-ND/5822267" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "NANO-SIM CARD CONNECTOR, PIN-EJE" 200 1000 60 H I L CNN "Description"
 F11 "Molex" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -100 300 100 -400 0 1 0 f
 X GND 8 0 -500 100 U 50 50 1 1 W

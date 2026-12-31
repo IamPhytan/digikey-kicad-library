@@ -1,6 +1,6 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP A2235-H
+$CMP A2235-H_Obsolete
 D RF RCVR GPS 1.575GHZ MODULE
 K 1530-1011-1-ND SiRFstarIV™
 F http://update.maestro-wireless.com/GNSS/A2235-H/Maestro_A2135_HA2235_H_v11.pdf
