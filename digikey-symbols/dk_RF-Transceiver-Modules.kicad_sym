@@ -28616,7 +28616,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WRL-13678"
+	(symbol "WRL-13678_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -28636,7 +28636,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WRL-13678"
+		(property "Value" "WRL-13678_Obsolete"
 			(at 3.2512 -11.5824 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28767,7 +28767,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28790,7 +28790,7 @@
 				)
 			)
 		)
-		(symbol "WRL-13678_0_1"
+		(symbol "WRL-13678_Obsolete_0_1"
 			(rectangle
 				(start 7.62 5.08)
 				(end -5.08 -10.16)
@@ -28803,7 +28803,7 @@
 				)
 			)
 		)
-		(symbol "WRL-13678_1_1"
+		(symbol "WRL-13678_Obsolete_1_1"
 			(pin power_in line
 				(at 5.08 -12.7 90)
 				(length 2.54)

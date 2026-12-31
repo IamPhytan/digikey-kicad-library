@@ -915,11 +915,11 @@ X PO.28 39 600 -100 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# WRL-13678
+# WRL-13678_Obsolete
 #
-DEF WRL-13678 MOD 0 40 Y Y 1 F N
+DEF WRL-13678_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -73 239 60 H V L C N N
-F1 "WRL-13678" 128 -456 60 H V R C N N
+F1 "WRL-13678_Obsolete" 128 -456 60 H V R C N N
 F2 "digikey-footprints:Wifi_Module_ESP8266_WRL-13678" 200 200 60 H I L C N N
 F3 "https://nurdspace.nl/images/e/e0/ESP8266_Specifications_English.pdf" 200 300 60 H I L C N N
 F4 "1568-1235-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -930,7 +930,7 @@ F8 "https://nurdspace.nl/images/e/e0/ESP8266_Specifications_English.pdf" 200 800
 F9 "/product-detail/en/sparkfun-electronics/WRL-13678/1568-1235-ND/5725944" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "TXRX ESP8266 MOD WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "SparkFun Electronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S 300 200 -200 -400 0 1 0 f
 X GND 1 200 -500 100 U 50 50 1 1 W

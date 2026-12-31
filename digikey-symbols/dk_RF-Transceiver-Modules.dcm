@@ -102,7 +102,7 @@ K 1562-1034-ND Simblee™
 F https://www.simblee.com/Simblee%20RFD77101%20Datasheet%20v2.2.pdf
 $ENDCMP
 #
-$CMP WRL-13678
+$CMP WRL-13678_Obsolete
 D TXRX ESP8266 MOD WIFI TRACE ANT
 K 1568-1235-ND 
 F https://nurdspace.nl/images/e/e0/ESP8266_Specifications_English.pdf

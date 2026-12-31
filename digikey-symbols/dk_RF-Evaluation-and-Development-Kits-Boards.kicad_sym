@@ -477,7 +477,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PHOTONH"
+	(symbol "PHOTONH_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -493,7 +493,7 @@
 				)
 			)
 		)
-		(property "Value" "PHOTONH"
+		(property "Value" "PHOTONH_Obsolete"
 			(at -5.08 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -624,7 +624,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -647,7 +647,7 @@
 				)
 			)
 		)
-		(symbol "PHOTONH_0_1"
+		(symbol "PHOTONH_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -17.78)
@@ -660,7 +660,7 @@
 				)
 			)
 		)
-		(symbol "PHOTONH_1_1"
+		(symbol "PHOTONH_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 15.24 270)
 				(length 2.54)

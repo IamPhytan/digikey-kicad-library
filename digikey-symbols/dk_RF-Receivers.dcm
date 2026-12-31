@@ -12,7 +12,7 @@ K 336-1739-ND
 F https://www.silabs.com/documents/public/data-sheets/Si4702-03-C19.pdf
 $ENDCMP
 #
-$CMP CAM-M8C-0-10
+$CMP CAM-M8C-0-10_NRND
 D RF RCVR GNSS/GPS 1.575GHZ MODULE
 K 672-CAM-M8C-0-10CT-ND CAM-M8
 F https://www.u-blox.com/sites/default/files/CAM-M8-FW3_DataSheet_%28UBX-15031574%29.pdf

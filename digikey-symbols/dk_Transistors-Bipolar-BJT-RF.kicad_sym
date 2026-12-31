@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "2N3866_NonStock"
+	(symbol "2N3866_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -21,7 +21,7 @@
 				)
 			)
 		)
-		(property "Value" "2N3866_NonStock"
+		(property "Value" "2N3866_Obsolete"
 			(at -7.62 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -151,7 +151,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active NonStock"
+		(property "Status" "Obsolete NonStock"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -174,7 +174,7 @@
 				)
 			)
 		)
-		(symbol "2N3866_NonStock_0_1"
+		(symbol "2N3866_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -259,7 +259,7 @@
 				)
 			)
 		)
-		(symbol "2N3866_NonStock_1_1"
+		(symbol "2N3866_Obsolete_1_1"
 			(pin input line
 				(at 2.54 -5.08 90)
 				(length 2.54)
@@ -317,7 +317,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "2N5109"
+	(symbol "2N5109_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -336,7 +336,7 @@
 				)
 			)
 		)
-		(property "Value" "2N5109"
+		(property "Value" "2N5109_Obsolete"
 			(at 2.8448 -0.0508 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -466,7 +466,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -489,7 +489,7 @@
 				)
 			)
 		)
-		(symbol "2N5109_0_1"
+		(symbol "2N5109_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -6.35 0) (xy -5.08 0)
@@ -574,7 +574,7 @@
 				)
 			)
 		)
-		(symbol "2N5109_1_1"
+		(symbol "2N5109_Obsolete_1_1"
 			(pin passive line
 				(at 0 -5.08 90)
 				(length 2.54)

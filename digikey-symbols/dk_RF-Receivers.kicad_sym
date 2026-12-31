@@ -597,7 +597,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CAM-M8C-0-10"
+	(symbol "CAM-M8C-0-10_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -617,7 +617,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAM-M8C-0-10"
+		(property "Value" "CAM-M8C-0-10_NRND"
 			(at 2.032 -3.937 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -747,7 +747,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -770,7 +770,7 @@
 				)
 			)
 		)
-		(symbol "CAM-M8C-0-10_0_1"
+		(symbol "CAM-M8C-0-10_NRND_0_1"
 			(rectangle
 				(start -17.78 12.7)
 				(end 20.32 -22.86)
@@ -783,7 +783,7 @@
 				)
 			)
 		)
-		(symbol "CAM-M8C-0-10_1_1"
+		(symbol "CAM-M8C-0-10_NRND_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)

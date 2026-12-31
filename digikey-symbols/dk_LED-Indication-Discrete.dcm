@@ -174,13 +174,13 @@ K 475-1410-1-ND CHIPLED 0805
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2493936/LG%20R971.pdf
 $ENDCMP
 #
-$CMP LH_R974-LP-1
+$CMP LH_R974-LP-1_Obsolete
 D LED RED DIFFUSED 0805 SMD
 K 475-1415-1-ND CHIPLED 0805
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2493888/LH%20R974.pdf
 $ENDCMP
 #
-$CMP LG_L29K-G2J1-24-Z
+$CMP LG_L29K-G2J1-24-Z_Obsolete
 D LED GREEN DIFFUSED 0603 SMD
 K 475-2709-1-ND SMARTLED® 0603
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2493945/LG%20L29K.pdf
