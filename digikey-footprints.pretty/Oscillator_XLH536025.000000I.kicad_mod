@@ -85,7 +85,7 @@
 	)
 	(fp_line
 		(start -1.025 0.675)
-		(end -0.15 0.675)
+		(end -0.65 0.675)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -144,8 +144,8 @@
 		(uuid "56613f61-e920-4a0b-97d3-43ed1cef81a7")
 	)
 	(fp_line
-		(start -1.625 0.875)
-		(end 4.15 0.875)
+		(start -1.625 0.9)
+		(end 4.15 0.9)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -154,8 +154,8 @@
 		(uuid "0b286848-b9d7-48fe-b460-078e065e9de7")
 	)
 	(fp_line
-		(start -1.625 -3.125)
-		(end -1.625 0.875)
+		(start -1.625 -3.15)
+		(end -1.625 0.9)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -164,8 +164,8 @@
 		(uuid "4bf42971-ba84-466d-8dd8-db12c57e5a0b")
 	)
 	(fp_line
-		(start 4.15 0.875)
-		(end 4.15 -3.125)
+		(start 4.15 0.9)
+		(end 4.15 -3.15)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -174,8 +174,8 @@
 		(uuid "cafe3fbd-6633-4753-9246-80101fab986a")
 	)
 	(fp_line
-		(start 4.15 -3.125)
-		(end -1.625 -3.125)
+		(start 4.15 -3.15)
+		(end -1.625 -3.15)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -246,27 +246,39 @@
 	)
 	(pad "1" smd rect
 		(at 0 0)
-		(size 1.29 1.24)
+		(size 0.89 1.29)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "4ef20eed-df45-4f33-b71d-2c50563555ae")
 	)
 	(pad "2" smd rect
-		(at 2.54 0)
-		(size 1.29 1.24)
+		(at 1.27 0)
+		(size 0.89 1.29)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "0c72b68f-eb0d-4d1a-a250-80b0b661001a")
+		(uuid "1e1f2374-1727-4b06-9484-e61346e63af8")
 	)
 	(pad "3" smd rect
-		(at 2.54 -2.25)
-		(size 1.29 1.24)
+		(at 2.54 0)
+		(size 0.89 1.29)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "da82fab3-9df3-4aeb-bd04-b96daa7d7925")
+		(uuid "84459200-7efa-4fc3-bba3-ac3d41ca4326")
 	)
 	(pad "4" smd rect
-		(at 0 -2.25)
-		(size 1.29 1.24)
+		(at 2.54 -2.25)
+		(size 0.89 1.29)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "dc5f58d4-a9f6-4197-af5e-6d5d6da56333")
+		(uuid "e2ed1ba7-da37-4ed3-b8e8-5e8743877991")
+	)
+	(pad "5" smd rect
+		(at 1.27 -2.25)
+		(size 0.89 1.29)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "76a2b160-32d2-4393-962c-8a32df6f0da6")
+	)
+	(pad "6" smd rect
+		(at 0 -2.25)
+		(size 0.89 1.29)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7d8cc7a9-3fc0-416e-998d-8d98ec9696c9")
 	)
 	(embedded_fonts no)
 )

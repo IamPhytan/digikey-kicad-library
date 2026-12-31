@@ -2280,7 +2280,7 @@
 			(pin output line
 				(at 15.24 7.62 180)
 				(length 2.54)
-				(name "SDO_A/G"
+				(name "SDO_M"
 					(effects
 						(font
 							(size 1.27 1.27)

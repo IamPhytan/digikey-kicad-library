@@ -138,7 +138,7 @@
 			(pin input line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "EN"
+				(name "~{EN}"
 					(effects
 						(font
 							(size 1.27 1.27)

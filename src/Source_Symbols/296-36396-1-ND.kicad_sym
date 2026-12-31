@@ -137,7 +137,7 @@
 			(pin bidirectional line
 				(at -20.32 10.16 0)
 				(length 5.08)
-				(name "GPIO4"
+				(name "GPIO2"
 					(effects
 						(font
 							(size 1.27 1.27)
