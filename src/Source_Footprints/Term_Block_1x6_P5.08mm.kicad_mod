@@ -5,7 +5,7 @@
 	(layer "F.Cu")
 	(descr "http://www.on-shore.com/wp-content/uploads/2015/09/osttcxx2162.pdf")
 	(property "Reference" "REF**"
-		(at 13.36 -4.81 0)
+		(at 13.36 -5.3 0)
 		(layer "F.SilkS")
 		(uuid "4ec8477d-be46-4d75-a05f-e4ef0d8a612f")
 		(effects
@@ -51,8 +51,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.65 -3.9)
-		(end -2.65 -3.4)
+		(start -3.21 -4.31)
+		(end -3.21 -3.81)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -61,8 +61,8 @@
 		(uuid "637efee2-21c6-439b-9462-85b93d0ac287")
 	)
 	(fp_line
-		(start -2.65 -3.9)
-		(end -2.15 -3.9)
+		(start -3.21 -4.31)
+		(end -2.71 -4.31)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -71,8 +71,8 @@
 		(uuid "32a0d54e-540d-4af9-a16c-bac08c8a1071")
 	)
 	(fp_line
-		(start -2.65 3.4)
-		(end -2.65 3.9)
+		(start -3.21 2.91)
+		(end -3.21 3.41)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -81,8 +81,8 @@
 		(uuid "61691e0c-f1bf-48cb-b132-85a277874955")
 	)
 	(fp_line
-		(start -2.65 3.9)
-		(end -2.15 3.9)
+		(start -3.21 3.41)
+		(end -2.71 3.41)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -91,8 +91,8 @@
 		(uuid "d5bc5908-11ef-4432-898c-f882a6fa40e6")
 	)
 	(fp_line
-		(start 28.04 -3.9)
-		(end 27.54 -3.9)
+		(start 28.61 -4.31)
+		(end 28.11 -4.31)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -101,8 +101,8 @@
 		(uuid "2cf805f1-6c57-4fbc-9635-6c37d749cd28")
 	)
 	(fp_line
-		(start 28.04 -3.9)
-		(end 28.04 -3.4)
+		(start 28.61 -4.31)
+		(end 28.61 -3.81)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -111,8 +111,8 @@
 		(uuid "7aa4e68d-2919-4c69-afa9-83292db09eb8")
 	)
 	(fp_line
-		(start 28.04 3.4)
-		(end 28.04 3.9)
+		(start 28.61 2.91)
+		(end 28.61 3.41)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -121,8 +121,8 @@
 		(uuid "35589525-226e-4e5e-ae66-6ae7c799928e")
 	)
 	(fp_line
-		(start 28.04 3.9)
-		(end 27.54 3.9)
+		(start 28.61 3.41)
+		(end 28.11 3.41)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -131,8 +131,8 @@
 		(uuid "b1e039c4-275b-4f5e-9cc6-2d1c9e7ca3f7")
 	)
 	(fp_line
-		(start -2.75 -4.05)
-		(end -2.75 4.05)
+		(start -3.35 -4.45)
+		(end -3.35 3.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -141,8 +141,8 @@
 		(uuid "55baeb38-806f-4d25-84f1-1515f789b695")
 	)
 	(fp_line
-		(start 28.19 -4.05)
-		(end -2.75 -4.05)
+		(start 28.75 -4.45)
+		(end -3.35 -4.45)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -151,8 +151,8 @@
 		(uuid "06679d27-ac67-426c-a879-f57c28556e13")
 	)
 	(fp_line
-		(start 28.19 -4.05)
-		(end 28.19 4.05)
+		(start 28.75 -4.45)
+		(end 28.75 3.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -161,8 +161,8 @@
 		(uuid "68a4aa84-d08c-43c4-9c46-f34b517639c8")
 	)
 	(fp_line
-		(start 28.19 4.05)
-		(end -2.75 4.05)
+		(start 28.75 3.55)
+		(end -3.35 3.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -171,8 +171,8 @@
 		(uuid "d57a1ffd-dbd0-4b22-8d08-3edc029a4802")
 	)
 	(fp_line
-		(start -2.54 -3.8)
-		(end -2.54 3.8)
+		(start -3.1 -4.2)
+		(end -3.1 3.3)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -181,8 +181,8 @@
 		(uuid "752ed419-97b3-4e3d-b3d4-99fece7f179c")
 	)
 	(fp_line
-		(start -2.54 -3.8)
-		(end 27.94 -3.8)
+		(start -3.1 -4.2)
+		(end 28.5 -4.2)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -191,8 +191,8 @@
 		(uuid "d0450940-5a6e-4b68-a1a8-1a919ff9334a")
 	)
 	(fp_line
-		(start -2.54 3.8)
-		(end 27.94 3.8)
+		(start -3.1 3.3)
+		(end 28.5 3.3)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -201,8 +201,8 @@
 		(uuid "25055310-d532-440d-b01d-0e863a6cd665")
 	)
 	(fp_line
-		(start 27.94 -3.8)
-		(end 27.94 3.8)
+		(start 28.5 -4.2)
+		(end 28.5 3.3)
 		(stroke
 			(width 0.1)
 			(type solid)
