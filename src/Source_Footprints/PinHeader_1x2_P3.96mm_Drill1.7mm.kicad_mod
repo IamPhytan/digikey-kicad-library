@@ -1,4 +1,4 @@
-(footprint "PinHeader_1x2_P3.96mm_Drill1.6mm"
+(footprint "PinHeader_1x2_P3.96mm_Drill1.7mm"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -15,7 +15,7 @@
 			)
 		)
 	)
-	(property "Value" "PinHeader_1x2_P3.96mm_Drill1.6mm"
+	(property "Value" "PinHeader_1x2_P3.96mm_Drill1.7mm"
 		(at 2.29 5.53 0)
 		(layer "F.Fab")
 		(uuid "1531e584-7a81-4c50-bb7c-e4bd3175df5e")
@@ -224,7 +224,7 @@
 	(pad "1" thru_hole circle
 		(at 0 0)
 		(size 2.6 2.6)
-		(drill 1.6)
+		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "0bb50444-ce29-445e-8fa2-c6a22cb85458")
@@ -232,7 +232,7 @@
 	(pad "2" thru_hole circle
 		(at 3.96 0)
 		(size 2.6 2.6)
-		(drill 1.6)
+		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "abec6a90-a6c8-4b10-90d1-9ab983051f81")

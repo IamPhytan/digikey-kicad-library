@@ -634,7 +634,7 @@ ENDDEF
 DEF FT230XS-R U 0 40 Y Y 1 F N
 F0 "U" -400 350 50 H V L C N N
 F1 "FT230XS-R" -100 -550 50 H V L C N N
-F2 "digikey-footprints:SOIC-16_W3.90mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:SSOP-16_W3.90mm" 200 200 60 H I L C N N
 F3 "http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT230X.pdf" 200 300 60 H I L C N N
 F4 "768-1135-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "FT230XS-R" 200 500 60 H I L CNN "MPN"

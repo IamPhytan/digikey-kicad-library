@@ -1,0 +1,272 @@
+(footprint "DIP-4_W7.62mm_P5.08mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "http://optoelectronics.liteon.com/upload/download/DS70-2001-026/MOC306X%20series%20201606.pdf")
+	(property "Reference" "REF**"
+		(at 4.05 -4.035 0)
+		(layer "F.SilkS")
+		(uuid "c10708c4-90e5-4fa2-86c8-99136c0e3f56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DIP-4_W7.62mm_P5.08mm"
+		(at 4.18 8.285 0)
+		(layer "F.Fab")
+		(uuid "eef7c943-df74-41fa-8655-2a0b54306459")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b35fc2d5-d418-41e5-8ee9-c1f88f443cb7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e27a84c5-c835-4e77-9b4e-57f9615aacac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0.4 -1.875)
+		(end 0.7 -1.875)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9984e437-0360-4313-ab9e-3fea1179b334")
+	)
+	(fp_line
+		(start 0.4 -1.575)
+		(end 0.4 -1.875)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "99ec1c56-1d9c-4150-9e44-a354bf1b1eb9")
+	)
+	(fp_line
+		(start 0.43 6.525)
+		(end 0.43 6.925)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9f23a1a-ba14-42d8-aa19-0ae24ff9d2bd")
+	)
+	(fp_line
+		(start 0.43 6.925)
+		(end 1.03 6.925)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b53e1b39-53ed-4d51-bc62-b4fba4574dfb")
+	)
+	(fp_line
+		(start 7.17 6.915)
+		(end 6.67 6.915)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4aebbfdb-6ef2-43df-8ad6-2ec1f6264478")
+	)
+	(fp_line
+		(start 7.17 6.915)
+		(end 7.17 6.515)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ec3b945-44e4-482c-8b7a-f6b79444b04b")
+	)
+	(fp_line
+		(start 7.2 -1.875)
+		(end 6.9 -1.875)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1fcf421f-d259-48a5-b276-a00287b49c5f")
+	)
+	(fp_line
+		(start 7.2 -1.575)
+		(end 7.2 -1.875)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60c4c332-4a52-4100-b8c3-1efc8beeb6d6")
+	)
+	(fp_line
+		(start -1.15 -1.965)
+		(end -1.15 7.045)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7d2c272a-8b7a-4bd6-b522-ad1bfca397f9")
+	)
+	(fp_line
+		(start -1.15 -1.965)
+		(end 8.77 -1.965)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "de391b69-a6a9-423d-a52b-dfc3656b1303")
+	)
+	(fp_line
+		(start -1.15 7.045)
+		(end 8.77 7.045)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "abd64f42-25c8-48ea-b4e5-eea464aab0ee")
+	)
+	(fp_line
+		(start 8.77 -1.965)
+		(end 8.77 7.045)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "480199fa-6c75-483a-98a7-a5e3edf7109d")
+	)
+	(fp_line
+		(start 0.55 -1.715)
+		(end 0.55 6.795)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "11d7ff0e-b87d-4ff5-b634-b378962e331c")
+	)
+	(fp_line
+		(start 0.55 -1.715)
+		(end 7.05 -1.715)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bd5ee523-9684-4d90-b5b8-8fb946dbc6d3")
+	)
+	(fp_line
+		(start 0.55 6.795)
+		(end 7.05 6.795)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "28136c74-ff8b-43ec-a91c-fb9d9c4e892d")
+	)
+	(fp_line
+		(start 7.05 -1.715)
+		(end 7.05 6.795)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6a290b9-89dd-403f-b0d3-4b2d28450a8f")
+	)
+	(fp_text user "REF**"
+		(at 4.1 2.54 0)
+		(layer "F.Fab")
+		(uuid "39165616-ebfb-4920-9473-95bba7c99349")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b720e77a-2d58-471f-845b-3bab7125a107")
+	)
+	(pad "2" thru_hole circle
+		(at 0 5.08)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fb0d9dac-f6b6-45d2-9e4a-b0a551df6a1f")
+	)
+	(pad "3" thru_hole circle
+		(at 7.62 5.08)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a22d0ebc-f107-4568-9ed2-969f0b3179e9")
+	)
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41e95118-70fc-4de6-a324-9750f97bd498")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/Diode_Bridge_DIP-4_W7.62mm_P5.08mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

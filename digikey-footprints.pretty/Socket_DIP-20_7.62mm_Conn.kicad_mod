@@ -228,7 +228,7 @@
 	(pad "1" thru_hole circle
 		(at 0 0)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "65490268-d606-45f2-b9d7-ae49d603c755")
@@ -236,7 +236,7 @@
 	(pad "2" thru_hole circle
 		(at 0 2.54)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "1a15ee99-0150-45b7-9eeb-c57ef6e720df")
@@ -244,7 +244,7 @@
 	(pad "3" thru_hole circle
 		(at 0 5.08)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "52152f57-754c-4882-af5e-23be318fcfff")
@@ -252,7 +252,7 @@
 	(pad "4" thru_hole circle
 		(at 0 7.62)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "2e529515-0c53-4e7d-bf85-1d38e250b5ff")
@@ -260,7 +260,7 @@
 	(pad "5" thru_hole circle
 		(at 0 10.16)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "03e0a503-eb83-43c0-94c2-2c73ca823471")
@@ -268,7 +268,7 @@
 	(pad "6" thru_hole circle
 		(at 0 12.7)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "f60e05c6-411b-4056-9141-37220716d500")
@@ -276,7 +276,7 @@
 	(pad "7" thru_hole circle
 		(at 0 15.24)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "99275982-ec3e-4673-9374-65c09b906da3")
@@ -284,7 +284,7 @@
 	(pad "8" thru_hole circle
 		(at 0 17.78)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "dbbb414a-fa61-4387-8927-9c41dd62856d")
@@ -292,7 +292,7 @@
 	(pad "9" thru_hole circle
 		(at 0 20.32)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "413793c2-e24b-43e5-a70e-3e98a47ff1fd")
@@ -300,7 +300,7 @@
 	(pad "10" thru_hole circle
 		(at 0 22.86)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "af254984-864e-4637-a904-5ff5c85f6725")
@@ -308,7 +308,7 @@
 	(pad "11" thru_hole circle
 		(at 7.62 22.86)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "fe85b13d-aee1-46bb-b446-4039160c2f2f")
@@ -316,7 +316,7 @@
 	(pad "12" thru_hole circle
 		(at 7.62 20.32)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "dc5b105d-c3e4-421d-a42e-d9558f821faa")
@@ -324,7 +324,7 @@
 	(pad "13" thru_hole circle
 		(at 7.62 17.78)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "c29fc73f-e4d1-46a2-97ab-3e1c83859d1d")
@@ -332,7 +332,7 @@
 	(pad "14" thru_hole circle
 		(at 7.62 15.24)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "f37087e9-d4e2-40a6-9d05-76ca59b49e6f")
@@ -340,7 +340,7 @@
 	(pad "15" thru_hole circle
 		(at 7.62 12.7)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "7b609e6b-f4a7-429b-baac-08d559d6c482")
@@ -348,7 +348,7 @@
 	(pad "16" thru_hole circle
 		(at 7.62 10.16)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "10f752ef-77d5-4dc6-85df-73bece7649fd")
@@ -356,7 +356,7 @@
 	(pad "17" thru_hole circle
 		(at 7.62 7.62)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "48097f1d-ff8b-4938-936b-7671bd733b06")
@@ -364,7 +364,7 @@
 	(pad "18" thru_hole circle
 		(at 7.62 5.08)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "d709cb84-6e45-43aa-a5b0-0b87227a6ad8")
@@ -372,7 +372,7 @@
 	(pad "19" thru_hole circle
 		(at 7.62 2.54)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "30ae1e2b-4be7-4f72-a7f8-55bc9371f955")
@@ -380,7 +380,7 @@
 	(pad "20" thru_hole circle
 		(at 7.62 0)
 		(size 1.524 1.524)
-		(drill 0.762)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "1730fcf9-a14e-4f61-8dd7-d704202030bc")

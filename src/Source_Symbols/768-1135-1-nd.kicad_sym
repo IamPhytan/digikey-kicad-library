@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOIC-16_W3.90mm"
+		(property "Footprint" "digikey-footprints:SSOP-16_W3.90mm"
 			(at 15.24 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)

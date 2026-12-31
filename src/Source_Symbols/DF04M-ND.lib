@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF DF04M-ND D 0 30 Y Y 1 F N
 F0 "D" -300 250 60 H V L CNN
 F1 "DF04M-ND" 50 -300 60 H V L CNN
-F2 "digikey-footprints:DIP-4_W7.62mm" 250 200 60 H I L CNN
+F2 "digikey-footprints:DIP-4_W7.62mm_P5.08mm" 250 200 60 H I L CNN
 F3 "" 200 300 60 H I L CNN
 DRAW
 P 2 0 1 0 -150 200 -50 100 N

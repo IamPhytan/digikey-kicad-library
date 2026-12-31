@@ -43,7 +43,7 @@ ENDDEF
 DEF DF04M D 0 30 Y Y 1 F N
 F0 "D" -300 250 60 H V L C N N
 F1 "DF04M" 50 -300 60 H V L C N N
-F2 "digikey-footprints:DIP-4_W7.62mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:DIP-4_W7.62mm_P5.08mm" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/DF10M-D.pdf" 200 300 60 H I L C N N
 F4 "DF04M-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "DF04M" 200 500 60 H I L CNN "MPN"

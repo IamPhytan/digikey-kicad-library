@@ -441,7 +441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:DIP-4_W7.62mm"
+		(property "Footprint" "digikey-footprints:DIP-4_W7.62mm_P5.08mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

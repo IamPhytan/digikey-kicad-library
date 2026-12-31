@@ -1054,7 +1054,7 @@ ENDDEF
 DEF ESP32-WROOM-32 MOD 0 40 Y Y 1 F N
 F0 "MOD" -400 50 60 H V L C N N
 F1 "ESP32-WROOM-32" 200 -1000 60 V V C C N N
-F2 "digikey-footprints:ESP32-WROOM-32D" 200 200 60 H I L C N N
+F2 "digikey-footprints:ESP32-WROOM-32" 200 200 60 H I L C N N
 F3 "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf" 200 300 60 H I L C N N
 F4 "1904-1010-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ESP32-WROOM-32" 200 500 60 H I L CNN "MPN"

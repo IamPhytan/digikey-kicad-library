@@ -47,7 +47,7 @@ ENDDEF
 DEF B2P-VH_LF__SN_ U 0 40 Y Y 1 F N
 F0 "J" -100 50 50 H V R C N N
 F1 "B2P-VH_LF__SN_" 50 -150 50 H V C C N N
-F2 "digikey-footprints:PinHeader_1x2_P3.96mm_Drill1.6mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:PinHeader_1x2_P3.96mm_Drill1.7mm" 200 200 60 H I L C N N
 F3 "http://www.jst-mfg.com/product/pdf/eng/eVH.pdf" 200 300 60 H I L C N N
 F4 "455-1639-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "B2P-VH(LF)(SN)" 200 500 60 H I L CNN "MPN"

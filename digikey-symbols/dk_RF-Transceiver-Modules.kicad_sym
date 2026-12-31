@@ -12008,7 +12008,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:ESP32-WROOM-32D"
+		(property "Footprint" "digikey-footprints:ESP32-WROOM-32"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

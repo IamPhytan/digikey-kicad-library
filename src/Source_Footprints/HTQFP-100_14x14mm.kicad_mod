@@ -1291,6 +1291,7 @@
 		(size 12 12)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin -3.4)
+		(solder_paste_margin -3.4)
 		(uuid "40387961-8a2f-449f-805c-9825c3ce02c0")
 	)
 	(pad "101" thru_hole circle

@@ -293,7 +293,7 @@ ENDDEF
 DEF ADXL335BCPZ-RL7 U 0 40 Y Y 1 F N
 F0 "U" -250 450 60 H V C C N N
 F1 "ADXL335BCPZ-RL7" 700 -600 60 H V C C N N
-F2 "digikey-footprints:LFQFN-16-1EP_3x3mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:LFQFN-16-1EP_4x4mm" 200 200 60 H I L C N N
 F3 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf" 200 300 60 H I L C N N
 F4 "ADXL335BCPZ-RL7CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ADXL335BCPZ-RL7" 200 500 60 H I L CNN "MPN"
