@@ -5,7 +5,7 @@
 	(layer "F.Cu")
 	(descr "https://www.ametherm.com/datasheets/as322r025")
 	(property "Reference" "REF**"
-		(at 9 -6.4 0)
+		(at 8.2 -2.8 0)
 		(layer "F.SilkS")
 		(uuid "7400fcfe-3d85-43d8-b4c2-1055911dc4cd")
 		(effects
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "ICL_THT_P17.1mm"
-		(at 9 6.8 0)
+		(at 8.2 7.8 0)
 		(layer "F.Fab")
 		(uuid "47a8b6b0-2e94-4ad7-88b5-3cb9c969ae01")
 		(effects
@@ -51,8 +51,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -6.6 -4)
-		(end -6.6 -3.5)
+		(start -6.9 -1.6)
+		(end -6.9 -1.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -61,8 +61,8 @@
 		(uuid "4d9a6744-bed3-488b-8ec3-5db20e5b60e2")
 	)
 	(fp_line
-		(start -6.6 -4)
-		(end -6.1 -4)
+		(start -6.9 -1.6)
+		(end -6.4 -1.6)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -71,8 +71,8 @@
 		(uuid "5490c42c-33b9-4c7c-b49d-a98ddfaab81b")
 	)
 	(fp_line
-		(start -6.6 4)
-		(end -6.6 3.5)
+		(start -6.9 6.4)
+		(end -6.9 5.9)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -81,8 +81,8 @@
 		(uuid "fb50440f-ba8c-4048-9c12-7247287e7172")
 	)
 	(fp_line
-		(start -6.6 4)
-		(end -6.1 4)
+		(start -6.9 6.4)
+		(end -6.4 6.4)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -91,8 +91,8 @@
 		(uuid "618d27cd-e5dd-4833-8ca4-480e43801b26")
 	)
 	(fp_line
-		(start 23.7 -4)
-		(end 23.2 -4)
+		(start 23.3 -1.6)
+		(end 22.8 -1.6)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -101,8 +101,8 @@
 		(uuid "234d2ec6-ff0e-4b81-afbe-02dcd5eeccad")
 	)
 	(fp_line
-		(start 23.7 -4)
-		(end 23.7 -3.5)
+		(start 23.3 -1.6)
+		(end 23.3 -1.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -111,8 +111,8 @@
 		(uuid "68e6ed4c-0e72-451e-8691-a8f34586e211")
 	)
 	(fp_line
-		(start 23.7 4)
-		(end 23.2 4)
+		(start 23.3 6.4)
+		(end 22.8 6.4)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -121,8 +121,8 @@
 		(uuid "99c6bcc5-be5e-42c3-9bf9-2c1950c3c13d")
 	)
 	(fp_line
-		(start 23.7 4)
-		(end 23.7 3.5)
+		(start 23.3 6.4)
+		(end 23.3 5.9)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -131,8 +131,8 @@
 		(uuid "2d35dd7f-8a71-4c1b-bd69-4d6170695807")
 	)
 	(fp_line
-		(start -6.7 -4.15)
-		(end -6.7 4.15)
+		(start -7.05 -1.75)
+		(end -7.05 6.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -141,8 +141,8 @@
 		(uuid "33ffca30-8223-45be-b51d-178f9c486e1e")
 	)
 	(fp_line
-		(start -6.7 4.15)
-		(end 23.79 4.15)
+		(start -7.05 6.55)
+		(end 23.45 6.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -151,8 +151,8 @@
 		(uuid "52246f89-c437-4ae5-b97e-669f53995f80")
 	)
 	(fp_line
-		(start 23.79 -4.15)
-		(end -6.7 -4.15)
+		(start 23.45 -1.75)
+		(end -7.05 -1.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -161,8 +161,8 @@
 		(uuid "b19a02c9-4dcf-4415-bb49-957cf22e2581")
 	)
 	(fp_line
-		(start 23.79 -4.15)
-		(end 23.79 4.15)
+		(start 23.45 -1.75)
+		(end 23.45 6.55)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -171,8 +171,8 @@
 		(uuid "170643c8-1afe-43f8-b52d-3bb7e8e1f155")
 	)
 	(fp_line
-		(start -6.45 -3.9)
-		(end -6.45 3.9)
+		(start -6.79 -1.5)
+		(end -6.79 6.3)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -181,8 +181,8 @@
 		(uuid "b5f7bc9d-c181-46fe-b49a-9b0fe1415ae2")
 	)
 	(fp_line
-		(start -6.45 3.9)
-		(end 23.55 3.9)
+		(start -6.79 6.3)
+		(end 23.21 6.3)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -191,8 +191,8 @@
 		(uuid "c00468ff-d299-4b64-aec2-cd5e723326c4")
 	)
 	(fp_line
-		(start 23.55 -3.9)
-		(end -6.45 -3.9)
+		(start 23.21 -1.5)
+		(end -6.79 -1.5)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -201,8 +201,8 @@
 		(uuid "a3ca6440-cb0d-48ed-bd17-0da36202dee1")
 	)
 	(fp_line
-		(start 23.55 -3.9)
-		(end 23.55 3.9)
+		(start 23.21 -1.5)
+		(end 23.21 6.3)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -210,18 +210,18 @@
 		(layer "F.Fab")
 		(uuid "f87be4ab-227d-4de0-95fb-b3ee1dfca8e1")
 	)
-	(pad "1" thru_hole circle
+	(pad "1" thru_hole oval
 		(at 0 0)
-		(size 2 2)
-		(drill 1)
+		(size 4.6 2.8)
+		(drill oval 3.2 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "667bc076-fee5-492e-9255-ad1a6cc4b89b")
 	)
-	(pad "2" thru_hole circle
-		(at 17.1 0)
-		(size 2 2)
-		(drill 1)
+	(pad "2" thru_hole oval
+		(at 16.4125 4.8)
+		(size 4.6 2.8)
+		(drill oval 3.2 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "b1d600e7-e5c5-4700-809e-667daf28aeec")

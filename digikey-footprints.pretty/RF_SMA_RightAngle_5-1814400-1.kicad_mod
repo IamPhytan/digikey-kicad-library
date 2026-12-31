@@ -185,7 +185,7 @@
 			)
 		)
 	)
-	(pad "1" thru_hole circle
+	(pad "2" thru_hole circle
 		(at 0 0)
 		(size 2.5 2.5)
 		(drill 1.5)
@@ -193,7 +193,7 @@
 		(remove_unused_layers no)
 		(uuid "f8403f31-f170-4518-8668-755a89d9213d")
 	)
-	(pad "2" thru_hole circle
+	(pad "1" thru_hole circle
 		(at -2.54 -2.54)
 		(size 2.6 2.6)
 		(drill 1.6)
@@ -201,7 +201,7 @@
 		(remove_unused_layers no)
 		(uuid "2cec64ea-4ad9-41ba-8d39-2ddb902969e3")
 	)
-	(pad "2" thru_hole circle
+	(pad "1" thru_hole circle
 		(at -2.54 2.54)
 		(size 2.6 2.6)
 		(drill 1.6)
@@ -209,7 +209,7 @@
 		(remove_unused_layers no)
 		(uuid "e17f9054-e019-4f69-bd87-69d7b525d5f8")
 	)
-	(pad "2" thru_hole circle
+	(pad "1" thru_hole circle
 		(at 2.54 -2.54)
 		(size 2.6 2.6)
 		(drill 1.6)
@@ -217,7 +217,7 @@
 		(remove_unused_layers no)
 		(uuid "319020cb-cc71-46b0-89f1-fb6e1dfc89be")
 	)
-	(pad "2" thru_hole circle
+	(pad "1" thru_hole circle
 		(at 2.54 2.54)
 		(size 2.6 2.6)
 		(drill 1.6)
