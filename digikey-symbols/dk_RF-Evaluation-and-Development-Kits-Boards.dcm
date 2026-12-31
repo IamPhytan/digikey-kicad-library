@@ -1,6 +1,6 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP 2542
+$CMP 2542_Obsolete
 D BREAKOUT BOARD GSM/GPS FONA 808
 K 1528-1428-ND FONA 800
 F https://learn.adafruit.com/downloads/pdf/adafruit-fona-808-cellular-plus-gps-breakout.pdf

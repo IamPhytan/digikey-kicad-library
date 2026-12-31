@@ -1,11 +1,11 @@
 EESchema-LIBRARY Version 2.3
 #encoding utf-8
 #
-# 2542
+# 2542_Obsolete
 #
-DEF 2542 A 0 20 Y Y 1 F N
+DEF 2542_Obsolete A 0 20 Y Y 1 F N
 F0 "A" -250 450 60 H V C C N N
-F1 "2542" -150 550 60 H V R C N N
+F1 "2542_Obsolete" -150 550 60 H V R C N N
 F2 "digikey-footprints:Cellular_Breakout_2542" 200 200 60 H I L C N N
 F3 "https://learn.adafruit.com/downloads/pdf/adafruit-fona-808-cellular-plus-gps-breakout.pdf" 200 300 60 H I L C N N
 F4 "1528-1428-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -16,7 +16,7 @@ F8 "https://learn.adafruit.com/downloads/pdf/adafruit-fona-808-cellular-plus-gps
 F9 "/product-detail/en/adafruit-industries-llc/2542/1528-1428-ND/5699183" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "BREAKOUT BOARD GSM/GPS FONA 808" 200 1000 60 H I L CNN "Description"
 F11 "Adafruit Industries LLC" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 400 300 -400 0 1 0 f
 X 5V 1 100 500 100 D 50 50 1 1 W

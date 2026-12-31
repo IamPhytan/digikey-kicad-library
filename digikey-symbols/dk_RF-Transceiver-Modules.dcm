@@ -72,7 +72,7 @@ K 1479-1002-1-ND
 F https://www.decawave.com/wp-content/uploads/2018/09/dwm1000-datasheet-1.pdf
 $ENDCMP
 #
-$CMP BC127-1103383
+$CMP BC127-1103383_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1495-1000-1-ND 
 F 

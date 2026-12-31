@@ -51,6 +51,46 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
+		(start -1.8 -2.75)
+		(end 1.8 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "29cfa4d2-ddfb-400f-867b-4e6717a783c1")
+	)
+	(fp_line
+		(start 1.8 -2.75)
+		(end 1.8 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "878dda52-9181-44ee-ab63-8d957f9c9a66")
+	)
+	(fp_line
+		(start 1.8 2.75)
+		(end -1.8 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4e70b6bb-daac-4063-9362-31f877c66699")
+	)
+	(fp_line
+		(start -1.8 2.75)
+		(end -1.8 -2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3a2f4ec6-ccc1-41f8-9024-ff1899ef76c5")
+	)
+	(fp_line
 		(start -1.6 -2.6)
 		(end -1.6 -2.3)
 		(stroke

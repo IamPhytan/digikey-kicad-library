@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "2542"
+	(symbol "2542_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "2542"
+		(property "Value" "2542_Obsolete"
 			(at -3.81 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149,7 +149,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(symbol "2542_0_1"
+		(symbol "2542_Obsolete_0_1"
 			(rectangle
 				(start -7.62 10.16)
 				(end 7.62 -10.16)
@@ -185,7 +185,7 @@
 				)
 			)
 		)
-		(symbol "2542_1_1"
+		(symbol "2542_Obsolete_1_1"
 			(pin power_in line
 				(at 2.54 12.7 270)
 				(length 2.54)

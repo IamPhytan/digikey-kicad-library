@@ -48,7 +48,7 @@ K 1490-1040-1-ND
 F https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF51422PSv32.pdf
 $ENDCMP
 #
-$CMP NRF51822-CFAC-R
+$CMP NRF51822-CFAC-R_Obsolete
 D IC RF TXRX+MCU BLUETOOTH 62UFBGA
 K 1490-1041-1-ND 
 F http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf

@@ -3162,7 +3162,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BC127-1103383"
+	(symbol "BC127-1103383_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -3182,7 +3182,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC127-1103383"
+		(property "Value" "BC127-1103383_Obsolete"
 			(at 10.795 -39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3313,7 +3313,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,7 +3336,7 @@
 				)
 			)
 		)
-		(symbol "BC127-1103383_0_1"
+		(symbol "BC127-1103383_Obsolete_0_1"
 			(rectangle
 				(start -15.24 15.24)
 				(end 20.32 -38.1)
@@ -3349,7 +3349,7 @@
 				)
 			)
 		)
-		(symbol "BC127-1103383_1_1"
+		(symbol "BC127-1103383_Obsolete_1_1"
 			(pin power_in line
 				(at -5.08 -40.64 90)
 				(length 2.54)
