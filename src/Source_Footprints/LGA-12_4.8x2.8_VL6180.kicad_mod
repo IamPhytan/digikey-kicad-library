@@ -277,37 +277,37 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "03af2783-41e6-4e73-ad15-bf3c60bddff6")
 	)
-	(pad "7" smd rect
+	(pad "12" smd rect
 		(at -1.875 -1)
 		(size 0.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "1f6f70a3-cdb0-445c-86b6-c34662088bd1")
 	)
-	(pad "8" smd rect
+	(pad "11" smd rect
 		(at -1.125 -1)
 		(size 0.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "3bbcfd62-0abe-408e-9230-0ba776af82af")
 	)
-	(pad "9" smd rect
+	(pad "10" smd rect
 		(at -0.375 -1)
 		(size 0.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "7887d79f-4883-4ce1-ac13-2e60013cc7c0")
 	)
-	(pad "10" smd rect
+	(pad "9" smd rect
 		(at 0.375 -1)
 		(size 0.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f51eec09-29b4-44e7-8e76-36d7d44d74ac")
 	)
-	(pad "11" smd rect
+	(pad "8" smd rect
 		(at 1.125 -1)
 		(size 0.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e9280dfa-e122-4521-b5c2-b226a3f6e40e")
 	)
-	(pad "12" smd rect
+	(pad "7" smd rect
 		(at 1.875 -1)
 		(size 0.55 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")

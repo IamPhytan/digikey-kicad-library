@@ -555,7 +555,7 @@
 		(uuid "e8a8c95e-56e0-4c70-a71a-02eefa4b4feb")
 	)
 	(pad "50" thru_hole circle
-		(at -5.715 12.7)
+		(at -5.715 12.954)
 		(size 2.032 2.032)
 		(drill 1.27)
 		(layers "*.Cu" "*.Mask")
@@ -571,7 +571,7 @@
 		(uuid "8475e8e2-e79f-465a-8078-b65d157860d5")
 	)
 	(pad "50" thru_hole circle
-		(at 4.826 9.271)
+		(at 4.064 9.271)
 		(size 2.032 2.032)
 		(drill 1.27)
 		(layers "*.Cu" "*.Mask")

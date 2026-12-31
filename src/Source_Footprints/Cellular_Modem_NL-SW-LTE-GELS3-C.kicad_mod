@@ -322,7 +322,7 @@
 		(uuid "f45bb34c-9a12-4239-a930-9c37513a1e66")
 	)
 	(pad "11" thru_hole circle
-		(at 10.94 9.05)
+		(at 11.06 9.05)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -330,7 +330,7 @@
 		(uuid "c3cd3ee9-ae79-4409-b4e0-531449fbb233")
 	)
 	(pad "12" thru_hole circle
-		(at 10.94 7.05)
+		(at 11.06 7.05)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -338,7 +338,7 @@
 		(uuid "3eb667d7-66cd-4ee3-b27f-545c536961ab")
 	)
 	(pad "13" thru_hole circle
-		(at 10.94 5.05)
+		(at 11.06 5.05)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -346,7 +346,7 @@
 		(uuid "d22ab13d-9778-49fb-b559-42c2c79acef3")
 	)
 	(pad "14" thru_hole circle
-		(at 10.94 3.05)
+		(at 11.06 3.05)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -354,7 +354,7 @@
 		(uuid "f7c8159a-acff-428d-99d2-c9b6914de822")
 	)
 	(pad "15" thru_hole circle
-		(at 10.94 1.05)
+		(at 11.06 1.05)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -362,7 +362,7 @@
 		(uuid "350b07d4-9f8a-44d9-ad22-e6e0b62be250")
 	)
 	(pad "16" thru_hole circle
-		(at 10.94 -0.95)
+		(at 11.06 -0.95)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -370,7 +370,7 @@
 		(uuid "2f1dc73b-6548-4455-b389-ade320f736c2")
 	)
 	(pad "17" thru_hole circle
-		(at 10.94 -2.95)
+		(at 11.06 -2.95)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -378,7 +378,7 @@
 		(uuid "8dac6ef1-97a1-4a7c-9092-d54d437e7ac4")
 	)
 	(pad "18" thru_hole circle
-		(at 10.94 -4.95)
+		(at 11.06 -4.95)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -386,7 +386,7 @@
 		(uuid "cf1ae7ae-24a0-4f63-8044-ad452aad1681")
 	)
 	(pad "19" thru_hole circle
-		(at 10.94 -6.95)
+		(at 11.06 -6.95)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
@@ -394,7 +394,7 @@
 		(uuid "422ef6cb-ae08-414f-9232-a4899ca503a2")
 	)
 	(pad "20" thru_hole circle
-		(at 10.94 -8.95)
+		(at 11.06 -8.95)
 		(size 1.5 1.5)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")

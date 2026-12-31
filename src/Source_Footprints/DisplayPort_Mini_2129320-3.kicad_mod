@@ -220,6 +220,69 @@
 			)
 		)
 	)
+	(fp_line
+		(start -4.35 12.15)
+		(end -4.35 4.95)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "Dwgs.User")
+		(uuid "7ad6a332-f834-4360-8ac0-60bc9908b60e")
+	)
+	(fp_line
+		(start -4.35 4.95)
+		(end 4.35 4.95)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "Dwgs.User")
+		(uuid "74f0eb71-77ee-4ca9-a541-d6448bc077e2")
+	)
+	(fp_line
+		(start 4.35 4.95)
+		(end 4.35 12.15)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "Dwgs.User")
+		(uuid "8b5a2af2-eef3-4a09-a20a-59d0d5391b6f")
+	)
+	(fp_text user "Cut board here"
+		(at 0 7.2 0)
+		(layer "Dwgs.User")
+		(uuid "e343607d-e3b1-4698-ad74-6cfd50846bf2")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "8.7 mm wide"
+		(at 0 8.5 0)
+		(layer "Dwgs.User")
+		(uuid "7a2be78f-22a8-441c-9e8a-76071fa542af")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "1.2 mm thick board"
+		(at 0 9.8 0)
+		(layer "Dwgs.User")
+		(uuid "bbfa6f76-427e-45b7-b995-68bf35dfc5d4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
 	(pad "" np_thru_hole circle
 		(at -4.75 0)
 		(size 1 1)
@@ -234,7 +297,7 @@
 		(layers "*.Cu" "*.Mask")
 		(uuid "267c5483-ae1f-474b-bbb1-f2a92271067b")
 	)
-	(pad "1" thru_hole rect
+	(pad "1" thru_hole circle
 		(at -2.7 4.15)
 		(size 0.75 0.75)
 		(drill 0.55)
@@ -395,7 +458,7 @@
 		(uuid "f66ee5db-8134-438c-ab01-ddbcead30d5b")
 	)
 	(pad "SH" thru_hole oval
-		(at -5.5 3.35)
+		(at -5.5 3.15)
 		(size 1.4 2.85)
 		(drill oval 0.9 2.35)
 		(layers "*.Cu" "*.Mask")
@@ -405,7 +468,7 @@
 	(pad "SH" thru_hole oval
 		(at -5.2 8.65)
 		(size 1.2 2.25)
-		(drill oval 0.7 1.4)
+		(drill oval 0.7 1.74)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "688a82f5-48e0-4edd-8667-43fd14ecc4ac")
@@ -413,13 +476,13 @@
 	(pad "SH" thru_hole oval
 		(at 5.2 8.65)
 		(size 1.2 2.25)
-		(drill oval 0.7 1.4)
+		(drill oval 0.7 1.74)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "0101dc9c-aa17-4d4f-bf8c-a2a8b0fe96e4")
 	)
 	(pad "SH" thru_hole oval
-		(at 5.5 3.35)
+		(at 5.5 3.15)
 		(size 1.4 2.85)
 		(drill oval 0.9 2.35)
 		(layers "*.Cu" "*.Mask")

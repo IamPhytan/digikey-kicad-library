@@ -51,7 +51,7 @@
 	(duplicate_pad_numbers_are_jumpers no)
 	(pad "1" smd rect
 		(at 0 0)
-		(size 2.67 1.02)
+		(size 3.4 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "aabdbd93-ae35-4ee0-9484-b8c4cd1c6edc")
 	)
