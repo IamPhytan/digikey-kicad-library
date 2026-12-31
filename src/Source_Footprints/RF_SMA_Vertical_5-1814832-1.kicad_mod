@@ -202,7 +202,7 @@
 		(uuid "942dc7ec-815f-49aa-83e2-829c8595841c")
 	)
 	(pad "2" thru_hole circle
-		(at 0.1 -0.075)
+		(at 0 0)
 		(size 2.5 2.5)
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")

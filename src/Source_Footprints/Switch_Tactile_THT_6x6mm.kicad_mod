@@ -194,7 +194,7 @@
 	(pad "1" thru_hole rect
 		(at 0 0)
 		(size 2.2 2.2)
-		(drill 1.2)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "1b5f596d-ce68-4b4a-ab20-aa9e53da6261")
@@ -202,7 +202,7 @@
 	(pad "2" thru_hole circle
 		(at 6.5 0)
 		(size 2.2 2.2)
-		(drill 1.2)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "fbeeb87a-692e-4ec0-8fc4-d49e6317ecd7")
@@ -210,7 +210,7 @@
 	(pad "3" thru_hole circle
 		(at 0 4.5)
 		(size 2.2 2.2)
-		(drill 1.2)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "bef593d5-dc87-4dcf-88b4-95bcdb8aeb79")
@@ -218,7 +218,7 @@
 	(pad "4" thru_hole circle
 		(at 6.5 4.5)
 		(size 2.2 2.2)
-		(drill 1.2)
+		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "70c7b819-5522-4d08-bb34-f37c1e6c98e9")
