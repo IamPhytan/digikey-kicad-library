@@ -270,7 +270,7 @@ ENDDEF
 DEF 1508-0-57-15-00-00-03-0 U 0 40 Y Y 1 F N
 F0 "TP" -100 50 50 H V R C N N
 F1 "1508-0-57-15-00-00-03-0" 0 -100 50 H V C C N N
-F2 "digikey-footprints:Test-Point-Pin_Drill2.79mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:Test-Point-Pin_SMD_D2.79mm" 200 200 60 H I L C N N
 F3 "https://www.mill-max.com/assets/pdfs/224.pdf" 200 300 60 H I L C N N
 F4 "ED1088CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "1508-0-57-15-00-00-03-0" 200 500 60 H I L CNN "MPN"

@@ -1,4 +1,4 @@
-(footprint "Test-Point-Pin_Drill2.79mm"
+(footprint "Test-Point-Pin_SMD_D2.79mm"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -14,7 +14,7 @@
 			)
 		)
 	)
-	(property "Value" "Test-Point-Pin_Drill2.79mm"
+	(property "Value" "Test-Point-Pin_SMD_D2.79mm"
 		(at 0 4.05 0)
 		(layer "F.Fab")
 		(uuid "74515adc-1a35-404f-a6ad-ba812b9e865b")
@@ -47,11 +47,11 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_circle
 		(center 0 0)
-		(end 2.89 -0.01)
+		(end 1.6 0)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -62,7 +62,7 @@
 	)
 	(fp_circle
 		(center 0 0)
-		(end 3.04 0)
+		(end 1.85 0)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -73,7 +73,7 @@
 	)
 	(fp_circle
 		(center 0 0)
-		(end 2.79 0)
+		(end 1.395 0)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -93,12 +93,10 @@
 			)
 		)
 	)
-	(pad "1" thru_hole circle
+	(pad "1" smd circle
 		(at 0 0)
-		(size 3.79 3.79)
-		(drill 2.79)
-		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers no)
+		(size 2.79 2.79)
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "26408437-fa9c-48ed-9f1a-6d3584a81f3f")
 	)
 	(embedded_fonts no)

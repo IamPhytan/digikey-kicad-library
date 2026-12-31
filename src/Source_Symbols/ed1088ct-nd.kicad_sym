@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test-Point-Pin_Drill2.79mm"
+		(property "Footprint" "digikey-footprints:Test-Point-Pin_SMD_D2.79mm"
 			(at 7.62 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
