@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92-3-135AN"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -465,7 +465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92-3-135AR"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -477,7 +477,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/2n7000ta-d.pdf"
 			(at 5.08 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -549,7 +549,7 @@
 				(justify left)
 			)
 		)
-		(property "DK_Datasheet_Link" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+		(property "DK_Datasheet_Link" "https://www.onsemi.com/download/data-sheet/pdf/2n7000ta-d.pdf"
 			(at 5.08 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)

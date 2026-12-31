@@ -46,7 +46,7 @@ ENDDEF
 DEF 2N7000 Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
 F1 "2N7000" 136 0 60 V V C C N N
-F2 "digikey-footprints:TO-92-3" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-92-3-135AN" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF" 200 300 60 H I L C N N
 F4 "2N7000FS-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2N7000" 200 500 60 H I L CNN "MPN"
@@ -86,13 +86,13 @@ ENDDEF
 DEF 2N7000TA Q 0 0 Y Y 1 F N
 F0 "Q" -106 143 60 H V R C N N
 F1 "2N7000TA" 136 0 60 V V C C N N
-F2 "digikey-footprints:TO-92-3" 200 200 60 H I L C N N
-F3 "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF" 200 300 60 H I L C N N
+F2 "digikey-footprints:TO-92-3-135AR" 200 200 60 H I L C N N
+F3 "https://www.onsemi.com/download/data-sheet/pdf/2n7000ta-d.pdf" 200 300 60 H I L C N N
 F4 "2N7000TACT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2N7000TA" 200 500 60 H I L CNN "MPN"
 F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - FETs, MOSFETs - Single" 200 700 60 H I L CNN "Family"
-F8 "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF" 200 800 60 H I L CNN "DK_Datasheet_Link"
+F8 "https://www.onsemi.com/download/data-sheet/pdf/2n7000ta-d.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/2N7000TA/2N7000TACT-ND/3042479" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET N-CH 60V 0.2A TO-92" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"

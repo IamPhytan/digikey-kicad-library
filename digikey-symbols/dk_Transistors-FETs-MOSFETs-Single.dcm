@@ -15,7 +15,7 @@ $ENDCMP
 $CMP 2N7000TA
 D MOSFET N-CH 60V 0.2A TO-92
 K 2N7000TACT-ND 
-F https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF
+F https://www.onsemi.com/download/data-sheet/pdf/2n7000ta-d.pdf
 $ENDCMP
 #
 $CMP 2N7002-7-F
