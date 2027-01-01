@@ -340,6 +340,62 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c3059bf0-061f-4728-9ef4-22ef84ab8a04")
 	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "435b700c-0d96-56b1-a8ac-83ce37272adc")
+		(name "No vias")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -6.668 -6.668) (xy 6.668 -6.668) (xy 6.668 6.668) (xy -6.668 6.668)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "6d03408c-66e0-5b3e-b1d8-254b8bb9c482")
+		(name "No top copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.768 -0.768) (xy 0.768 -0.768) (xy 0.768 0.768) (xy -0.768 0.768)
+			)
+		)
+	)
 	(embedded_fonts no)
 	(embedded_files
 		(file

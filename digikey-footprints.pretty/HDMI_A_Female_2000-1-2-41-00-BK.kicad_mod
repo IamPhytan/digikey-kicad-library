@@ -256,20 +256,18 @@
 			)
 		)
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at -4.5 -1.5)
 		(size 1.3 1.3)
 		(drill 1.3)
-		(layers "*.Cu")
-		(remove_unused_layers no)
+		(layers "*.Cu" "*.Mask")
 		(uuid "caa0e93c-b7c5-4170-aba4-98995a052cc2")
 	)
-	(pad "" thru_hole circle
+	(pad "" np_thru_hole circle
 		(at 4.5 -1.5)
 		(size 1.3 1.3)
 		(drill 1.3)
-		(layers "*.Cu")
-		(remove_unused_layers no)
+		(layers "*.Cu" "*.Mask")
 		(uuid "28eb0397-a9ad-4ddb-a11b-072f372c19d7")
 	)
 	(pad "1" smd rect

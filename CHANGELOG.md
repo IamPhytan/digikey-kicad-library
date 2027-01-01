@@ -1,6 +1,26 @@
 # Change log
 
-This fork is maintained by Handmade Electronics. It is not an official Digi-Key release.
+This fork is maintained by Handmade Electronics. It is not an official DigiKey release.
+
+New to our version names, such as v2.2.0-HE.1? See [what the version name means](README.md#what-the-version-name-means).
+
+Not sure what a word means, such as "via" or "courtyard"? See the [definitions](DEFINITIONS.md).
+
+Each section shows only what changed since the version before it. If you're moving from DigiKey's original library, read all the sections.
+
+**Contents**
+
+- [v2.2.0-HE.1](#v220-he1)
+  - [🔴 Could ruin a board](#-could-ruin-a-board)
+  - [🟠 May not fit or solder well](#-may-not-fit-or-solder-well)
+  - [🟡 Minor](#-minor)
+  - [⚪ Not checked](#-not-checked)
+  - [Added](#added)
+- [v2.1.0-HE.1](#v210-he1)
+- [v2.0.0-HE.1](#v200-he1)
+
+Looking for one part? Press Ctrl+F (Command+F on a Mac) and type its part number. To see every heading, use GitHub's **Outline** button at the top right of this file.
+
 Changes are listed with the most serious first:
 
 | Level | Meaning |
@@ -8,6 +28,7 @@ Changes are listed with the most serious first:
 | 🔴 **Could ruin a board** | Wrong connections, or the part cannot be fitted |
 | 🟠 **May not fit or solder well** | Tight holes, pads or holes out of position, solder paste in the wrong place |
 | 🟡 **Minor** | Small corrections; boards made with the old version will most likely work |
+| ⚪ **Not checked** | We had no usable drawing from the manufacturer, or could only check the pins |
 
 **Already used one of these parts?** Finished KiCad designs keep their own copy of the old footprint and symbol.
 Compare your board with the entry below. To bring in the correction, use
@@ -16,16 +37,347 @@ Compare your board with the entry below. To bring in the correction, use
 
 ---
 
+## v2.2.0-HE.1
+
+Compared with v2.1.0-HE.1.
+
+This version is about the copper on your board. We checked the vias, ground pads and no-copper areas for high-power parts, radio parts, sensors and processors. We also compared the pads with the manufacturers' drawings, or with KiCad's own footprints when the manufacturer gives no pad layout, and corrected the ones that were wrong.
+
+For 30 of the 502 footprints we had no usable drawing. They are listed under "Not checked" below.
+
+In the "Checked against" column:
+
+- **Our choice** means the manufacturer gives no size or position, so we chose it.
+- **KiCad:** means the manufacturer gives only the chip's own size, so we used the pad sizes from that KiCad footprint.
+
+If a part number is a link, the pads or vias changed. The link opens a picture: red is v2.1.0-HE.1, green is the layout now, and dashed lines are holes.
+
+Check your board if you used one of these:
+
+- **WT12-A-AI5:** the antenna pad and a ground pad were swapped. See "Footprints with wrong pin numbers".
+- **RB1-125BAG1A:** the shield holes were in the wrong place. See "Part could not be fitted".
+- **MPU-9250 or MPU-6050:** do not solder the center of the chip. When you update the MPU-9250, its center pin disappears from your schematic. Remove any wire that was connected to it.
+- **A sensor or radio module listed under "No-copper areas missing" or "too small":** check that there are no traces or vias in the area.
+
+**Before you order a board:**
+
+- **Set the smallest hole to 0.2 mm.** Many vias in these footprints have 0.2 mm holes. In KiCad, go to *File → Board Setup → Design Rules → Constraints* and set the minimum through hole to 0.2 mm. Check that your board manufacturer can drill them.
+- **Ask your board manufacturer to fill or cover the vias under solder paste.** Otherwise solder can run down the holes.
+- **Run the rules check again.** KiCad may show new warnings after you update, because it now knows where copper should not go.
+
+### 🔴 Could ruin a board
+
+#### Footprints with wrong pin numbers
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| WT12-A-AI5 | Bluetooth_Module_WT12-A-AI5 | Pads 29 and 30 were swapped, so the antenna signal went to a ground pad | Pad 30 is the antenna signal, pad 29 is ground | Bluegiga WT12 datasheet, version 3.1, pages 17 and 45 |
+
+#### Part could not be fitted
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [RB1-125BAG1A](pad-changes/v2.2.0/RJ45_Female_RB1-125BAG1A.png) | RJ45_Female_RB1-125BAG1A | The two shield holes were 1.2 mm out of position, and 1.5 mm wide | Holes moved 1.2 mm and now 1.6 mm wide | UDE drawing RB1-125BAG1A, rev XA, page 2 |
+
+### 🟠 May not fit or solder well
+
+#### Pads or holes out of position, or the wrong size
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [2000-1-2-41-00-BK](pad-changes/v2.2.0/HDMI_A_Female_2000-1-2-41-00-BK.png) | HDMI_A_Female_2000-1-2-41-00-BK | The two locating holes were plated but had no copper ring | Plain holes, 1.3 mm | CnC Tech drawing 2000-1-2-41-00-BK, rev A1 |
+| [5747840-3](pad-changes/v2.2.0/DSUB-9_Jack_5747840-3.png) | DSUB-9_Jack_5747840-3 | Copper ring around the two shell holes only 0.17 mm wide | Ring 0.42 mm wide | **Manufacturer's drawing not seen.** Ring size: our choice |
+| [73725-0110BLF](pad-changes/v2.2.0/USB_A_Female_Vertical_RA_73725-0110BLF.png) | USB_A_Female_Vertical_RA_73725-0110BLF | Pin pads only 0.08 mm apart | Pads 1.92 → 1.6 mm | Amphenol drawing 73725, rev AM, hole sizes only. Pad size: our choice |
+| [74320-9010](pad-changes/v2.2.0/DVI_Female_74320-9010.png) | DVI_Female_74320-9010 | Thin copper ring on pads C1 to C5 | Pads 1.0 → 1.1 mm | Molex SD-74320-026, hole sizes only. Pad size: our choice |
+| [CC3200R1M2RGCR](pad-changes/v2.2.0/VFQFN-64-1EP_9x9mm.png) | VFQFN-64-1EP_9x9mm | Pin pads too wide, leaving little room between them. No vias | Pin pads 0.35 → 0.25 mm wide, and 36 vias | KiCad: <code>QFN-64-1EP_9x9mm_<br>P0.5mm_EP6x6mm</code> for the pin pads. TI CC3200 datasheet, SWAS032F, page 72 asks for vias. Positions: our choice |
+| [CSR1010A05-IQQM-R](pad-changes/v2.2.0/UFQFN-32-1EP_5x5mm.png) | UFQFN-32-1EP_5x5mm | Pin pads too wide, leaving little room between them | Pin pads 0.325 → 0.25 mm wide | KiCad: <code>QFN-32-1EP_5x5mm_<br>P0.5mm_EP3.3x3.3mm</code> |
+| [DX07S024WJ3R400](pad-changes/v2.2.0/USB-C_Female_Vert_DX07S024WJ3R400.png) | USB-C_Female_Vert_DX07S024WJ3R400 | Signal pads too short | Pads 1.15 → 1.3 mm long | JAE DX07 Series product information v3.0, page 11 |
+| [E8199-001-01](pad-changes/v2.2.0/USB_A_Female_E8199-001-01.png) | USB_A_Female_E8199-001-01 | Pin pads too close together | Pads 1.7 → 1.4 mm | **No manufacturer's drawing found.** Pad size: our choice |
+| [LIS2DHTR](pad-changes/v2.2.0/LGA-14_2x2mm.png) | LGA-14_2x2mm | Pads only 0.05 mm apart | Pads 0.3 → 0.2 mm wide | KiCad: <code>LGA-14_2x2mm_<br>P0.35mm_<br>LayoutBorder3x4y</code> |
+| [LPS25HBTR](pad-changes/v2.2.0/LLGA-10_2.5x2.5mm_LPS25HB.png) | LLGA-10_2.5x2.5mm_LPS25HB | Pads of three different sizes, some too close together | All pads 0.4 × 0.55 mm | KiCad: <code>ST_HLGA-10_2.5x2.5mm_<br>P0.6mm_<br>LayoutBorder3x2y</code> |
+| [LSM6DS3TR](pad-changes/v2.2.0/LGA-14L_2.5x3mm__LSM6DS3.png) | LGA-14L_2.5x3mm__LSM6DS3 | Pads too large and too close together | Pads 0.35 × 0.625 mm | KiCad: <code>LGA-14_3x2.5mm_<br>P0.5mm_<br>LayoutBorder3x4y</code> |
+| [LT3757EMSE#PBF](pad-changes/v2.2.0/MSOP-10-1EP_W3mm.png) | MSOP-10-1EP_W3mm | Center pad 0.5 mm too long, and pin pads too long. Shared with a different-size part | Center pad 1.88 × 1.68 mm, pin pads 0.3 × 0.889 mm, 4 vias | Analog Devices LT3757 datasheet, Rev. H, drawing 05-08-1664. Page 26 asks for vias. Positions: our choice |
+| [LTC3588EMSE-1#PBF](pad-changes/v2.2.0/MSOP-10-1EP_W3mm.png) | MSOP-10-1EP_W3mm | Center pad 0.5 mm too long, and pin pads too long. Shared with a different-size part | Center pad 1.88 × 1.68 mm, pin pads 0.3 × 0.889 mm, 4 vias | Linear Technology LTC3588-1 datasheet, Rev C, drawing 05-08-1664. Page 7 asks for vias. Positions: our choice |
+| [MRF24WG0MA-I/RM](pad-changes/v2.2.0/WiFi_Module_MRF24WG0MA.png) | WiFi_Module_MRF24WG0MA | Both pad rows 0.23 mm too far out | Both rows moved in 0.23 mm | Microchip DS70686B, page 9 |
+| [SFH 2701](pad-changes/v2.2.0/Photodiode_1206.png) | Photodiode_1206 | Pads 1.8 mm tall and 0.1 mm too far out | Pads 1.5 × 1.5 mm, moved in 0.1 mm | Osram SFH 2701 datasheet, version 1.2, page 6 |
+| [SIT1533AI-H4-DCC-32.768E](pad-changes/v2.2.0/Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E.png) | Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E | The two end pads were 0.1 mm too close to the middle | End pads moved out 0.1 mm | SiTime SiT1533 datasheet, Rev 1.4, page 10 |
+| [UE27AC54100](pad-changes/v2.2.0/USB_A_Female_UE27AC54100.png) | USB_A_Female_UE27AC54100 | Middle pin pads only 0.1 mm apart | Pads 1.9 → 1.6 mm | Amphenol drawing P-UE27-ACX4-X0X, rev H, hole sizes only. Pad size: our choice |
+| [UP2-AH-1-TH](pad-changes/v2.2.0/USB_Male_A_UP2-AH-1-TH.png) | USB_Male_A_UP2-AH-1-TH | Post holes 1.2 mm; slots 2.5 mm long and 0.3 mm out of position | Post holes 1.0 mm; slots 2.2 mm long and moved 0.3 mm | Same Sky UP2-AH-TH datasheet, 04/24/2025, page 2 |
+| [UX60-MB-5ST](pad-changes/v2.2.0/USB_Mini_B_Female_UX60-MB-5ST.png) | USB_Mini_B_Female_UX60-MB-5ST | Signal pads too short. The two post holes were plated, with copper around them | Signal pads 1.25 → 2 mm long, shell pads 2 → 2.2 mm, and plain post holes | Hirose UX series datasheet, 2002.11, page 4 |
+
+#### Parts that needed their own footprint
+
+These parts shared a footprint with parts of a different size. Each now has a new footprint that fits it. Update the symbol first, because it points to the new footprint.
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [A4988SETTR-T](pad-changes/v2.2.0/VFQFN-28-1EP_5x5mm_EP3.15x3.15mm.png) | VFQFN-28-1EP_5x5mm_EP3.15x3.15mm | Shared a footprint with two other chips. Center pad too large, pin pads too short, no vias | Center pad 3.15 × 3.15 mm, pin pads 0.3 × 1.15 mm, 9 vias | Allegro A4988 datasheet, Rev. 8, pages 12 and 19 |
+| [TMC2208-LA-T](pad-changes/v2.2.0/VFQFN-28-1EP_5x5mm_EP3.1x3.1mm.png) | VFQFN-28-1EP_5x5mm_EP3.1x3.1mm | Shared a footprint with two other chips. Center pad too large, no vias | Center pad 3.1 × 3.1 mm, 12 vias | Trinamic TMC2208 datasheet, rev. 1.14, pages 74, 75 and 77. The via layout is the manufacturer's example |
+| [TPS40210DGQR](pad-changes/v2.2.0/MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm.png) | MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm | Shared a footprint with two parts of a different size. No vias | Solder area 2.22 × 1.83 mm on 3.1 × 2.2 mm of copper, 6 vias | TI TPS40210 datasheet, SLUS772G, page 43 |
+
+#### Center pad that should not be soldered
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [MPU-9250](pad-changes/v2.2.0/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | The center was a pad to solder. The manufacturer says not to solder it | No center pad. The symbol no longer has pin 25 | InvenSense AN-000016, revision 1.0, page 9 |
+
+#### Solder paste
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| TMP006AIYZFR | DSBGA-8_1.6x1.6mm | Solder paste on the copper under the sensing area, which nothing should touch | No paste there. The copper stays | TI TMP006 layout guide, SBOU108, page 18. No paste: our choice |
+
+#### Vias without enough copper around the hole
+
+These vias carry heat or ground current from the center pad to the other side of the board. They had almost no copper around the hole, so a board manufacturer could reject them or make them badly. Every via now has 0.5 mm of copper across.
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [CAP1188-1-CP-TR](pad-changes/v2.2.0/TFQFN-24-1EP_4x4mm.png) | TFQFN-24-1EP_4x4mm | 9 vias without a copper ring | 9 vias, in the same places | SMSC CAP1188 datasheet, revision 1.32, page 13 |
+| [CC1200RHBT](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | TI CC1200 datasheet, SWRS123D, page 33 |
+| [CC2650F128RGZT](pad-changes/v2.2.0/QFN-48-1EP_7x7mm.png) | QFN-48-1EP_7x7mm | 25 vias without a copper ring, and off center | 21 vias, centered | TI CC2650 datasheet, SWRS158B, page 58 |
+| [DRV8825PWPR](pad-changes/v2.2.0/TSSOP-28-1EP_W4.40mm.png) | TSSOP-28-1EP_W4.40mm | 21 vias without a copper ring | 21 vias, in the same places | Positions not changed. TI's two package versions have different via layouts (DRV8825 datasheet, SLVSA73F) |
+| [DRV8833PWPR](pad-changes/v2.2.0/TSSOP-16-1EP_W4.40mm.png) | TSSOP-16-1EP_W4.40mm | 6 vias with a ring of only 0.025 mm | 12 vias | TI DRV8833 datasheet, SLVSAR1E, page 27 |
+| [DRV8837DSGR](pad-changes/v2.2.0/WSON-8_2x2mm.png) | WSON-8_2x2mm | 2 vias without a copper ring, not where the manufacturer shows them | 2 vias, 1.1 mm apart | TI DRV8837 datasheet, SLVSBA4F, drawing DSG0008A |
+| [DRV8871DDA](pad-changes/v2.2.0/PowerSOIC-8_W3.9mm.png) | PowerSOIC-8_W3.9mm | 6 vias with a ring of only 0.025 mm | 6 vias, in the same places | TI DRV8871 datasheet, SLVSCY9B, page 25 |
+| [FT232RQ-REEL](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
+| [NRF8001-R2Q32-T](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
+| [OPT3001DNPT](pad-changes/v2.2.0/UDFN-6-1EP_2x2mm_USON.png) | UDFN-6-1EP_2x2mm_USON | 2 vias without a copper ring | 2 vias, in the same places | TI OPT3001 datasheet, SBOS681C, page 42 |
+| [TLC5940PWPR](pad-changes/v2.2.0/TSSOP-28-1EP_W4.40mm.png) | TSSOP-28-1EP_W4.40mm | 21 vias without a copper ring | 21 vias, in the same places | Positions not changed. TI's TLC5940 datasheet, SLVS515D, was not checked for a via layout |
+| [TLC59711PWPR](pad-changes/v2.2.0/TSSOP-20-1EP_W4.4mm.png) | TSSOP-20-1EP_W4.4mm | 15 vias without a copper ring | 15 vias, in the same places | TI TLC59711 datasheet, SBVS181A, page 38 |
+| [TPA2005D1DGNRQ1](pad-changes/v2.2.0/MSOP-8-1EP_W3mm.png) | MSOP-8-1EP_W3mm | 5 vias without a copper ring, and no extra copper around the center pad | 6 vias on 3 × 2 mm of copper | TI TPA2005D1 datasheet, SLOS474E, page 36 |
+| [TPA2016D2RTJR](pad-changes/v2.2.0/WQFN-20-1EP_4x4mm.png) | WQFN-20-1EP_4x4mm | 9 vias without a copper ring | 5 vias | TI TPA2016D2 datasheet, SLOS524E, page 48 |
+| [TPS51200DRCR](pad-changes/v2.2.0/VSON-10-1EP_3x3mm.png) | VSON-10-1EP_3x3mm | 5 vias without a copper ring | 4 vias | TI TPS51200 datasheet, SLUS812E, page 38 |
+| [TPS61200DRCR](pad-changes/v2.2.0/VSON-10-1EP_3x3mm.png) | VSON-10-1EP_3x3mm | 5 vias without a copper ring | 4 vias | TI TPS61200 datasheet, SLVS577E, page 29 |
+| [TRF7970ARHBR](pad-changes/v2.2.0/QFN-32-1EP_5x5mm.png) | QFN-32-1EP_5x5mm | 9 vias without a copper ring | 5 vias | Based on the CC1200 (shared footprint). No via layout found for this part |
+
+#### No-copper areas missing: sensors
+
+Copper under these sensors can press on them or disturb the reading. KiCad now keeps copper fills and vias out of the area, and warns you about traces there.
+
+| Part | Footprint | What is kept clear now | Checked against |
+|---|---|---|---|
+| 110-202 | Gas_Sensor_110-202 | No top copper in the ring under the sensor | SPEC Sensors 110-202 datasheet, page 9. Layer: our choice |
+| BMI160 | BMI160 | No vias under the sensor. No copper on the top layer between the pads | Based on Bosch's rule for the BMI2, BMI3 and BMI4 (BST-MIS-HS001-09, pages 17 and 19). The BMI160 sheet gives none |
+| BNO055 | LGA-28_5.2x3.8mm_BNO0055 | No copper on the top layer between the pads | Bosch BST-BNO055-HS000-00, revision 1.0, page 20 |
+| H3LIS331DLTR | TFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| IAQ-CORE P | Air_Quality_Module_IAQ-CORE_P | No copper on any layer between the pad rows | ams iAQ-core datasheet, v1-00, page 13 |
+| LIS2DH12TR | VFLGA-12_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| [LIS2DHTR](pad-changes/v2.2.0/LGA-14_2x2mm.png) | LGA-14_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| LIS2HH12TR | VFLGA-12_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| LIS331DLHTR | VFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| LIS3DHTR | VFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| LIS3DSHTR | VFLGA-16_3x3mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| LIS3MDLTR | VFLGA-12_2x2mm | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| [LPS25HBTR](pad-changes/v2.2.0/LLGA-10_2.5x2.5mm_LPS25HB.png) | LLGA-10_2.5x2.5mm_LPS25HB | No vias under the sensor. No copper on the top layer between the pads | ST TN1383, Rev 1, page 8 |
+| LSM303CTR | LGA-12_9x9mm_LSM303C | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| [LSM6DS3TR](pad-changes/v2.2.0/LGA-14L_2.5x3mm__LSM6DS3.png) | LGA-14L_2.5x3mm__LSM6DS3 | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| LSM9DS1TR | LGA-24_3x3.5mm_LSM9DS1 | No vias under the sensor. No copper on the top layer between the pads | ST TN0018, Rev 7, pages 2 and 3; ST TN1383, Rev 1, page 8 |
+| MAG3110FCR1 | DFN-10_2x2mm | No top copper between the pads, and no vias within 2 mm of the pads | Freescale MAG3110 datasheet, Rev. 9.2, page 24 |
+| MMA7660FCR1 | DFN-10_3x3mm | No top copper between the pads, and no vias within 2 mm of the pads | Freescale MMA7660FC datasheet, Rev. 8, page 25 |
+| MMA8451QR1 | VQFN-16_3x3mm | No top copper between the pads, and no vias within 5 mm of the pads | Freescale AN4077, Rev. 2, page 7 |
+| MMA8451QT | VQFN-16_3x3mm | No top copper between the pads, and no vias within 5 mm of the pads | Freescale AN4077, Rev. 2, page 7 |
+| MMA8452QR1 | VQFN-16_3x3mm | No top copper between the pads, and no vias within 5 mm of the pads | Freescale AN4077, Rev. 2, page 7 |
+| MMA8452QT | VQFN-16_3x3mm | No top copper between the pads, and no vias within 5 mm of the pads | Freescale AN4077, Rev. 2, page 7 |
+| MMA8652FCR1 | DFN-10_2x2mm | No top copper between the pads, and no vias within 2 mm of the pads | Freescale MMA8652FC datasheet, Rev. 3.3, page 58 |
+| MMA8653FCR1 | DFN-10_2x2mm | No top copper between the pads, and no vias within 2 mm of the pads | Based on the MMA8652 rule (Freescale MMA8652FC datasheet, Rev. 3.3, page 58); this part's own sheet was not checked |
+| MPU-6050 | QFN-24-1EP_4x4mm | No vias and no top copper under the center. Do not solder the center | InvenSense PS-MPU-6000A-00, revision 3.2, page 47; InvenSense AN-000016, revision 1.0, page 9 |
+| [MPU-9250](pad-changes/v2.2.0/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | No vias and no top copper under the center | InvenSense AN-000016, revision 1.0, page 9 |
+| MS560702BA03-50 | SMD-8_5x3mm | No copper on the top layer between the pads | Measurement Specialties MS5607-02BA03 datasheet, 06/2017, page 16 |
+| SHT15 | Humidity_SHT15 | No top copper under the sensor. There is room for traces to reach the pads from outside | Sensirion SHT1x datasheet, version 5, page 3. Layer: our choice |
+
+#### No-copper areas missing or too small: radio modules
+
+Pin 36 on the two RN42 modules is the metal shield. The manufacturer does not want traces or vias under the shield pads, so leave pin 36 unconnected. If you already connected it, KiCad will show errors: remove the connection in your schematic. The module gets its ground from pins 1, 12, 28 and 29.
+
+| Part | Footprint | What is kept clear now | Checked against |
+|---|---|---|---|
+| [ATWINC1500-MR210PB](pad-changes/v2.2.0/WIFI_Module_ATWINC1500-MR210PB.png) | WIFI_Module_ATWINC1500-MR210PB | No top-layer traces under the module. Ground fill and vias are allowed | Microchip DS70005304F, pages 35 and 36 |
+| BC118_1103394 | Bluetooth_Module_BC118 | No copper on any layer under the antenna | BlueCreation BC118 datasheet, version 4.0, page 4 |
+| CAM-M8C-0-10 | GPS_Module_CAM-M8C-0 | No copper on any layer in 4.8 × 7.2 mm under the antenna. No top-layer traces under the rest of the module | u-blox UBX-15030063, R05, pages 11 and 16 |
+| MRF24J40MA-I/RM | Zigbee_Module_MRF24J40MA | No top copper in the area marked on the drawing | Microchip DS70329B, page 7 |
+| MRF89XAM9A-I/RM | RF_ISM_Module_MRF89XAM9A | No top copper in the area marked on the drawing | Microchip DS75017B, page 5. It gives no size, so we measured the drawing |
+| RN42-I/RM | Bluetooth_Module_RN42-I_RM | No copper on any layer under the antenna, now 16.4 mm wide (was 13.4 mm). No top copper around the two lower shield pads | Roving Networks DS-RN42-V3.2, page 8 |
+| RN42HID-I/RM | Bluetooth_Module_RN42 | No copper on any layer under the antenna, now 16.4 mm wide (was 13.4 mm). No top copper around the two lower shield pads | Roving Networks DS-RN42-V3.2, page 8 |
+
+#### No-copper areas missing: connectors
+
+The manufacturers mark these areas under or beside the connector. Metal parts of the connector could touch copper there.
+
+| Part | Footprint | What is kept clear now | Checked against |
+|---|---|---|---|
+| 2908-05WB-MG | MicroSD_2908-05WB-MG | No top copper in the area marked on the drawing | 3M drawing TS-2197, page 3 |
+| 5045200691 | SIM_Nano_5045200691 | No top copper in the areas marked on the drawing, except around one shield pad | Molex drawing SD-504520-001, rev D, page 2 |
+| U.FL-R-SMT(10) | Coax_Conn_U.FL | No top copper between the pads | Hirose U.FL series catalog, page 3. Layer: our choice |
+| U.FL-R-SMT-1(10) | Coax_Conn_U.FL | No top copper between the pads | Hirose U.FL series catalog, page 3. Layer: our choice |
+| [UX60-MB-5ST](pad-changes/v2.2.0/USB_Mini_B_Female_UX60-MB-5ST.png) | USB_Mini_B_Female_UX60-MB-5ST | No top copper under the metal shell | Hirose UX series datasheet, 2002.11, page 4 |
+
+### 🟡 Minor
+
+#### One pad longer than the others
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| [CC2541F256RHAR](pad-changes/v2.2.0/VFQFN-40-1EP_6x6mm.png) | VFQFN-40-1EP_6x6mm | Pad 27 was 0.11 mm longer than the other pads; now the same length | The other pads in the footprint |
+
+#### Outline around the part
+
+Only the courtyard outline changed here, not the pads.
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| 12401598E4#2A | USB-C_Female_12401X | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| 12401610E4#2A | USB-C_Female_12401X | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| 12401832E402A | USB-C_Female_12401X | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| 2N2219A | TO-39-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N2222 | TO-18-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N2222A | TO-18-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N2905A | TO-39-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N2907A | TO-18-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N3866 | TO-39-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N3904-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N3904TA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N3904TF | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N3904TFR | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N3906-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N3906TA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N3906TFR | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N4401-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N4401TFR | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N4403-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N4403TFR | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N5109 | TO-39-3 | Outline had a gap; now closed | The footprint's own outline |
+| 2N5551TA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| 2N7000TA | TO-92-3-135AR | Outline had a gap; now closed | The footprint's own outline |
+| ARJC02-111008B | Ethernet_Jack_ARJC02-111008B | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| BC32725TA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC33725TA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC33740TA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC546BTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC547BTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC548BTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC548CTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC549CTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC556BTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC557BTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| BC560CTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| CP2102-GMR | VFQFN-28-1EP_5x5mm | Outline had a gap; now closed | The footprint's own outline |
+| [E8199-001-01](pad-changes/v2.2.0/USB_A_Female_E8199-001-01.png) | USB_A_Female_E8199-001-01 | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| [ESP32-WROOM-32](pad-changes/v2.2.0/ESP32-WROOM-32.png) | ESP32-WROOM-32 | Outline had a gap; now closed | The footprint's own outline |
+| J175-D26Z | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| KSC1815YTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| KSC1845FTA | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| L4931CZ50-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| L6203 | Multiwatt-11 | Outline had a gap; now closed | The footprint's own outline |
+| MPSA06-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| MPSA42-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| MPSA56-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| MPSA92-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| PN2222ATF | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| PN2222ATFR | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| PN2907A-AP | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| TL431CLPM | TO-92-3_Formed_Leads | Outline had a gap; now closed | The footprint's own outline |
+| TSOP38238 | IR_Receiver_TSOP38238 | Outline enlarged, so it covers all the pads | The footprint's own pads |
+| [No part uses it yet](pad-changes/v2.2.0/ESP32-WROOM-32D.png) | ESP32-WROOM-32D | Outline had a gap; now closed | The footprint's own outline |
+
+### ⚪ Not checked
+
+We had no usable manufacturer's drawing to compare these pads with. Nothing changed in these footprints. Compare the footprint with the part before you order a board.
+
+| Part | Footprint |
+|---|---|
+| 0015912120 | PinHeader_2x6_P2.54mm_Vertical_SMD |
+| 0039281043 | HeaderPin_2x2_P4.2_Drill1.4mm |
+| 0473460001 | USB_Micro_B_Female_0473460001 |
+| 0548190519 | USB_Mini_B_Female_548190519 |
+| 2040210-1 | DisplayPort_2040210-1 |
+| 2491 | WIFI_Module_ESP8266_2491 |
+| 28086 | LED_Breakout_Parallax_WS2812B |
+| 302-S101 | PinHeader_2x5_P2.54mm_Drill1.2mm |
+| 5-1814400-1 | RF_SMA_RightAngle_5-1814400-1 |
+| 500-0643-00 | FLIR_Lepton_Socket_1050281001 |
+| 500-0659-01 | FLIR_Lepton_Socket_1050281001 |
+| 500-0690-00 | FLIR_Lepton_Socket_1050281001 |
+| 500-0726-01 | FLIR_Lepton3_Socket_1050281001 |
+| 5000 | Test_Point_D1.02mm |
+| 5001 | Test_Point_D1.02mm_Black |
+| 5002 | Test_Point_D1.02mm_White |
+| 5011 | Test_Point_D1.6mm |
+| 5015 | Test_Point_2.67x1.02mm |
+| 5016 | Test_Point_3.43x1.78mm |
+| 5017 | PC_TEST-POINT_MINI_3.43x1.78mm |
+| 5029 | PC_Test_Point_Mini_3.8x2.03mm |
+| 67996-412HLF | PinHeader_6x2_P2.54mm_Vertical |
+| 87180-062LF | Phone_Jack_87180-062LF |
+| AS-MLV-P2 | AS-MLV-P2_9.1x9.1mm |
+| BS-7 | Battery_Holder_Coin_2032_BS-7 |
+| COM-13909 | RF_Module_COM-13909 |
+| DX07P024MJ1R1500 | USB-C_Male_EdgeMnt_DX07P024MJ1R1500 |
+| NRF51822-CFAC-R | UFBGA_WLCSP-62 |
+| PZT2222A | Trans_SOT-223-4 |
+| RJLSE4208101T | Ethernet_Jack_RJLSE4208101T |
+| S1751-46R | PC_TEST_POINT_SMD |
+| WRL-13678 | Wifi_Module_ESP8266_WRL-13678 |
+
+### Added
+
+#### Vias under the center pad
+
+These footprints had no vias. Most manufacturers ask for them, or ask for a good path for heat or ground. Some parts share a footprint with one of those parts and get the same vias; the last column says so. All vias have 0.5 mm of copper across, except the ATWINC1500, which has 0.6 mm.
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| [A6211GLJTR-T](pad-changes/v2.2.0/SOIC-8-1EP_W3.9mm.png) | SOIC-8-1EP_W3.9mm | 15 vias, 0.3 mm holes | Allegro A6211 datasheet, Rev. 8, page 16, figure 21 |
+| [ADL5380ACPZ-R7](pad-changes/v2.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Analog Devices ADL5380 datasheet, Rev. C, page 34, figure 104 |
+| [ATWINC1500-MR210PB](pad-changes/v2.2.0/WIFI_Module_ATWINC1500-MR210PB.png) | WIFI_Module_ATWINC1500-MR210PB | 9 vias, 0.3 mm holes | Microchip DS70005304F, pages 35 and 36 |
+| [CC1101RGPR](pad-changes/v2.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes. Cover them with solder mask on the part side | TI CC1101 datasheet, SWRS061I, pages 26, 107 and 110 |
+| [CC2541F256RHAR](pad-changes/v2.2.0/VFQFN-40-1EP_6x6mm.png) | VFQFN-40-1EP_6x6mm | 12 vias, 0.2 mm holes | TI CC2541 datasheet, SWRS110D, page 35 |
+| [CP2104-F03-GM](pad-changes/v2.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Based on the ADL5380 (shared footprint). No via layout found for this part |
+| [DW1000-I-TR13](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 (shared footprint). No via layout found for this part |
+| [ESP32-WROOM-32](pad-changes/v2.2.0/ESP32-WROOM-32.png) | ESP32-WROOM-32 | 12 vias, 0.2 mm holes | Espressif ESP32-WROOM-32 datasheet v3.8, figure 8 |
+| [IXDN609SI](pad-changes/v2.2.0/SOIC-8-1EP_W3.9mm.png) | SOIC-8-1EP_W3.9mm | 15 vias, 0.3 mm holes | Based on the A6211 (shared footprint). No via layout found for this part |
+| [LP55231SQE/NOPB](pad-changes/v2.2.0/WQFN-24-1EP_4x4mm.png) | WQFN-24-1EP_4x4mm | 9 vias, 0.3 mm holes | Based on the ADL5380 (shared footprint). TI's example has 5 vias in other places (LP55231 datasheet, page 57) |
+| [LT3652EMSE#PBF](pad-changes/v2.2.0/MSOP-12-1EP_W3mm.png) | MSOP-12-1EP_W3mm | 6 vias, 0.2 mm holes | Analog Devices LT3652 datasheet, page 21 says to move heat out through the center pad. Vias: our choice |
+| [LTC4020EUHF#PBF](pad-changes/v2.2.0/WFQFN-38-1EP_5x7mm.png) | WFQFN-38-1EP_5x7mm | 15 vias, 0.2 mm holes | Analog Devices LTC4020 datasheet, Rev. E, page 33 says to move heat out through the center pad. Vias: our choice |
+| [MAX9744ETH+T](pad-changes/v2.2.0/TQFN-44-1EP_7x7mm.png) | TQFN-44-1EP_7x7mm | 16 vias, 0.2 mm holes | Maxim MAX9744 datasheet, 19-4078 Rev 1, page 23 asks for vias. Positions: our choice |
+| [MCP73871-2CCI/ML](pad-changes/v2.2.0/QFN-20-1EP_4x4mm.png) | QFN-20-1EP_4x4mm | 5 vias, 0.2 mm holes | Microchip DS20002090C, pages 28 and 29 suggest vias. Positions: our choice |
+| [NRF24L01P-R7](pad-changes/v2.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes | Based on the CC1101 (shared footprint). No via layout found for this part |
+| [NRF24L01P-T](pad-changes/v2.2.0/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | 5 vias, 0.2 mm holes | Based on the CC1101 (shared footprint). No via layout found for this part |
+| [NRF51422-QFAC-R](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAA-R7](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAA-T](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAB-R7](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAC-R](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF51822-QFAC-R7](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Based on the nRF52832 layout in the same package (Nordic nRF52832 product specification v1.9, page 557) |
+| [NRF52832-QFAA-R](pad-changes/v2.2.0/QFN-48-1EP_6x6mm.png) | QFN-48-1EP_6x6mm | 16 vias, 0.2 mm holes | Nordic nRF52832 product specification v1.9, page 557. Positions measured from the picture |
+| [PE42423MLBA-Z](pad-changes/v2.2.0/VFQFN-16-1EP_3x3mm.png) | VFQFN-16-1EP_3x3mm | 9 vias, 0.2 mm holes | pSemi PE42423 datasheet, DOC-85742-4.02, page 9. Positions measured from the test board picture |
+| [SPWF01SA.11](pad-changes/v2.2.0/RF_Module_SPWF01SA.11.png) | RF_Module_SPWF01SA.11 | 35 vias, 0.2 mm holes | ST DocID025635 Rev 9, page 17 asks for vias. Positions: our choice |
+| [SX1272IMLTRT](pad-changes/v2.2.0/VQFN-28-1EP_6x6mm.png) | VQFN-28-1EP_6x6mm | 16 vias, 0.2 mm holes | Semtech SX1272/73 datasheet, Rev. 2, page 126 asks for vias. Positions: our choice |
+| [SX1276IMLTRT](pad-changes/v2.2.0/VQFN-28-1EP_6x6mm.png) | VQFN-28-1EP_6x6mm | 16 vias, 0.2 mm holes | Semtech SX1276/77/78/79 datasheet, Rev. 5, page 129 asks for vias. Positions: our choice |
+| [WF111-E-V1](pad-changes/v2.2.0/WIFI_Module_WF111-E-V1.png) | WIFI_Module_WF111-E-V1 | 12 vias, 0.2 mm holes | Bluegiga WF111 datasheet, version 1.2.2, figure 13. Positions measured from the picture |
+| [WF121-A-V2](pad-changes/v2.2.0/WIFI_Module_WF121-A-V2.png) | WIFI_Module_WF121-A-V2 | 6 vias, 0.2 mm holes | Bluegiga WF121 datasheet, version 1.4.9, figure 8. Positions measured from the picture |
+| [No part uses it yet](pad-changes/v2.2.0/ESP32-WROOM-32D.png) | ESP32-WROOM-32D | 12 vias, 0.2 mm holes | Espressif ESP32-WROOM-32D datasheet v2.8, figure 11 |
+
+#### What a footprint cannot do for you
+
+Some manufacturers ask for more than a footprint can hold. Add these yourself:
+
+- **CAM-M8C-0-10:** a ground plane of at least 45 × 20 mm, with 10 mm of it on each side of the module. Put the antenna end at the middle of the top edge of the board (u-blox UBX-15030063, R05, pages 15 and 16).
+- **CAM-M8C-0-10 and the Nordic nRF chips:** one via close to each ground pin.
+- **TMP006AIYZFR:** its own small copper area, separate from the rest of the ground (TI TMP006 datasheet, SBOS518E, page 28).
+
+---
+
 ## v2.1.0-HE.1
 
 Compared with v2.0.0-HE.1.
 
-This version is about the 3D viewer and about placing parts. Every footprint now has a 3D model. We also compared the older models with the makers' datasheets and corrected the ones that were wrong. Many connectors and radio modules now show where the edge of your board goes.
+This version is about the 3D viewer and about placing parts. Every footprint now has a 3D model. We also compared the older models with the manufacturers' datasheets and corrected the ones that were wrong. Many connectors and radio modules now show where the edge of your board goes.
 
 No pads have changed. Check your board if you used one of these:
 
-- **110-109 gas sensor:** your board needs a cutout. See the first table below.
-- **R-78E5.0-0.5:** check that no other part is too close to it. See the second table below.
+- **110-109 gas sensor:** your board needs a cutout. See "Board cutout missing".
+- **R-78E5.0-0.5:** check that no other part is too close to it. See "Body outline on the wrong side".
 - **A radio module:** check that there is no copper near its antenna. See "Radio module antennas" below. KiCad may show new warnings after you update the footprint.
 
 Some heights could not be checked, because we had no datasheet or it did not give the height. Most of those are standard packages.
@@ -157,7 +509,7 @@ Heights are above the board. Pads are unchanged.
 | SX1509BIULTRT | UFQFN-28-1EP_4x4mm | 0.77 → 0.57 mm | Semtech SX1507/08/09 datasheet, Rev 1 |
 | W7500 | TQFP-64_7x7mm | 1.1 → 1.5 mm | WIZnet W7500 datasheet, version 1.0.2 |
 
-#### 3D model had the wrong shape or colour
+#### 3D model had the wrong shape or color
 
 Pads are unchanged.
 
@@ -259,11 +611,52 @@ KiCad draws these legs at full length. We shortened them, because they are norma
 
 ### Added
 
-- 26 new footprints, for parts that shared a footprint but have a different body: `FLIR_Lepton3_Socket_1050281001`, `LED_0603_H0.35mm`, `LED_0603_H0.55mm`, `LED_0805_H0.8mm`, `LED_3mm_Radial_Black`, `LED_3mm_Radial_Red`, `LED_5mm_Radial_Black`, `Photodiode_5mm_FlatTop_PDB-C139`, `Photodiode_5mm_FlatTop_SFH203P`, `Photodiode_5mm_Radial_Black`, `PinHeader_1x3_P2.54mm_640456-3`, `Switch_Tactile_THT_B3F-1052`, `TO-220-3_Isolated`, `TO-3P-5_2-21F1A`, `TO-92-3_E-Line_ZTX450`, `TO-92-3_Formed_Leads_BS08D`, `TO-92-3_Formed_Leads_TSSP58038`, `TO-92Flat-3_OH090U`, `TO-92Flat-3_US5881`, `Test_Jack_Horiz_Red`, `Test_Point_D1.02mm_Black`, `Test_Point_D1.02mm_White`, `XBEE-20_THT_Whip`, `XBEE_PRO-20_THT_PCB_Antenna`, `XBEE_PRO-20_THT_UFL`, `XBEE_PRO-20_THT_Whip`. Their pads are copies of the ones the parts used before.
+- 26 new footprints, listed under "New footprints".
 - 3D models for 263 more footprints, listed below. All 499 footprints now have one.
-- Some 3D models were drawn for this library from the makers' drawings. They are simplified.
+- Some 3D models were drawn for this library from the manufacturers' drawings. They are simplified.
 - Every 3D model is now stored inside its footprint file, including the ones that come with KiCad. The 3D viewer needs no extra setup, and a board you share keeps its 3D models.
 - Just under half of the 3D models are KiCad's own. We shortened the legs on 11 of them. Credit for them goes to the KiCad library team.
+
+#### New footprints
+
+These parts shared a footprint with parts that have a different body. The pads are copies of the ones the parts used before.
+
+| Part | Footprint |
+|---|---|
+| 105-1102-001 | Test_Jack_Horiz_Red |
+| 2SA1837(F,M) | TO-220-3_Isolated |
+| 2SA1943-O(Q) | TO-3P-5_2-21F1A |
+| 2SC5200-O(Q) | TO-3P-5_2-21F1A |
+| 500-0726-01 | FLIR_Lepton3_Socket_1050281001 |
+| 5001 | Test_Point_D1.02mm_Black |
+| 5002 | Test_Point_D1.02mm_White |
+| 640456-3 | PinHeader_1x3_P2.54mm_640456-3 |
+| B3F-1052 | Switch_Tactile_THT_B3F-1052 |
+| BS08D-T112 | TO-92-3_Formed_Leads_BS08D |
+| LG R971-KN-1 | LED_0805_H0.8mm |
+| LTR-4206E | LED_3mm_Radial_Black |
+| LTST-C171KGKT | LED_0805_H0.8mm |
+| LTST-C171KRKT | LED_0805_H0.8mm |
+| LTST-C171KSKT | LED_0805_H0.8mm |
+| LTST-C191KFKT | LED_0603_H0.55mm |
+| LTST-C191KRKT | LED_0603_H0.55mm |
+| LTST-C191TBKT | LED_0603_H0.55mm |
+| LTST-C193TBKT-5A | LED_0603_H0.35mm |
+| MT7403A-UR-A | LED_3mm_Radial_Red |
+| OH090U | TO-92Flat-3_OH090U |
+| PDB-C139 | Photodiode_5mm_FlatTop_PDB-C139 |
+| SFH 203 FA | Photodiode_5mm_Radial_Black |
+| SFH 203 P | Photodiode_5mm_FlatTop_SFH203P |
+| SFH 4545 | LED_5mm_Radial_Black |
+| TSSP58038 | TO-92-3_Formed_Leads_TSSP58038 |
+| US5881LUA-AAA-000-BU | TO-92Flat-3_US5881 |
+| XB24CAWIT-001 | XBEE-20_THT_Whip |
+| XB24CZ7WIT-004 | XBEE-20_THT_Whip |
+| XB2B-WFWT-001 | XBEE_PRO-20_THT_Whip |
+| XBP9B-DMUT-002 | XBEE_PRO-20_THT_UFL |
+| XBP9B-DMWT-002 | XBEE_PRO-20_THT_Whip |
+| XBP9B-DPST-001 | XBEE_PRO-20_THT_PCB_Antenna |
+| ZTX450 | TO-92-3_E-Line_ZTX450 |
 
 #### Board edge line
 
@@ -271,36 +664,36 @@ A "PCB Edge" line helps you line the connector up with the edge of your board on
 
 | Part | Footprint | Where the line is | Checked against |
 |---|---|---|---|
-| 0473460001 | USB_Micro_B_Female_0473460001 | Where the maker's drawing labels the board edge | Molex SD-47346-001, rev E |
-| 0475890001 | USB_Micro_AB_Female_0475890001 | Where the maker's drawing labels the board edge | Molex SD-47589-001, rev F |
-| 0548190519 | USB_Mini_B_Female_548190519 | Where the maker's drawing labels the board edge | Molex SD-54819-026, rev A |
-| 10118192-0001LF | USB_Micro_B_Female_10118192 | Where the maker's drawing labels the board edge | FCI drawing 10118192, rev A |
-| 1050170001 | USB_Micro_B_Female_1050170001 | Where the maker's drawing labels the board edge | Molex SD-105017-001 |
-| 12401598E4#2A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol drawing 12401598E4#2A, X4; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
-| 12401610E4#2A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol drawing 12401610E4#2A, X3; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
-| 12401832E402A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol drawing 12401832E402A, X1; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
-| 2000-1-2-41-00-BK | HDMI_A_Female_2000-1-2-41-00-BK | Set back from the front of the connector, as is usual for this type; the maker gives no edge | CnC Tech 2000-1-2-41-00-BK, rev A1; 1.0 mm setback as in KiCad's HDMI footprints |
-| 2001-1-2-21-00-BK | HDMI_Mini_Female_2001-1-2-21-00-BK | Where the maker's drawing shows the board edge, without a label | CnC Tech 2001-1-2-21-00-BK, rev A0; measured from the drawing |
-| 2040210-1 | DisplayPort_2040210-1 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | TE DisplayPort product guide; 1.0 mm setback as in Adam Tech's DPC series drawing |
-| 690-005-299-043 | USB_Mini_B_Female_690-005-299-043 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | EDAC 690-005-299-043, issue 12; 0.6 mm setback as on Same Sky's UJ2-MBH-1-SMT-TR |
-| 73725-0110BLF | USB_A_Female_Vertical_RA_73725-0110BLF | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol FCI drawing 73725; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
-| 74320-9010 | DVI_Female_74320-9010 | Where the maker's drawing labels the board edge | Molex SD-74320-026, sheet 2 |
-| AU-Y1006-3 | USB_A_Female_AU-Y1006-3 | Where the maker's drawing labels the board edge | Assmann ASS 5775 CO, rev 04 |
-| DC3RX19JA3R1700 | HDMI_Female_DC3RX19JA3R1700 | Where the maker's drawing shows the board edge, without a label | JAE MB-0233-1, page 5 |
-| E8124-015-01 | USB-C_Female_E8124-015-01 | Where the maker's drawing shows the board edge, without a label | Pulse CE8124-015-01, rev D |
-| E8199-001-01 | USB_A_Female_E8199-001-01 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | The footprint's outline, no maker's drawing found; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
-| GSB443T33HR | USB_Micro_A_3.1_Female_GSB443T33HR | Where the maker's drawing shows the board edge, without a label | Amphenol GSB443T33HR, rev D |
-| MUSBRM1C1M0 | USB-C_Rugged_RA_MUSBRM1C1M0 | Where the maker's drawing labels the board edge | Amphenol P-MUSBR-M1C1-XX, rev F; the furthest the edge may be |
-| UE27AC54100 | USB_A_Female_UE27AC54100 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol P-UE27-ACX4-X0X, rev H; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
-| UJ2-MBH-1-SMT-TR | USB_Mini_B_Female_UJ2-MBH-1-SMT-TR | Where the maker's drawing labels the board edge | Same Sky UJ2-MBH-SMT datasheet, 09/12/2024 |
-| UJ2-MIBH-4-SMT-TR | USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR | Where the maker's drawing labels the board edge | Same Sky UJ2-MIBH-4-SMT datasheet, 09/12/2024 |
-| UX60-MB-5ST | USB_Mini_B_Female_UX60-MB-5ST | Where the maker's drawing shows the board edge, without a label | Hirose UX series, 2002.11, page 5; the board ends at the front of the connector |
+| 0473460001 | USB_Micro_B_Female_0473460001 | Where the manufacturer's drawing labels the board edge | Molex SD-47346-001, rev E |
+| 0475890001 | USB_Micro_AB_Female_0475890001 | Where the manufacturer's drawing labels the board edge | Molex SD-47589-001, rev F |
+| 0548190519 | USB_Mini_B_Female_548190519 | Where the manufacturer's drawing labels the board edge | Molex SD-54819-026, rev A |
+| 10118192-0001LF | USB_Micro_B_Female_10118192 | Where the manufacturer's drawing labels the board edge | FCI drawing 10118192, rev A |
+| 1050170001 | USB_Micro_B_Female_1050170001 | Where the manufacturer's drawing labels the board edge | Molex SD-105017-001 |
+| 12401598E4#2A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | Amphenol drawing 12401598E4#2A, X4; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
+| 12401610E4#2A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | Amphenol drawing 12401610E4#2A, X3; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
+| 12401832E402A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | Amphenol drawing 12401832E402A, X1; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
+| 2000-1-2-41-00-BK | HDMI_A_Female_2000-1-2-41-00-BK | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | CnC Tech 2000-1-2-41-00-BK, rev A1; 1.0 mm setback as in KiCad's HDMI footprints |
+| 2001-1-2-21-00-BK | HDMI_Mini_Female_2001-1-2-21-00-BK | Where the manufacturer's drawing shows the board edge, without a label | CnC Tech 2001-1-2-21-00-BK, rev A0; measured from the drawing |
+| 2040210-1 | DisplayPort_2040210-1 | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | TE DisplayPort product guide; 1.0 mm setback as in Adam Tech's DPC series drawing |
+| 690-005-299-043 | USB_Mini_B_Female_690-005-299-043 | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | EDAC 690-005-299-043, issue 12; 0.6 mm setback as on Same Sky's UJ2-MBH-1-SMT-TR |
+| 73725-0110BLF | USB_A_Female_Vertical_RA_73725-0110BLF | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | Amphenol FCI drawing 73725; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
+| 74320-9010 | DVI_Female_74320-9010 | Where the manufacturer's drawing labels the board edge | Molex SD-74320-026, sheet 2 |
+| AU-Y1006-3 | USB_A_Female_AU-Y1006-3 | Where the manufacturer's drawing labels the board edge | Assmann ASS 5775 CO, rev 04 |
+| DC3RX19JA3R1700 | HDMI_Female_DC3RX19JA3R1700 | Where the manufacturer's drawing shows the board edge, without a label | JAE MB-0233-1, page 5 |
+| E8124-015-01 | USB-C_Female_E8124-015-01 | Where the manufacturer's drawing shows the board edge, without a label | Pulse CE8124-015-01, rev D |
+| E8199-001-01 | USB_A_Female_E8199-001-01 | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | The footprint's outline, no manufacturer's drawing found; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
+| GSB443T33HR | USB_Micro_A_3.1_Female_GSB443T33HR | Where the manufacturer's drawing shows the board edge, without a label | Amphenol GSB443T33HR, rev D |
+| MUSBRM1C1M0 | USB-C_Rugged_RA_MUSBRM1C1M0 | Where the manufacturer's drawing labels the board edge | Amphenol P-MUSBR-M1C1-XX, rev F; the furthest the edge may be |
+| UE27AC54100 | USB_A_Female_UE27AC54100 | Set back from the front of the connector, as is usual for this type; the manufacturer gives no edge | Amphenol P-UE27-ACX4-X0X, rev H; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
+| UJ2-MBH-1-SMT-TR | USB_Mini_B_Female_UJ2-MBH-1-SMT-TR | Where the manufacturer's drawing labels the board edge | Same Sky UJ2-MBH-SMT datasheet, 09/12/2024 |
+| UJ2-MIBH-4-SMT-TR | USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR | Where the manufacturer's drawing labels the board edge | Same Sky UJ2-MIBH-4-SMT datasheet, 09/12/2024 |
+| UX60-MB-5ST | USB_Mini_B_Female_UX60-MB-5ST | Where the manufacturer's drawing shows the board edge, without a label | Hirose UX series, 2002.11, page 5; the board ends at the front of the connector |
 
 #### Radio module antennas
 
-Copper near an antenna weakens the signal. These footprints now mark the area under the antenna. KiCad keeps copper fills and vias out of it, and warns you about traces there. Where the maker shows the board edge, a "PCB Edge" line marks it on screen. Some modules are meant to hang over that edge.
+Copper near an antenna weakens the signal. These footprints now mark the area under the antenna. KiCad keeps copper fills and vias out of it, and warns you about traces there. Where the manufacturer shows the board edge, a "PCB Edge" line marks it on screen. Some modules are meant to hang over that edge.
 
-Each area is as large as the maker asks for, so some are much bigger than the module. It does not matter if part of one falls outside your board. Keep metal parts, such as the case, out of the area too.
+Each area is as large as the manufacturer asks for, so some are much bigger than the module. It does not matter if part of one falls outside your board. Keep metal parts, such as the case, out of the area too.
 
 The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm long. The ST SPWF01SA sheet also asks for clear space beyond the module, but gives no size.
 
@@ -411,7 +804,7 @@ The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm l
 | 5102TR | Jumper_Micro-Miniature_P5.375mm | Drawn from Keystone K75p60 |
 | 54602-908LF | Ethernet_Jack_54602-908LF | Drawn from FCI drawing C-BMJ-0102 rev J |
 | 570CAC000141DG | SMD-8_7x5mm | Drawn from Silicon Labs Si570/Si571 datasheet, Rev. 1.5 |
-| 5747840-3 | DSUB-9_Jack_5747840-3 | KiCad: `DSUB-9_Pins_Horizontal`; the maker's drawing was not seen, so the size is compared with the footprint's outline |
+| 5747840-3 | DSUB-9_Jack_5747840-3 | KiCad: `DSUB-9_Pins_Horizontal`; the manufacturer's drawing was not seen, so the size is compared with the footprint's outline |
 | 67996-412HLF | PinHeader_6x2_P2.54mm_Vertical | KiCad: `PinHeader_2x06_P2.54mm_Vertical`; height not confirmed |
 | 68021-412HLF | PinHeader_6x2_P2.54mm_Horizontal | KiCad: `PinHeader_2x06_P2.54mm_Horizontal`; height not confirmed |
 | 690-005-299-043 | USB_Mini_B_Female_690-005-299-043 | KiCad: `USB_Mini-B_Lumberg_2486_01_Horizontal` |
@@ -473,7 +866,7 @@ The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm l
 | DX07P024MJ1R1500 | USB-C_Male_EdgeMnt_DX07P024MJ1R1500 | Drawn from JAE MB-0301-2; made for a 0.8 mm board |
 | DX07S024WJ3R400 | USB-C_Female_Vert_DX07S024WJ3R400 | Drawn from JAE DX07 Series product information v3.0; shell size from the USB-C standard opening |
 | E8124-015-01 | USB-C_Female_E8124-015-01 | Drawn from Pulse drawing E8124-015-01 rev D |
-| E8199-001-01 | USB_A_Female_E8199-001-01 | Drawn from the footprint's outline and the USB 3.0 opening size; no maker's drawing found |
+| E8199-001-01 | USB_A_Female_E8199-001-01 | Drawn from the footprint's outline and the USB 3.0 opening size; no manufacturer's drawing found |
 | EC2-12NU | Relay_THT_EC2 | KiCad: `Relay_DPDT_Kemet_EC2_NU` |
 | EC2-5NU | Relay_THT_EC2 | KiCad: `Relay_DPDT_Kemet_EC2_NU` |
 | EG1218 | Switch_Slide_11.6x4mm_EG1218 | Drawn from E-Switch drawing P040040, rev C |
@@ -662,9 +1055,9 @@ The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm l
 
 ## v2.0.0-HE.1
 
-Compared with Digi-Key's library as it was when this fork was made.
+Compared with DigiKey's library as it was when this fork was made.
 
-Each part has its own row, in part number order. "Checked against" names the document used. Parts without the maker's own pad drawing are listed under "Pins checked; pads match KiCad's footprint" and "Not checked". If a part number is a link, the pad layout changed. The link opens a picture: red is Digi-Key's original, green is the layout now, and dashed lines are holes.
+Each part has its own row, in part number order. "Checked against" names the document used. Parts without the manufacturer's own pad drawing are listed under "Pins checked; pads match KiCad's footprint" and "Not checked". If a part number is a link, the pad layout changed. The link opens a picture: red is DigiKey's original, green is the layout now, and dashed lines are holes.
 
 ### 🔴 Could ruin a board
 
@@ -680,7 +1073,7 @@ Each part has its own row, in part number order. "Checked against" names the doc
 | [2N3866](pad-changes/TO-39-3.png) | TO-39-3 | Mirrored: emitter and collector swapped | Corrected | Central Semiconductor 2N3866 datasheet, R2 (2010) |
 | [2N5109](pad-changes/TO-39-3.png) | TO-39-3 | Mirrored: emitter and collector swapped | Corrected | Central Semiconductor 2N5109 datasheet, R5 (2016) |
 | 302-S101 | PinHeader_2x5_P2.54mm_Drill1.2mm | Pin numbers mirrored | Corrected; pin 1 and key notch marked | On Shore drawing |
-| 5-1814400-1 | RF_SMA_RightAngle_5-1814400-1 | Signal and ground swapped compared with the symbol | Signal on the centre pin | The symbol (signal is the centre pin); which drawing was used is not recorded |
+| 5-1814400-1 | RF_SMA_RightAngle_5-1814400-1 | Signal and ground swapped compared with the symbol | Signal on the center pin | The symbol (signal is the center pin); which drawing was used is not recorded |
 | CMA-4544PF-W | Mic_CMA-4544PF-W | Pins 1 and 2 swapped | Swapped back; holes 0.8 mm | CUI drawing |
 | DRV8871DDA | PowerSOIC-8_W3.9mm | Two holes in the ground pad were numbered 1 and 5; pin 5 is the motor supply, so supply was shorted to ground | Both are pin 9 (ground pad) | TI DRV8871 datasheet, SLVSCY9B |
 | INA219AIDCNR | SOT-23-8 | Pins numbered in reverse direction | Counter-clockwise from above | TI INA219 datasheet, SBOS448G |
@@ -768,7 +1161,7 @@ The pin numbers were right, but the name could lead to a wrong connection.
 | [MAX4466EXK+T](pad-changes/SOT-353.png) | SOT-353 | Pin spacing 0.95 mm | 0.65 mm | Maxim MAX4465–MAX4469 datasheet, 19-1950 Rev 1 |
 | [MCP73871-2CCI/ML](pad-changes/QFN-20-1EP_4x4mm.png) | QFN-20-1EP_4x4mm | Pads did not match the chip | Rebuilt | Microchip C04-2126 |
 | [NC7SZ125P5X](pad-changes/SOT-353.png) | SOT-353 | Pin spacing 0.95 mm | 0.65 mm | onsemi NC7SZ125/D Rev 7 |
-| [NRF51822-CFAC-R](pad-changes/UFBGA_WLCSP-62.png) (obsolete) | UFBGA_WLCSP-62 | All 62 pads were 0.36 mm too far right of the chip outline, almost one full column. A chip placed by its outline or centre would land on the wrong pads | Pads moved 0.36 mm left; outline unchanged | Nordic nRF51822 Product Specification v3.1, page 69 |
+| [NRF51822-CFAC-R](pad-changes/UFBGA_WLCSP-62.png) (obsolete) | UFBGA_WLCSP-62 | All 62 pads were 0.36 mm too far right of the chip outline, almost one full column. A chip placed by its outline or center would land on the wrong pads | Pads moved 0.36 mm left; outline unchanged | Nordic nRF51822 Product Specification v3.1, page 69 |
 | [P120PK-Y25BR10K](pad-changes/Potentiometer_P120PK-Y25BR10K.png) | Potentiometer_P120PK-Y25BR10K | Mounting slots 8.3 mm from the pins | 10 mm | TT Electronics drawing |
 | [SL32 2R025](pad-changes/ICL_THT_P7.8mm.png) | ICL_THT_P7.8mm | Both leads drawn in line, 1.2 mm holes | Leads offset 3.9 mm; 1.3 mm holes | Vishay 24508; 7.8 mm assumed to be the diagonal |
 | [SN74LVC1G125DCKR](pad-changes/SOT-353.png) | SOT-353 | Pin spacing 0.95 mm | 0.65 mm | TI SN74LVC1G125 datasheet, SCES223U |
@@ -782,7 +1175,7 @@ Pin positions did not change.
 
 | Part | Footprint | Old hole | New hole | Checked against |
 |---|---|---|---|---|
-| 28086 | LED_Breakout_Parallax_WS2812B | 0.84 mm | 1.0 mm | Pin order checked by eye; no maker drawing seen for the hole size |
+| 28086 | LED_Breakout_Parallax_WS2812B | 0.84 mm | 1.0 mm | Pin order checked by eye; no manufacturer drawing seen for the hole size |
 | [2N3819](pad-changes/TO-92-3.png) | TO-92-3 | 0.55 mm | 0.75 mm | Central 2N3819 datasheet, R1 |
 | [2N3904](pad-changes/TO-92-3.png) | TO-92-3 | 0.55 mm | 0.75 mm | Central TO-92 selection guide, 14-May 2015; pin order checked, lead size not given |
 | [2N3904BU](pad-changes/TO-92-3.png) | TO-92-3 | 0.55 mm | 0.75 mm | Fairchild (now onsemi) 2N3904 datasheet, Rev 1.1.0 |
@@ -821,7 +1214,7 @@ Pin positions did not change.
 | BTA41-600BRG | TOP-3_Vertical_Insulated | 1.4 mm | 1.6 mm | ST BTA41 datasheet |
 | [COM-12999](pad-changes/LED_RGB_WP154A4SUREQBFZGC.png) | LED_RGB_WP154A4SUREQBFZGC | 0.75 mm | 0.9 mm, taller pads | APA-106 datasheet from SparkFun; pin order checked, lead size not given |
 | D45H11 | TO-220-3 | 1.0 mm | 1.4 mm | ST Doc ID 4213 Rev 5 |
-| [DFP10112](pad-changes/TCO_5.5mm_Radial.png) | TCO_5.5mm_Radial | 0.85 mm | 1.0 mm | DFP10112 specification drawing from the maker |
+| [DFP10112](pad-changes/TCO_5.5mm_Radial.png) | TCO_5.5mm_Radial | 0.85 mm | 1.0 mm | DFP10112 specification drawing from the manufacturer |
 | [DS18B20+](pad-changes/TO-92-3.png) | TO-92-3 | 0.55 mm | 0.75 mm | Dallas DS18B20 preliminary datasheet, 050400; pin order checked, lead size not given |
 | [DS18B20+PAR](pad-changes/TO-92-3.png) | TO-92-3 | 0.55 mm | 0.75 mm | Maxim DS18B20-PAR datasheet, 101207; pin order checked, lead size not given |
 | [DS18S20+](pad-changes/TO-92-3.png) | TO-92-3 | 0.55 mm | 0.75 mm | Maxim 19-5474 Rev 8/10; pin order checked, lead size not given |
@@ -905,14 +1298,14 @@ Pin positions did not change.
 | [2129320-3](pad-changes/DisplayPort_Mini_2129320-3.png) | DisplayPort_Mini_2129320-3 | Shell slots corrected; required board cutout marked | TE drawing 2129320 |
 | [2908-05WB-MG](pad-changes/MicroSD_2908-05WB-MG.png) | MicroSD_2908-05WB-MG | One shield pad moved 0.36 mm | 3M drawing |
 | [2N3055G](pad-changes/TO-204AA.png) | TO-204AA | Mounting holes 31.15 → 30.15 mm apart | onsemi 2N3055/D Rev 7, case 1-07 |
-| [5-1814832-1](pad-changes/RF_SMA_Vertical_5-1814832-1.png) | RF_SMA_Vertical_5-1814832-1 | Centre hole was off centre by 0.1 and 0.075 mm; now centred | TE drawing C-1814832 rev C |
+| [5-1814832-1](pad-changes/RF_SMA_Vertical_5-1814832-1.png) | RF_SMA_Vertical_5-1814832-1 | Center hole was off center by 0.1 and 0.075 mm; now centered | TE drawing C-1814832 rev C |
 | [5015](pad-changes/Test_Point_2.67x1.02mm.png) | Test_Point_2.67x1.02mm | Pad enlarged to 3.4 × 1.8 mm; missing courtyard added | Keystone sheet K75p61 (June 2025) |
 | [690-005-299-043](pad-changes/USB_Mini_B_Female_690-005-299-043.png) | USB_Mini_B_Female_690-005-299-043 | Pads moved 0.2 mm to line up with the peg holes | EDAC drawing 690-005-299-043, issue 12 |
 | [A2235-H (obsolete)](pad-changes/GSM_Module_17.8x16.5mm_A2235-H.png) | GSM_Module_17.8x16.5mm_A2235-H | 3 mm hole under the antenna feed was on the wrong side | Lantronix PMD-00029 Rev B |
 | [ATSAMD21G18A-AUT](pad-changes/TQFP-48_7x7mm.png) | TQFP-48_7x7mm | Pads extended past the leads | Microchip SAM D21 datasheet |
 | BC9VPC | Battery_Holder_9V_BC9VPC-ND | Screw holes 5.57 → 2.4 mm | MPD BC9VPC drawing, Rev H (2-56 screws) |
 | [CC1101RGPR](pad-changes/QFN-20-1EP_4x4mm_RevA.png) | QFN-20-1EP_4x4mm_RevA | Pads extended past the chip; outline 3×3 → 4×4 mm | TI CC1101 datasheet |
-| [CONSMA001-SMD-G](pad-changes/RF_SMA_Receptical_Vertical_CONSMA001-SMD-G.png) | RF_SMA_Receptical_Vertical_CONSMA001-SMD-G | Ground pads enlarged and moved out; centre pad centred | Linx drawing |
+| [CONSMA001-SMD-G](pad-changes/RF_SMA_Receptical_Vertical_CONSMA001-SMD-G.png) | RF_SMA_Receptical_Vertical_CONSMA001-SMD-G | Ground pads enlarged and moved out; center pad centered | Linx drawing |
 | [ESD5Z3.3T1G](pad-changes/SOD-523.png) | SOD-523 | Pads enlarged and moved in to cover the leads | onsemi ESD5Z2.5T1/D Rev 16 |
 | [ESP32-WROOM-32](pad-changes/ESP32-WROOM-32.png) | ESP32-WROOM-32 (new) | Ground pad was about 0.9 mm out of place and 5 × 5 mm; now 4.1 × 4.1 mm | Espressif datasheet v3.8 |
 | [LG L29K-G2J1-24-Z](pad-changes/LTST-C190_C191.png) | 0603 → LED_0603 | Pads 0.6 × 0.8 → 0.8 × 0.8 mm; cathode mark added. **Symbol pin numbers swapped to match: pin 1 is now the cathode.** Update symbol and footprint together | OSRAM LG L29K datasheet, version 1.6, pages 12 and 13 |
@@ -975,8 +1368,8 @@ Pin positions did not change.
 | ACS770LCB-100U-PFF-T | CB-5_Formed_Leads | Outline 10 × 10 → 10 × 13 mm; pads unchanged | Allegro ACS770 datasheet, figure 4 |
 | [ADXL337BCPZ-RL7](pad-changes/LFQFN-16-1EP_3x3mm.png) | LFQFN-16-1EP_3x3mm | Pad spacing 0.533 → 0.50 mm | Analog Devices ADXL337 datasheet, Rev 0 |
 | [ADXL377BCPZ-RL7](pad-changes/LFQFN-16-1EP_3x3mm.png) | LFQFN-16-1EP_3x3mm | Pad spacing 0.533 → 0.50 mm | Analog Devices ADXL377 datasheet, Rev 0 |
-| ATMEGA328-PU | DIP-28_W7.62mm | Body outline centred on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
-| ATMEGA328P-PU | DIP-28_W7.62mm | Body outline centred on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
+| ATMEGA328-PU | DIP-28_W7.62mm | Body outline centered on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
+| ATMEGA328P-PU | DIP-28_W7.62mm | Body outline centered on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
 | AU-Y1006-3 | USB_A_Female_AU-Y1006-3 | Outline 0.6 mm longer at the back; front lip added; pads unchanged | Assmann drawing AU-Y1006-3 |
 | B2B-PH-K-S(LF)(SN) | PinHeader_1x2_P2mm_Drill1mm | Outline moved 0.55 mm; the pins are not in the middle; pads unchanged | JST PH datasheet |
 | [B2B-PH-SM4-TB(LF)(SN)](pad-changes/PinHeader_1x2_P2mm.png) | PinHeader_1x2_P2mm | One mounting pad moved 0.2 mm | JST PH drawing |
@@ -986,18 +1379,18 @@ Pin positions did not change.
 | B4B-PH-K-S(LF)(SN) | PinHeader_1x4_P2mm_Drill1mm | Outline moved 0.55 mm; the pins are not in the middle; pads unchanged | JST PH datasheet |
 | B4B-XH-A(LF)(SN) | PinHeader_1x4_P2.5mm_Drill1.1mm | Outline moved 0.53 mm; the pins are not in the middle; pads unchanged | JST XH datasheet |
 | B5B-XH-A(LF)(SN) | PinHeader_1x5_P2.5mm_Drill1.1mm | Outline moved 0.53 mm; the pins are not in the middle; pads unchanged | JST XH datasheet |
-| CD14538BE | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| CD4050BE | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| CD4052BE | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| CD4053BE | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| CD74HC4051E | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| CD14538BE | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| CD4050BE | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| CD4052BE | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| CD4053BE | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| CD74HC4051E | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | CPC1002NTR | SOP-4_W3.81mm | Outline 4.9 → 4.1 mm long; pads unchanged | IXYS CPC1002N datasheet |
 | CPC1017NTR | SOP-4_W3.81mm | Outline 4.9 → 4.1 mm long; pads unchanged | IXYS CPC1002N datasheet |
 | GSB443T33HR | USB_Micro_A_3.1_Female_GSB443T33HR | Outline moved 1.07 mm forward; 0.6 mm front lip added; pads unchanged | Amphenol drawing GSB443T33HR rev D |
-| ICL7107CPLZ | DIP-40_W15.24mm | Body outline centred on the pins and set to the largest body size, 53.21 × 14.73 mm; holes unchanged | Renesas E40.6 |
+| ICL7107CPLZ | DIP-40_W15.24mm | Body outline centered on the pins and set to the largest body size, 53.21 × 14.73 mm; holes unchanged | Renesas E40.6 |
 | KBP04G | SIP-4_W3.81mm | Outline moved 0.8 mm; the leads are not in the middle; pads unchanged | Diodes KBP005G–KBP10G datasheet, Rev 13-2 |
-| L293D | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| L293DNE | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| L293D | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| L293DNE | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | LTR-301 | Phototransistor_4.4x1.5mm_P2.54_Radial | Missing courtyard added | Follows the outline and pads in the footprint |
 | [LTST-C150KGKT](pad-changes/LED_1206.png) | 1206 → LED_1206 (new) | This part is an LED, so an LED footprint is more accurate than the general 1206. Pads 1.5 × 1.8 → 1.5 × 1.5 mm, 5.1 → 5.0 mm overall; cathode mark added. Symbol pin numbers changed to match: pin 1 is now the cathode. Update symbol and footprint together | Lite-On LTST-C150KGKT datasheet, pages 1 and 7 |
 | [LTST-C150KRKT](pad-changes/LED_1206.png) | 1206 → LED_1206 (new) | This part is an LED, so an LED footprint is more accurate than the general 1206. Pads 1.5 × 1.8 → 1.5 × 1.5 mm, 5.1 → 5.0 mm overall; cathode mark added. Symbol pin numbers changed to match: pin 1 is now the cathode. Update symbol and footprint together | Lite-On LTST-C150KRKT datasheet, pages 1 and 7 |
@@ -1008,26 +1401,26 @@ Pin positions did not change.
 | LTST-C171KGKT | 0805 → LED_0805 | This part is an LED, so LED_0805 is more accurate than the general 0805. Cathode mark added; pads unchanged. Symbol pin numbers changed to match: pin 1 is now the cathode. Update symbol and footprint together | Lite-On LTST-C171KGKT datasheet, pages 1 and 5 |
 | LTST-C171KRKT | 0805 → LED_0805 | This part is an LED, so LED_0805 is more accurate than the general 0805. Cathode mark added; pads unchanged. Symbol pin numbers changed to match: pin 1 is now the cathode. Update symbol and footprint together | Lite-On LTST-C171KRKT datasheet, pages 1 and 5 |
 | LTST-C171KSKT | 0805 → LED_0805 | This part is an LED, so LED_0805 is more accurate than the general 0805. Cathode mark added; pads unchanged. Symbol pin numbers changed to match: pin 1 is now the cathode. Update symbol and footprint together | Lite-On LTST-C171KSKT datasheet, DS22-2000-110 rev E, pages 1 and 7 |
-| LTV-847 | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| MAX232N | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| MAX3232CPE+ | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| LTV-847 | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| MAX232N | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| MAX3232CPE+ | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | [MB6S](pad-changes/TO-269AA.png) | TO-269AA | Pads enlarged to 2.1 × 1.55 mm | onsemi MB8S/D Rev 5, case 751EP |
 | [MB6S-TP](pad-changes/TO-269AA.png) | TO-269AA | Pads enlarged to 2.1 × 1.55 mm | MCC MB05S–MB10S datasheet; the pads cover its layout |
-| MCP23008-E/P | DIP-18_W7.62mm | Body outline centred on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
-| MCP23017-E/SP | DIP-28_W7.62mm | Body outline centred on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
-| MCP23018-E/SP | DIP-28_W7.62mm | Body outline centred on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
-| MCP3008-I/P | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| MCP23008-E/P | DIP-18_W7.62mm | Body outline centered on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
+| MCP23017-E/SP | DIP-28_W7.62mm | Body outline centered on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
+| MCP23018-E/SP | DIP-28_W7.62mm | Body outline centered on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
+| MCP3008-I/P | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | [MPL115A1](pad-changes/TLGA-8_3x5.png) | TLGA-8_3x5 | Pads 0.95 → 1.05 mm long; missing courtyard added | NXP MPL115A1 datasheet, Rev 8, figure 11 |
 | [MPL3115A2](pad-changes/TLGA-8_3x5.png) | TLGA-8_3x5 | Pads 0.95 → 1.05 mm long; missing courtyard added | NXP MPL3115A2 datasheet, Rev 5.1, figure 12 |
 | [MPL3115A2R1](pad-changes/TLGA-8_3x5.png) | TLGA-8_3x5 | Pads 0.95 → 1.05 mm long; missing courtyard added | NXP MPL3115A2 datasheet, Rev 5.1, figure 12 |
-| [MPU-9250](pad-changes/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | Centre pad turned 90°; outer pads 0.25 → 0.20 mm wide | InvenSense PS-MPU-9250A-01 |
+| [MPU-9250](pad-changes/QFN-24-1EP_3x3mm.png) | QFN-24-1EP_3x3mm | Center pad turned 90°; outer pads 0.25 → 0.20 mm wide | InvenSense PS-MPU-9250A-01 |
 | [MS580314BA01-00](pad-changes/Altimeter_MS580314BA.png) | Altimeter_MS580314BA | The longer pad is pin 3, not pin 7 | TE MS5803-14BA datasheet |
-| MSP430G2553IN20 | DIP-20_W7.62mm | Body outline centred on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| MSP430G2553IN20 | DIP-20_W7.62mm | Body outline centered on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | [NL-SW-LTE-GELS3-C](pad-changes/Cellular_Modem_NL-SW-LTE-GELS3-C.png) | Cellular_Modem_NL-SW-LTE-GELS3-C | Pin rows 21.88 → 22.00 mm apart | NimbeLink datasheet |
 | OKI-78SR-5/1.5-W36-C | SIP-3_P2.54mm_OKI-78SR-5_1.5-W36-C | Outline 10.9 × 9.3 → 10.4 × 7.6 mm; the pins are not in the middle; pads unchanged | Murata OKI-78SR datasheet MDC_OKI-78SR-W36.C01 |
 | OSTTC020162 | Term_Block_1x2_P5mm | Body outline now 3.0 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX0162 rev A |
 | OSTTC022162 | Term_Block_1x2_P5.08MM | Body outline now 3.1 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX2162 rev A |
-| OSTTC023162 | Term_Block_1x2_P10.16mm | Body outline corrected to 16.16 × 7.5 mm, with the wire side 3.3 mm from the pins; holes unchanged | No maker drawing exists for this part. Body and hole size from On Shore OSTTCXX0162 rev A, same family; hole spacing confirmed by hand |
+| OSTTC023162 | Term_Block_1x2_P10.16mm | Body outline corrected to 16.16 × 7.5 mm, with the wire side 3.3 mm from the pins; holes unchanged | No manufacturer drawing exists for this part. Body and hole size from On Shore OSTTCXX0162 rev A, same family; hole spacing confirmed by hand |
 | OSTTC030162 | Term_Block_1x3_P5mm | Body outline now 3.0 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX0162 rev A |
 | OSTTC032162 | TERM_BLOCK_1x3_P5.08MM | Body outline now 3.1 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX2162 rev A |
 | OSTTC040162 | Term_Block_1x4_P5mm | Body outline now 3.0 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX0162 rev A |
@@ -1043,32 +1436,32 @@ Pin positions did not change.
 | OSTTC102162 | Term_Block_1x10_P5.08mm | Body outline now 3.1 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX2162 rev A |
 | OSTTC120162 | Term_Block_1x12_P5mm | Body outline now 3.0 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX0162 rev A |
 | OSTTC122162 | Term_Block_1x12_P5.08mm | Body outline now 3.1 mm past the end pins, 4.2 mm behind and 3.3 mm in front (wire side); holes unchanged | On Shore OSTTCXX2162 rev A |
-| PIC16F628A-I/P | DIP-18_W7.62mm | Body outline centred on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
-| PIC16F690-I/P | DIP-20_W7.62mm | Body outline centred on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| PIC16F877A-I/P | DIP-40_W15.24mm | Body outline centred on the pins and set to the largest body size, 53.21 × 14.73 mm; holes unchanged | Renesas E40.6 |
+| PIC16F628A-I/P | DIP-18_W7.62mm | Body outline centered on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
+| PIC16F690-I/P | DIP-20_W7.62mm | Body outline centered on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| PIC16F877A-I/P | DIP-40_W15.24mm | Body outline centered on the pins and set to the largest body size, 53.21 × 14.73 mm; holes unchanged | Renesas E40.6 |
 | PRT-13612 | Thermocouple_Connector_PCC-SMP-K | Outline moved 1.1 mm back; pads unchanged | Omega PCC-SMP drawing |
 | [RA49B14B](pad-changes/Headphone_Jack_6.35mm_RA49B14B.png) | Headphone_Jack_6.35mm_RA49B14B | Pins moved 0.2 mm | Switchcraft drawing |
 | RB1-125BAG1A | RJ45_Female_RB1-125BAG1A | Outline 1.1 mm shorter at the front; pads unchanged | UDE drawing RB1-125BAG1A rev XA |
-| SG3525AN | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| SG3525AN | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | SJ-3523-SMT-TR | Switch_Slide_11.6x4mm_SJ-3523-SMT | Outline moved 0.9 mm forward; pads unchanged | Same Sky SJ-352X-SMT datasheet, 04/15/2025 |
 | SJ1-3523N | Headphone_Jack_3.5mm_SJ1-3523N | Outline 0.5 mm longer at the front; pads unchanged | Same Sky SJ1-352XN datasheet, 09/12/2024 |
-| SN74HC165N | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| SN74HC595N | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| SN74LVC245AN | DIP-20_W7.62mm | Body outline centred on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| SN754410NE | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| TL494CN | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| TLC5916IN | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| SN74HC165N | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| SN74HC595N | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| SN74LVC245AN | DIP-20_W7.62mm | Body outline centered on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| SN754410NE | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| TL494CN | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| TLC5916IN | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | TPD1E10B06DPYR | XDFN-2_1x0.60mm | Outline 2.0 → 1.0 mm long; pads unchanged | TI TPD1E10B06 datasheet SLLSEB1G |
-| TPIC6B595N | DIP-20_W7.62mm | Body outline centred on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| TPIC6B595N | DIP-20_W7.62mm | Body outline centered on the pins and set to the largest body size, 26.92 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
 | UE27AC54100 | USB_A_Female_UE27AC54100 | Outline 0.75 mm longer at the back; front lip added; pads unchanged | Amphenol drawing P-UE27-ACX4-X0X rev H |
-| ULN2003A | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| ULN2003AN | DIP-16_W7.62mm | Body outline centred on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
-| ULN2803A | DIP-18_W7.62mm | Body outline centred on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
-| ULQ2803A | DIP-18_W7.62mm | Body outline centred on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
+| ULN2003A | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| ULN2003AN | DIP-16_W7.62mm | Body outline centered on the pins and set to the largest body size, 19.69 × 7.11 mm; holes unchanged | TI drawing N (R-PDIP-T**) for length, Microchip C04-007B for width |
+| ULN2803A | DIP-18_W7.62mm | Body outline centered on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
+| ULQ2803A | DIP-18_W7.62mm | Body outline centered on the pins and set to the largest body size, 23.37 × 7.11 mm; holes unchanged | Microchip C04-007B |
 | VAOS-C402S9-BW/50 | LED_7Seg_VAOS-C402S9-BW_50 | Outline 6.6 × 19.3 → 9.8 × 18.7 mm; pads unchanged | VAOS-C402S9-BW/50 datasheet |
 | WIZ810MJ | WizNet_Module_WIZ810MJ | Outline 5.5 mm longer at the network jack end; pads unchanged | WIZnet WIZ810MJ datasheet, section 4 |
 | [WIZ820IO](pad-changes/Mag_Jack_Module_WIZ820IO.png) | Mag_Jack_Module_WIZ820IO | Pins moved up to 0.09 mm; holes 0.89 → 1.0 mm | WIZnet user manual |
-| X000048 | DIP-28_W7.62mm | Body outline centred on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
+| X000048 | DIP-28_W7.62mm | Body outline centered on the pins and set to the largest body size, 35.56 × 7.49 mm; holes unchanged | Microchip 28-lead SPDIP drawing in the MCP23017 datasheet |
 | [XLH736022.579200I](pad-changes/Oscillator_XLH736022.579200I.png) | Oscillator_XLH736022.579200I | Four pads → six, numbered 1 to 6 as on the current part. The symbol matches | Renesas XL datasheet, March 2, 2022 |
 
 #### Pin names corrected
@@ -1084,7 +1477,7 @@ Pin positions did not change.
 
 ### ⚪ Pins checked; pads match KiCad's footprint
 
-The pins of these parts now match the maker's datasheet, but we have not seen the maker's own pad drawing.
+The pins of these parts now match the manufacturer's datasheet, but we have not seen the manufacturer's own pad drawing.
 
 | Part | Footprint | What we know |
 |---|---|---|
@@ -1095,18 +1488,18 @@ The pins of these parts now match the maker's datasheet, but we have not seen th
 
 | Part | Footprint | What we know |
 |---|---|---|
-| E8199-001-01 (obsolete) | USB_A_Female_E8199-001-01 | **Not compared with anything.** The part is no longer made and we found no maker drawing. Compare the footprint with the part before you order a board |
+| E8199-001-01 (obsolete) | USB_A_Female_E8199-001-01 | **Not compared with anything.** The part is no longer made and we found no manufacturer drawing. Compare the footprint with the part before you order a board |
 
 Some rows above also name a limit in the "Checked against" column, such as "lead size not given".
 
 ### Part status
 
-Apart from the parts under "Renamed", labels such as Active and Obsolete are Digi-Key's from the original library.
+Apart from the parts under "Renamed", labels such as Active and Obsolete are DigiKey's from the original library.
 They may be out of date, so check that a part is still sold before you use it.
 
 ### Added
 
-- KiCad 10 version of the library. The main conversion is by Damien LaRocque (Digi-Key pull request 180); the `src` folder was converted here. The older `.lib` files are kept.
+- KiCad 10 version of the library. The main conversion is by Damien LaRocque (DigiKey pull request 180); the `src` folder was converted here. The older `.lib` files are kept.
 - 3D models for 209 footprints, using the models that come with KiCad.
 - New footprints: `DIP-4_W7.62mm_P5.08mm`, `ESD_0603_PGB1010603MR`, `ESP32-WROOM-32`, `LED_0805`, `LED_1206`, `LED_1206_ReverseMount_Hole2.0x2.6mm`, `Test_Point_D1.6mm`, `TO-92-3-135AN` and `TO-92-3-135AR`.
 
@@ -1130,8 +1523,8 @@ They may be out of date, so check that a part is still sold before you use it.
 | Symbol ADXL337BCPZ-RL7 | ADXL337BCPZ-RL7_NRND | Not recommended for new designs ([Analog Devices Inc. product page](https://www.analog.com/en/products/adxl337.html)) |
 | Symbol ADXL377BCPZ-RL7 | ADXL377BCPZ-RL7_Obsolete | Obsolete; Analog Devices recommends ADXL335 ([Analog Devices Inc. product page](https://www.analog.com/en/products/adxl377.html)) |
 | Symbol APDS-9960 | APDS-9960_Obsolete | Obsolete ([Broadcom Limited product page](https://www.broadcom.com/products/optical-sensors/integrated-ambient-light-and-proximity-sensors/apds-9960)) |
-| Symbol BC118_1103394 | BC118_1103394_Obsolete | End of life; listed under the maker's end-of-life modules ([Sierra Wireless product page](https://dev-source.sierrawireless.com/devices/wifi-bluetooth-modules/bc118)) |
-| Symbol BC127-1103383 | BC127-1103383_Obsolete | Obsolete (a SparkFun forum post of November 2022 gives final orders by the end of 2022; no maker notice could be opened) |
+| Symbol BC118_1103394 | BC118_1103394_Obsolete | End of life; listed under the manufacturer's end-of-life modules ([Sierra Wireless product page](https://dev-source.sierrawireless.com/devices/wifi-bluetooth-modules/bc118)) |
+| Symbol BC127-1103383 | BC127-1103383_Obsolete | Obsolete (a SparkFun forum post of November 2022 gives final orders by the end of 2022; no manufacturer notice could be opened) |
 | Symbol BC560CTA | BC560CTA_Obsolete | Every BC560C order number listed is obsolete; this one is no longer listed ([onsemi product page](https://www.onsemi.com/products/discrete-power-modules/general-purpose-and-low-vcesat-transistors/bc560c)) |
 | Symbol BL600-SA | BL600-SA_Obsolete | EOL (end of life) ([Ezurio product page](https://ezurio.com/wireless-modules/bluetooth-modules/bluetooth-42-and-40-modules/bl600-series)) |
 | Symbol BLE113-A-M256K | BLE113-A-M256K_Obsolete | End of life according to Octopart; not found on Silicon Labs' website ([Octopart, checked 31 December 2026](https://octopart.com/search?q=BLE113-A-M256K)) |

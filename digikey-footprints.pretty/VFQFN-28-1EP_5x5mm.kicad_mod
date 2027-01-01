@@ -145,53 +145,43 @@
 	)
 	(fp_line
 		(start -3.1 -3.1)
-		(end -3.1 3.1)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "1d3a6bb1-68c7-40dc-b823-7008e8fb5904")
-	)
-	(fp_line
-		(start -3.1 -3.1)
 		(end 3.1 -3.1)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "2ea43adc-77b2-4c02-ac58-418613068648")
+		(uuid "92e9c0b5-2bec-5ea3-b8c2-48dc00600d95")
+	)
+	(fp_line
+		(start 3.1 -3.1)
+		(end 3.1 3.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d08e340d-5776-50e2-9f90-63d6ea759490")
+	)
+	(fp_line
+		(start 3.1 3.1)
+		(end -3.1 3.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2fdb077a-e732-52c6-a169-a15ee5c93de4")
 	)
 	(fp_line
 		(start -3.1 3.1)
-		(end 3.1 3.1)
+		(end -3.1 -3.1)
 		(stroke
 			(width 0.05)
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "7a91d5ed-26d9-45bb-a4cd-4508a0809424")
-	)
-	(fp_line
-		(start 3.1 -3.1)
-		(end 3.1 -3.09)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "b8ec6870-4bd8-48b5-8ccc-e15f4bbdfae9")
-	)
-	(fp_line
-		(start 3.1 -3.1)
-		(end 3.1 3.1)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "F.CrtYd")
-		(uuid "e457c5cc-598d-44cb-a235-f21d867d16ea")
+		(uuid "020dadf5-3fb2-5d65-8d0d-d706b1159f70")
 	)
 	(fp_line
 		(start -2.5 -2.5)

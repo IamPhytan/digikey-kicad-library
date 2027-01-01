@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MMA8652FC.pdf")
+	(descr "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MMA8652FC.pdf. Keep other parts at least 2 mm from the pads. Maker: NXP")
 	(property "Reference" "REF**"
 		(at 0 -1.95 0)
 		(layer "F.SilkS")
@@ -304,6 +304,62 @@
 		(size 0.225 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2684e732-00fd-4e22-b0a4-80e5b3820ca1")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "194354c7-ebde-54ca-aa17-8a0c5db1247e")
+		(name "No vias")
+		(hatch full 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -2.913 -3.1) (xy 2.913 -3.1) (xy 2.913 3.1) (xy -2.913 3.1)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(uuid "f4385c7e-9bfa-521f-8bb8-6fb62468c99b")
+		(name "No top copper")
+		(hatch full 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.913 -0.35) (xy 0.913 -0.35) (xy 0.913 0.35) (xy -0.913 0.35)
+			)
+		)
 	)
 	(embedded_fonts no)
 	(embedded_files

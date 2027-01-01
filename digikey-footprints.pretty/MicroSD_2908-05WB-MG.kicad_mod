@@ -296,6 +296,34 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "cc44be8f-4d09-4fd0-ad19-4876c7f85b08")
 	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "69390fdf-647b-57d0-bc18-0bee02ba8821")
+		(name "No copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 8.59 -1.9) (xy 9.19 -1.9) (xy 9.19 11) (xy 8.59 11)
+			)
+		)
+	)
 	(embedded_fonts no)
 	(embedded_files
 		(file

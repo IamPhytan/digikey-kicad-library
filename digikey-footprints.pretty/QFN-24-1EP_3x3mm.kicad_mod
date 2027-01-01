@@ -377,11 +377,61 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "9e09fd92-46b1-4c7a-ac46-84b43a712ee2")
 	)
-	(pad "25" smd rect
-		(at 0 0)
-		(size 1.7 1.54)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "7fb1fffb-8229-46a8-82aa-f48038786c71")
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "d3649250-88fa-5f75-ba05-8e3e92f416a6")
+		(name "No vias")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.85 -0.77) (xy 0.85 -0.77) (xy 0.85 0.77) (xy -0.85 0.77)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "f529262c-ee73-55eb-ac89-30ad38891fcb")
+		(name "No top copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.85 -0.77) (xy 0.85 -0.77) (xy 0.85 0.77) (xy -0.85 0.77)
+			)
+		)
 	)
 	(embedded_fonts no)
 	(embedded_files

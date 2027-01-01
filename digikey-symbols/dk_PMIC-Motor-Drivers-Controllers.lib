@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF TMC2208-LA-T U 0 40 Y Y 1 F N
 F0 "U" -50 750 60 H V C C N N
 F1 "TMC2208-LA-T" 200 -500 60 V V L C N N
-F2 "digikey-footprints:VFQFN-28-1EP_5x5mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:VFQFN-28-1EP_5x5mm_EP3.1x3.1mm" 200 200 60 H I L C N N
 F3 "https://www.trinamic.com/fileadmin/assets/Products/ICs_Documents/TMC220x_TMC222x_datasheet_Rev1.05.pdf" 200 300 60 H I L C N N
 F4 "1460-1184-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "TMC2208-LA-T" 200 500 60 H I L CNN "MPN"
@@ -274,7 +274,7 @@ ENDDEF
 DEF A4988SETTR-T U 0 40 Y Y 1 F N
 F0 "U" -300 850 60 H V C C N N
 F1 "A4988SETTR-T" 0 -100 60 V V C C N N
-F2 "digikey-footprints:VFQFN-28-1EP_5x5mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:VFQFN-28-1EP_5x5mm_EP3.15x3.15mm" 200 200 60 H I L C N N
 F3 "https://www.allegromicro.com/~/media/Files/Datasheets/A4988-Datasheet.ashx" 200 300 60 H I L C N N
 F4 "620-1343-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "A4988SETTR-T" 200 500 60 H I L CNN "MPN"

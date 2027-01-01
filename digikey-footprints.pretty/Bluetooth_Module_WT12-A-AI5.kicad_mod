@@ -423,13 +423,13 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f95679f3-bd41-4445-8f3a-b7b13f8ee088")
 	)
-	(pad "29" smd oval
+	(pad "30" smd oval
 		(at 0 -12.48)
 		(size 0.8 1.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "3c01ad17-b6c2-4f18-ab0f-82e12ebbc511")
 	)
-	(pad "30" smd oval
+	(pad "29" smd oval
 		(at 1.5 -12.6)
 		(size 0.8 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")

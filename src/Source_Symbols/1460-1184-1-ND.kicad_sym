@@ -32,7 +32,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:VFQFN-28-1EP_5x5mm"
+		(property "Footprint" "digikey-footprints:VFQFN-28-1EP_5x5mm_EP3.1x3.1mm"
 			(at 10.16 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)

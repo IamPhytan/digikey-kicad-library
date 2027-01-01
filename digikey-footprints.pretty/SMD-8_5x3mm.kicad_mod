@@ -293,6 +293,43 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5f0133f0-6f83-4147-84e3-abb64a9a8e3b")
 	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "8f112e84-df33-5b92-b75d-be2b7d4dc677")
+		(name "No top copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 0.45 -2.5) (xy 1.5 -2.5) (xy 1.5 -2.275) (xy 0.45 -2.275)
+				(xy 0.45 -1.475) (xy 1.5 -1.475) (xy 1.5 -1.025) (xy 0.45 -1.025)
+				(xy 0.45 -0.225) (xy 1.5 -0.225) (xy 1.5 0.225) (xy 0.45 0.225)
+				(xy 0.45 1.025) (xy 1.5 1.025) (xy 1.5 1.475) (xy 0.45 1.475)
+				(xy 0.45 2.275) (xy 1.5 2.275) (xy 1.5 2.5) (xy 0.45 2.5)
+				(xy -0.45 2.5) (xy -1.5 2.5) (xy -1.5 2.275) (xy -0.45 2.275)
+				(xy -0.45 1.475) (xy -1.5 1.475) (xy -1.5 1.025) (xy -0.45 1.025)
+				(xy -0.45 0.225) (xy -1.5 0.225) (xy -1.5 -0.225) (xy -0.45 -0.225)
+				(xy -0.45 -1.025) (xy -1.5 -1.025) (xy -1.5 -1.475) (xy -0.45 -1.475)
+				(xy -0.45 -2.275) (xy -1.5 -2.275) (xy -1.5 -2.5) (xy -0.45 -2.5)
+			)
+		)
+	)
 	(embedded_fonts no)
 	(embedded_files
 		(file

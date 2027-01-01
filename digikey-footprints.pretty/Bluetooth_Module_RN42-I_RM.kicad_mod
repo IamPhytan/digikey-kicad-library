@@ -494,7 +494,72 @@
 		)
 		(polygon
 			(pts
-				(xy -6.67 -15.22) (xy 6.72 -15.22) (xy 6.72 -8.22) (xy -6.67 -8.22)
+				(xy -8.170 -15.220)
+				(xy 8.220 -15.220)
+				(xy 8.220 -8.220)
+				(xy -8.170 -8.220)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "bcac5fb0-40f9-53b7-b150-6dbf3cd8d723")
+		(name "No top copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -6.670 8.880)
+				(xy -4.675 8.880)
+				(xy -4.675 10.380)
+				(xy -6.670 10.380)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "7559d5d9-e8cf-5da7-a0cb-31b8e2c793c3")
+		(name "No top copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 4.725 8.880)
+				(xy 6.720 8.880)
+				(xy 6.720 10.380)
+				(xy 4.725 10.380)
 			)
 		)
 	)

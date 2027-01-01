@@ -233,7 +233,7 @@
 	(pad "A2" smd rect
 		(at 0 0)
 		(size 0.381 0.381)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "b9680436-684a-418d-aece-12cbb7257148")
 	)
 	(pad "A2" smd circle
