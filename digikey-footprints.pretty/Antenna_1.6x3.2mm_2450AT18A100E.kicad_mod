@@ -227,5 +227,44 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2e8593ca-951c-46e7-ade9-0a7f719ae97c")
 	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "43023699-00d7-5e5f-bbb9-1f4d58300f91")
+		(name "Antenna: no copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -4.7 -3.8) (xy 1.8 -3.8) (xy 1.8 2.5) (xy -4.7 2.5)
+			)
+		)
+	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/RF_Antenna.3dshapes/Johanson_2450AT18x100.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
 )

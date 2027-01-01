@@ -34,7 +34,7 @@ ENDDEF
 DEF BS08D-T112 D 0 0 Y N 1 F N
 F0 "D" -170 180 50 H V C C N N
 F1 "BS08D-T112" 80 -160 50 H V L C N N
-F2 "digikey-footprints:TO-92-3_Formed_Leads" 200 200 50 H I L C N N
+F2 "digikey-footprints:TO-92-3_Formed_Leads_BS08D" 200 200 50 H I L C N N
 F3 "http://www.pwrx.com/pwrx/docs/bs08d.pdf" 200 300 60 H I L C N N
 F4 "835-1126-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "BS08D-T112" 200 500 60 H I L CNN "MPN"

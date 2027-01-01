@@ -16,6 +16,645 @@ Compare your board with the entry below. To bring in the correction, use
 
 ---
 
+## v2.1.0-HE.1
+
+Compared with v2.0.0-HE.1.
+
+This version is about the 3D viewer and about placing parts. Every footprint now has a 3D model. We also compared the older models with the makers' datasheets and corrected the ones that were wrong. Many connectors and radio modules now show where the edge of your board goes.
+
+No pads have changed. Check your board if you used one of these:
+
+- **110-109 gas sensor:** your board needs a cutout. See the first table below.
+- **R-78E5.0-0.5:** check that no other part is too close to it. See the second table below.
+- **A radio module:** check that there is no copper near its antenna. See "Radio module antennas" below. KiCad may show new warnings after you update the footprint.
+
+Some heights could not be checked, because we had no datasheet or it did not give the height. Most of those are standard packages.
+
+### 🟠 May not fit or solder well
+
+#### Board cutout missing
+
+Pads are unchanged. The sensor sticks out below the board, so it does not fit without the cutout. When you update this footprint, the cutout becomes part of your board's shape.
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| 110-109 | Gas_Sensor_110-109 | No cutout for the sensor's housing, and nothing to keep copper away from four areas under it | Cutout about 16.3 mm across, and four no-copper areas 3 mm across | SPEC Sensors 110-109 datasheet, April 2017, page 5 |
+
+#### Body outline on the wrong side
+
+Pads are unchanged, but the outline was on the wrong side of the pins. The outline is on the silkscreen, courtyard and fabrication layers. A part placed close by could be in the way.
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| R-78E5.0-0.5 | SIP-3_P2.54mm | Outline showed the body about 2 mm deep on one side of the pins; the real body sticks out about 6.5 mm there | Outline on the correct side, 11.6 mm long | RECOM R-78E-0.5 datasheet, rev 9/2025 |
+
+### 🟡 Minor
+
+#### Body outline in the wrong place or the wrong size
+
+Pads are unchanged. The outline is on the silkscreen, courtyard and fabrication layers. For the TO-220-3 parts, it was compared with the drawing for the L7805CV, not with each part's own drawing.
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| 2001-1-2-21-00-BK | HDMI_Mini_Female_2001-1-2-21-00-BK | Outline moved forward 0.25 mm | CnC Tech drawing 2001-1-2-21-00-BK, rev A0 |
+| 2491 | WIFI_Module_ESP8266_2491 | Outline moved 1.0 mm towards the antenna end | Ai-Thinker ESP series manual V1.1, figure 2.5 |
+| ADXL326BCPZ-RL7 | LFQFN-16-1EP_4x4mm | Outline enlarged from 3.3 to 4.0 mm | Analog Devices ADXL326 datasheet, Rev 0 |
+| ADXL335BCPZ-RL7 | LFQFN-16-1EP_4x4mm | Outline enlarged from 3.3 to 4.0 mm | Analog Devices ADXL335 datasheet, Rev 0 |
+| BTA16-600BRG | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| BTA16-600BWRG | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| BTA41-600BRG | TOP-3_Vertical_Insulated | Outline moved back 0.85 mm | ST DS2111, Rev 13 |
+| D45H11 | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| FQP27P06 | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| FQP30N06L | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| IRF510PBF | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| IRF540NPBF | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| IRF9540NPBF | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| IRLB3034PBF | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| IRLB8721PBF | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| L7805CV | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LD1117V33 | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LM317T | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LM317TG | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LM337T | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LM35DT/NOPB | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LM7805CT | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| LM7812CT | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MC7805CT-BP | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MC7805CTG | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MCR218-4G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MJE15030G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MJE15031G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MJE15032G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MJE15033G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MJE2955TTU | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| MJE3055T | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| NX3225GD-8MHZ-STD-CRA-3 | SMD-2_3.2x2.5mm | Outline shortened from 2.7 to 2.5 mm, on the fabrication layer only | NDK EXS11B-10834, page 4 |
+| SN74LVC1G07DCKR | SC-70-5 | Outline shortened to 2.0 mm | TI SN74LVC1G07 datasheet, SCES296AG |
+| SN74LVC1G08DCKR | SC-70-5 | Outline shortened to 2.0 mm | TI SN74LVC1G08 datasheet, SCES217AA |
+| SN74LVC1G17DCKR | SC-70-5 | Outline shortened to 2.0 mm | TI SN74LVC1G17 datasheet, SCES351Y |
+| TIP102 | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| TIP120 | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| TIP120G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| TIP122G | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| TIP30C | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| TIP41C | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+| TIP42C | TO-220-3 | Outline moved back 0.6 mm | ST L7800 series datasheet, Rev 12, and KiCad's TO-220-3 footprint |
+
+#### 3D model had the wrong height
+
+Heights are above the board. Pads are unchanged.
+
+| Part | Footprint | Old → new height | Checked against |
+|---|---|---|---|
+| 1825910-6 | Switch_Tactile_THT_6x6mm | 4.3 → 5.0 mm | TE drawing C-1825910 |
+| 1825910-7 | Switch_Tactile_THT_6x6mm | 4.3 → 5.0 mm | TE drawing C-1825910 |
+| 3413.0328.22 | 1206 | 1.6 → 0.6 mm | Schurter UST 1206 datasheet, 21 July 2026 |
+| 3413.0332.22 | 1206 | 1.6 → 0.6 mm | Schurter UST 1206 datasheet, 21 July 2026 |
+| 82103C | 1210 | 2.5 → 2.0 mm; wire-wound shape | Murata 8200 series datasheet, KMP_8200C_C01 |
+| 82473C | 1210 | 2.5 → 2.0 mm; wire-wound shape | Murata 8200 series datasheet, KMP_8200C_B05 |
+| A 06-LC-TT | SOCKET_DIP-6_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 08-LC-TT | SOCKET_DIP-8_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 14-LC-TT | Socket_DIP-14_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 16-LC-TT | Socket_DIP-16_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 18-LC-TT | Socket_DIP-18_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 20-LC-TT | Socket_DIP-20_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 24-LC-TT | Socket_DIP-24_15.24mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 24-LC/7-T | Socket_DIP-24_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 28-LC-TT | Socket_DIP-28_15.24mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 32-LC-TT | Socket_DIP-32_15.24mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| A 40-LC-TT | Socket_DIP-40_15.24mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | Assmann drawing ASS 0810 CO, rev 04 |
+| ADXL326BCPZ-RL7 | LFQFN-16-1EP_4x4mm | 0.75 → 1.45 mm | Analog Devices ADXL326 datasheet, Rev 0 |
+| ADXL335BCPZ-RL7 | LFQFN-16-1EP_4x4mm | 0.75 → 1.45 mm | Analog Devices ADXL335 datasheet, Rev 0 |
+| ADXL337BCPZ-RL7 | LFQFN-16-1EP_3x3mm | 0.79 → 1.45 mm | Analog Devices ADXL337 datasheet, Rev 0 |
+| ADXL343BCCZ | LGA-14_3x5mm_RevA | 0.78 → 0.95 mm | Analog Devices ADXL343 datasheet, Rev A |
+| ADXL345BCCZ | LGA-14_3x5mm_RevA | 0.78 → 0.95 mm | Analog Devices ADXL345 datasheet, Rev 0 |
+| ADXL345BCCZ-RL | LGA-14_3x5mm_RevA | 0.78 → 0.95 mm | Analog Devices ADXL345 datasheet, Rev 0 |
+| ADXL345BCCZ-RL7 | LGA-14_3x5mm_RevA | 0.78 → 0.95 mm | Analog Devices ADXL345 datasheet, Rev 0 |
+| ADXL377BCPZ-RL7 | LFQFN-16-1EP_3x3mm | 0.79 → 1.45 mm | Analog Devices ADXL377 datasheet, Rev 0 |
+| B3F-1052 | Switch_Tactile_THT_B3F-1052 (new) | 4.3 → 7.3 mm; square yellow tip | Omron B3F datasheet |
+| DWM1000 | RF_Location_Tracking_DWM1000 | 4.0 → 2.95 mm; drawn new | Decawave DWM1000 datasheet, version 1.7 |
+| ED281DT | Socket_DIP-28_7.62mm_Conn | 4.0 → 5.1 mm; contact slots instead of round holes | On Shore EDXXXDT drawing, Rev D |
+| FT231XS-U | SSOP-20_W3.9mm | 1.1 → 1.63 mm | FTDI FT231X datasheet, FT_000565 version 1.4 |
+| FTSH-105-01-F-DV-K | PinHeader_2x5_P1.27_SMD | 4.4 → 6.1 mm; plastic key added | Samtec FTSH-1XX-XX-XXX-DV drawing, revision FQ |
+| FTSH-105-01-L-DV-K | PinHeader_2x5_P1.27_SMD | 4.4 → 6.1 mm; plastic key added | Samtec FTSH-1XX-XX-XXX-DV drawing, revision FQ |
+| LG L29K-G2J1-24-Z | LED_0603 | 1.1 → 0.8 mm; the real part is 0.65 mm | OSRAM LG L29K datasheet, version 1.6 |
+| LG R971-KN-1 | LED_0805_H0.8mm (new) | 1.1 → 0.8 mm | OSRAM LG R971 datasheet, version 1.3, page 9 |
+| LTST-C171KGKT | LED_0805_H0.8mm (new) | 1.1 → 0.8 mm | Lite-On LTST-C171KGKT datasheet, page 1 |
+| LTST-C171KRKT | LED_0805_H0.8mm (new) | 1.1 → 0.8 mm | Lite-On LTST-C171KRKT datasheet, page 1 |
+| LTST-C171KSKT | LED_0805_H0.8mm (new) | 1.1 → 0.8 mm | Lite-On datasheet DS22-2000-110, revision E |
+| LTST-C190GKT | LED_0603 | 1.1 → 0.8 mm | Lite-On LTST-C190GKT datasheet, page 1 |
+| LTST-C190KGKT | LED_0603 | 1.1 → 0.8 mm | Lite-On datasheet DS22-2000-074, revision O |
+| LTST-C190KRKT | LED_0603 | 1.1 → 0.8 mm | Lite-On datasheet DS-22-99-0151, revision H |
+| LTST-C190KSKT | LED_0603 | 1.1 → 0.8 mm | Lite-On datasheet DS-22-99-0189, revision L |
+| LTST-C191KFKT | LED_0603_H0.55mm (new) | 1.1 → 0.55 mm | Lite-On datasheet DS22-2000-222, revision H |
+| LTST-C191KRKT | LED_0603_H0.55mm (new) | 1.1 → 0.55 mm | Lite-On datasheet DS22-2000-223, revision I |
+| LTST-C191TBKT | LED_0603_H0.55mm (new) | 1.1 → 0.55 mm | Lite-On datasheet DS22-2000-230, revision K |
+| LTST-C193TBKT-5A | LED_0603_H0.35mm (new) | 1.1 → 0.35 mm | Lite-On LTST-C193TBKT-5A datasheet, page 1 |
+| MB6S | TO-269AA | 1.6 → 2.65 mm | onsemi MB8S/D Rev 5, case 751EP |
+| MB6S-TP | TO-269AA | 1.6 → 2.65 mm | onsemi MB8S/D Rev 5, case 751EP; MCC's own sheet not seen |
+| PE42423MLBA-Z | VFQFN-16-1EP_3x3mm | 0.5 → 0.79 mm | pSemi PE42423 datasheet, DOC-85742-4.02 |
+| PGB1010603MR | ESD_0603_PGB1010603MR | 0.8 → 0.36 mm | Littelfuse PGB1 Series datasheet, revised 04/14/25 |
+| SX1509BIULTRT | UFQFN-28-1EP_4x4mm | 0.77 → 0.57 mm | Semtech SX1507/08/09 datasheet, Rev 1 |
+| W7500 | TQFP-64_7x7mm | 1.1 → 1.5 mm | WIZnet W7500 datasheet, version 1.0.2 |
+
+#### 3D model had the wrong shape or colour
+
+Pads are unchanged.
+
+| Part | Footprint | Before | Now | Checked against |
+|---|---|---|---|---|
+| 151033RS03000 | LED_3mm_Radial | Red lens | Clear lens | Würth Elektronik 151033RS03000 datasheet, revision 001.011 |
+| 2SA1837(F,M) | TO-220-3_Isolated (new) | Bare metal tab | Plastic-covered tab; outline to match | Toshiba 2SA1837 datasheet, 2006-11-09 |
+| 640456-3 | PinHeader_1x3_P2.54mm_640456-3 (new) | Plain pin header | Locking wall; outline to match | TE drawing C-640456 |
+| BME280 | Pressure_Sensor_LGA-8_2.5x2.5mm_BME280 | Black body | Metal lid with vent hole, 0.93 mm | Bosch BST-BME280-DS001-23 |
+| BME680 | BME680 | Black body, 0.78 mm | Metal lid with vent hole, 0.93 mm | Bosch BST-BME680-DS001-09 |
+| BMP280 | LGA-8_2x2.5mm_BMP280 | Black body | Metal lid with vent hole, 0.95 mm | Bosch BST-BMP280-DS001-26 |
+| BS08D-T112 | TO-92-3_Formed_Leads_BS08D (new) | Standard TO-92 body | Smaller body; outline to match | Powerex BS08D-T112 datasheet, Rev 2; the drawing does not clearly show which side is the front |
+| DB3 | DO-35_NK | Stripe on the body | No stripe; the part has no direction | ST DS2125, Rev 3 |
+| DB3-TP | DO-35_NK | Stripe on the body | No stripe; the part has no direction | MCC DB3/DC34 datasheet, revision 6 |
+| LTL1CHKFKNN | LED_3mm_Radial | Red lens | Clear lens | Lite-On datasheet DS20-2000-343 |
+| LTL1CHKYKNN | LED_3mm_Radial | Red lens | Clear lens | Lite-On datasheet DS20-2000-343 |
+| LTL2R3KEK | LED_5mm_Radial | Red lens | Clear lens | Lite-On datasheet DS-20-98-0286, revision C |
+| LTL2R3KFK | LED_5mm_Radial | Red lens | Clear lens | Lite-On datasheet DS-20-98-0287, revision D |
+| LTL2R3KGKNN | LED_5mm_Radial | Red lens | Clear lens | Lite-On datasheet DS20-2000-191, revision D |
+| LTL2R3KSK | LED_5mm_Radial | Red lens | Clear lens | Lite-On datasheet DS-20-99-0058, revision B |
+| LTL2R3KYK | LED_5mm_Radial | Red lens | Clear lens | Lite-On datasheet DS-20-98-0074 |
+| LTR-4206E | LED_3mm_Radial_Black (new) | Red lens | Dark lens | Lite-On LTR-4206E datasheet, BNS-OD-C131 |
+| LTW-2R3D7 | LED_5mm_Radial | Red lens | Clear lens | Lite-On datasheet DS20-2005-253, revision C |
+| OH090U | TO-92Flat-3_OH090U (new) | Standard TO-92 body | Flat body; outline to match | TT Electronics OH090U datasheet, Rev E |
+| PDB-C139 | Photodiode_5mm_FlatTop_PDB-C139 (new) | Domed top | Flat top | Advanced Photonix PDB-C139 datasheet, Rev A |
+| SFH 203 FA | Photodiode_5mm_Radial_Black (new) | Clear lens | Black lens | OSRAM SFH 203 FA datasheet, version 1.6 |
+| SFH 203 P | Photodiode_5mm_FlatTop_SFH203P (new) | Domed top | Flat top | OSRAM SFH 203 P datasheet, version 1.5 |
+| SFH 4545 | LED_5mm_Radial_Black (new) | Red lens | Black lens | OSRAM SFH 4545 datasheet, version 1.10 |
+| SFH 4550 | LED_5mm_Radial | Red lens | Clear lens | OSRAM SFH 4550 datasheet, 2005-02-25 |
+| SSL-LX5093PC | LED_5mm_Radial | Red lens | Clear lens | Lumex SSL-LX5093PC drawing, rev A |
+| SSL-LX5093TC | LED_5mm_Radial | Red lens | Clear lens | Lumex SSL-LX5093TC drawing, rev A |
+| SSL-LX5093VC | LED_5mm_Radial | Red lens | Clear lens | Lumex SSL-LX5093VC drawing, 02.26.08 |
+| TSSP58038 | TO-92-3_Formed_Leads_TSSP58038 (new) | TO-92 transistor body | Infrared receiver body; outline to match | Vishay document 82479, Rev 1.4 |
+| US5881LUA-AAA-000-BU | TO-92Flat-3_US5881 (new) | Standard TO-92 body | Flat body; outline to match | Melexis US5881 datasheet, Rev 013 |
+| WP710A10CGCK | LED_3mm_Radial | Red lens | Clear lens | Kingbright DSAL0495, V.14B |
+| WP710A10QBC/D | LED_3mm_Radial | Red lens | Clear lens | Kingbright DSAL0520, V.13B |
+| WP710A10SRC/E | LED_3mm_Radial | Red lens | Clear lens | Kingbright DSAL0548, V.2 |
+| WP710A10SYCK | LED_3mm_Radial | Red lens | Clear lens | Kingbright DSAL0559, V.9B |
+| WP7113QBC/D | LED_5mm_Radial | Red lens | Clear lens | Kingbright DSAG3481, V.18B |
+| ZTX450 | TO-92-3_E-Line_ZTX450 (new) | Standard TO-92 body | E-Line body; outline to match | Diodes Inc. ZTX450 datasheet, DS33267 Rev 3 |
+
+#### 3D model legs too long
+
+KiCad draws these legs at full length. We shortened them, because they are normally trimmed after soldering. Lengths are measured from the top of the board, so they also show below thicker boards. Pads are unchanged.
+
+| Part | Footprint | Old → new leg length | Model it is based on |
+|---|---|---|---|
+| 2N2219A | TO-39-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-39-3` |
+| 2N2222 | TO-18-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-18-3` |
+| 2N2222A | TO-18-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-18-3` |
+| 2N2905A | TO-39-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-39-3` |
+| 2N2907A | TO-18-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-18-3` |
+| 2N3055G | TO-204AA | 10.0 → 3.5 mm | KiCad: `TO-3` |
+| 2N3866 | TO-39-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-39-3` |
+| 2N5109 | TO-39-3 | 5.0 → 3.5 mm; can lowered from 5.0 to 1.5 mm above the board | KiCad: `TO-39-3` |
+| 2SA1837(F,M) | TO-220-3_Isolated | 9.8 → 3.5 mm | KiCad: `TO-220F-3_Vertical` |
+| BTA16-600BRG | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| BTA16-600BWRG | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| BTA41-600BRG | TOP-3_Vertical_Insulated | 18.0 → 3.5 mm | KiCad: `TO-3P-3_Vertical` |
+| D45H11 | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| FQP27P06 | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| FQP30N06L | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| IRF510PBF | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| IRF540NPBF | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| IRF9540NPBF | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| IRLB3034PBF | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| IRLB8721PBF | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| KSA1220AYS | TO-225AA | 9.8 → 3.5 mm | KiCad: `TO-126-3_Vertical` |
+| L7805CV | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LD1117V33 | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LM317T | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LM317TG | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LM337T | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LM35DT/NOPB | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LM7805CT | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| LM7812CT | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MC7805CT-BP | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MC7805CTG | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MCR218-4G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MJ15003G | TO-204AA | 10.0 → 3.5 mm | KiCad: `TO-3` |
+| MJ15024G | TO-204AA | 10.0 → 3.5 mm | KiCad: `TO-3` |
+| MJ21193G | TO-204AA | 10.0 → 3.5 mm | KiCad: `TO-3` |
+| MJE15030G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MJE15031G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MJE15032G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MJE15033G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MJE2955TTU | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| MJE3055T | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| PS1240P02BT | Piezo_Transducer_THT_PS1240P02BT | 15.0 → 3.5 mm | KiCad: `Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm` |
+| TIP102 | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| TIP120 | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| TIP120G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| TIP122G | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| TIP142 | TO-247-3 | 15.8 → 3.5 mm | KiCad: `TO-247-3_Vertical` |
+| TIP30C | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| TIP36C | TO-247-3 | 15.8 → 3.5 mm | KiCad: `TO-247-3_Vertical` |
+| TIP41C | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+| TIP42C | TO-220-3 | 9.8 → 3.5 mm | KiCad: `TO-220-3_Vertical` |
+
+### Added
+
+- 26 new footprints, for parts that shared a footprint but have a different body: `FLIR_Lepton3_Socket_1050281001`, `LED_0603_H0.35mm`, `LED_0603_H0.55mm`, `LED_0805_H0.8mm`, `LED_3mm_Radial_Black`, `LED_3mm_Radial_Red`, `LED_5mm_Radial_Black`, `Photodiode_5mm_FlatTop_PDB-C139`, `Photodiode_5mm_FlatTop_SFH203P`, `Photodiode_5mm_Radial_Black`, `PinHeader_1x3_P2.54mm_640456-3`, `Switch_Tactile_THT_B3F-1052`, `TO-220-3_Isolated`, `TO-3P-5_2-21F1A`, `TO-92-3_E-Line_ZTX450`, `TO-92-3_Formed_Leads_BS08D`, `TO-92-3_Formed_Leads_TSSP58038`, `TO-92Flat-3_OH090U`, `TO-92Flat-3_US5881`, `Test_Jack_Horiz_Red`, `Test_Point_D1.02mm_Black`, `Test_Point_D1.02mm_White`, `XBEE-20_THT_Whip`, `XBEE_PRO-20_THT_PCB_Antenna`, `XBEE_PRO-20_THT_UFL`, `XBEE_PRO-20_THT_Whip`. Their pads are copies of the ones the parts used before.
+- 3D models for 263 more footprints, listed below. All 499 footprints now have one.
+- Some 3D models were drawn for this library from the makers' drawings. They are simplified, and they are stored inside the footprint files, so they need no setup.
+- 11 of KiCad's own 3D models are also stored inside the footprint files, with shorter legs. Credit for them goes to the KiCad library team.
+
+#### Board edge line
+
+A "PCB Edge" line helps you line the connector up with the edge of your board on screen. It is not printed. The AU-Y1006-3 also has a dashed line for the notch that the board needs; draw that cut yourself as part of your board outline.
+
+| Part | Footprint | Where the line is | Checked against |
+|---|---|---|---|
+| 0473460001 | USB_Micro_B_Female_0473460001 | Where the maker's drawing labels the board edge | Molex SD-47346-001, rev E |
+| 0475890001 | USB_Micro_AB_Female_0475890001 | Where the maker's drawing labels the board edge | Molex SD-47589-001, rev F |
+| 0548190519 | USB_Mini_B_Female_548190519 | Where the maker's drawing labels the board edge | Molex SD-54819-026, rev A |
+| 10118192-0001LF | USB_Micro_B_Female_10118192 | Where the maker's drawing labels the board edge | FCI drawing 10118192, rev A |
+| 1050170001 | USB_Micro_B_Female_1050170001 | Where the maker's drawing labels the board edge | Molex SD-105017-001 |
+| 12401598E4#2A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol drawing 12401598E4#2A, X4; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
+| 12401610E4#2A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol drawing 12401610E4#2A, X3; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
+| 12401832E402A | USB-C_Female_12401X | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol drawing 12401832E402A, X1; 0.78 mm setback as in the USB Type-C specification 2.0, figure 3-10 |
+| 2000-1-2-41-00-BK | HDMI_A_Female_2000-1-2-41-00-BK | Set back from the front of the connector, as is usual for this type; the maker gives no edge | CnC Tech 2000-1-2-41-00-BK, rev A1; 1.0 mm setback as in KiCad's HDMI footprints |
+| 2001-1-2-21-00-BK | HDMI_Mini_Female_2001-1-2-21-00-BK | Where the maker's drawing shows the board edge, without a label | CnC Tech 2001-1-2-21-00-BK, rev A0; measured from the drawing |
+| 2040210-1 | DisplayPort_2040210-1 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | TE DisplayPort product guide; 1.0 mm setback as in Adam Tech's DPC series drawing |
+| 690-005-299-043 | USB_Mini_B_Female_690-005-299-043 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | EDAC 690-005-299-043, issue 12; 0.6 mm setback as on Same Sky's UJ2-MBH-1-SMT-TR |
+| 73725-0110BLF | USB_A_Female_Vertical_RA_73725-0110BLF | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol FCI drawing 73725; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
+| 74320-9010 | DVI_Female_74320-9010 | Where the maker's drawing labels the board edge | Molex SD-74320-026, sheet 2 |
+| AU-Y1006-3 | USB_A_Female_AU-Y1006-3 | Where the maker's drawing labels the board edge | Assmann ASS 5775 CO, rev 04 |
+| DC3RX19JA3R1700 | HDMI_Female_DC3RX19JA3R1700 | Where the maker's drawing shows the board edge, without a label | JAE MB-0233-1, page 5 |
+| E8124-015-01 | USB-C_Female_E8124-015-01 | Where the maker's drawing shows the board edge, without a label | Pulse CE8124-015-01, rev D |
+| E8199-001-01 | USB_A_Female_E8199-001-01 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | The footprint's outline, no maker's drawing found; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
+| GSB443T33HR | USB_Micro_A_3.1_Female_GSB443T33HR | Where the maker's drawing shows the board edge, without a label | Amphenol GSB443T33HR, rev D |
+| MUSBRM1C1M0 | USB-C_Rugged_RA_MUSBRM1C1M0 | Where the maker's drawing labels the board edge | Amphenol P-MUSBR-M1C1-XX, rev F; the furthest the edge may be |
+| UE27AC54100 | USB_A_Female_UE27AC54100 | Set back from the front of the connector, as is usual for this type; the maker gives no edge | Amphenol P-UE27-ACX4-X0X, rev H; 1.3 mm setback as in KiCad's GCT USB1046 footprint |
+| UJ2-MBH-1-SMT-TR | USB_Mini_B_Female_UJ2-MBH-1-SMT-TR | Where the maker's drawing labels the board edge | Same Sky UJ2-MBH-SMT datasheet, 09/12/2024 |
+| UJ2-MIBH-4-SMT-TR | USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR | Where the maker's drawing labels the board edge | Same Sky UJ2-MIBH-4-SMT datasheet, 09/12/2024 |
+| UX60-MB-5ST | USB_Mini_B_Female_UX60-MB-5ST | Where the maker's drawing shows the board edge, without a label | Hirose UX series, 2002.11, page 5; the board ends at the front of the connector |
+
+#### Radio module antennas
+
+Copper near an antenna weakens the signal. These footprints now mark the area under the antenna. KiCad keeps copper fills and vias out of it, and warns you about traces there. Where the maker shows the board edge, a "PCB Edge" line marks it on screen. Some modules are meant to hang over that edge.
+
+Each area is as large as the maker asks for, so some are much bigger than the module. It does not matter if part of one falls outside your board. Keep metal parts, such as the case, out of the area too.
+
+The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm long. The ST SPWF01SA sheet also asks for clear space beyond the module, but gives no size.
+
+| Part | Footprint | Edge line | No-copper area | Checked against |
+|---|---|---|---|---|
+| 2450AT18A100E | Antenna_1.6x3.2mm_2450AT18A100E | No | Yes; traces are allowed; part of the size was measured from the drawing | Johanson 2450AT18A100E datasheet, page 2 |
+| 2491 | WIFI_Module_ESP8266_2491 | Yes | Yes | Ai-Thinker ESP series manual V1.1, figure 2.5; Espressif ESP8266 hardware design guidelines V2.8, figures 1-13 and 1-14 |
+| ATWINC1500-MR210PB | WIFI_Module_ATWINC1500-MR210PB | Yes | Yes | Microchip DS70005304F, figure 11-1 |
+| BC127-1103383 | Bluetooth_Module_BC127 | No | Yes | BlueCreation BC127 product brief, page 3 |
+| BL600-SA | Bluetooth_Module_BL600-SA | Yes | Yes | Laird BL600 datasheet, sections 6.3 and 7.2 |
+| BLE112-A-V1 | Bluetooth_Module_BLE112-A-V1 | Yes | Yes; part of the size was measured from the drawing | Bluegiga BLE112 datasheet, figure 16 |
+| BLE113-A-M256K | Bluetooth_Module_BLE113-A-M256K | Yes | Yes; part of the size was measured from the drawing | Bluegiga BLE113 datasheet, figure 14 |
+| BLE113-A-V1 | Bluetooth_Module_BLE113-A-V1 | Yes | Yes; part of the size was measured from the drawing | Bluegiga BLE113 datasheet, figure 14 |
+| BLE121LR-A-M256K | Bluetooth_Module_BLE121LR-A-M256K | Yes | Yes; part of the size was measured from the drawing | Bluegiga BLE121LR datasheet, figure 23 |
+| BM77SPPS3MC2-0007AA | Bluetooth_Module_BM77 | Yes | Yes, plus a test pad area on the top layer | ISSC BM77SPPx3MC2 rev 2.1.1, figures 1-7 and 1-8 |
+| BMD-300-A-R | Bluetooth_Module_BMD-300 | Yes | Yes | u-blox UBX-19033350 R29, figures 4 and 8 |
+| CYBLE-022001-00 | Bluetooth_Module_CYBLE-022001-00 | Yes | Yes | Infineon 001-95662 Rev *P, figure 3 |
+| DWM1000 | RF_Location_Tracking_DWM1000 | Yes | Yes; part of the size was measured from the drawing | Decawave DWM1000 datasheet 1.7, figure 8 |
+| ESP32-WROOM-32 | ESP32-WROOM-32 | Yes | Yes | Espressif ESP32-WROOM-32 datasheet v3.8, figure 8; Espressif ESP32 hardware design guidelines, figures 23 and 25 |
+| MRF24J40MA-I/RM | Zigbee_Module_MRF24J40MA | Yes | Yes | Microchip DS70329B, figure 1-5 |
+| MRF24J40MD-I/RM | Zigbee_Module_MRF24J40MD | Yes | Yes, plus a test pad area on the top layer | Microchip DS70005173A, figures 1-4 and 1-5 |
+| MRF24WG0MA-I/RM | WiFi_Module_MRF24WG0MA | No | Yes; traces are allowed | Microchip DS70686B, figure 1-4 |
+| MRF89XAM9A-I/RM | RF_ISM_Module_MRF89XAM9A | Yes | Yes | Microchip DS75017B, figure 1-5 |
+| No part uses it yet | ESP32-WROOM-32D | Yes | Yes | Espressif ESP32-WROOM-32D datasheet v2.8, figure 11; Espressif ESP32 hardware design guidelines, figures 23 and 25 |
+| PHOTONH | Particle_Photon | No | Yes; part of the size was measured from the drawing | Particle Photon datasheet, page 19 |
+| RFD22301 | Bluetooth_Module_RFD22301 | No | Yes; part of the size was measured from the drawing | RF Digital RFD22301 datasheet, page 23 |
+| RFD77101 | Bluetooth_Module_RFD77101 | No | Yes; part of the size was measured from the drawing | RF Digital RFD77101 datasheet v2.2, section 7.4 |
+| RN4020-V/RM | Bluetooth_Module_RN4020 | Yes | Yes, plus a test pad area on the top layer; part of the size was measured from the drawing | Microchip DS50002279B, figures 4-2 to 4-4 |
+| RN4020-V/RM120 | Bluetooth_Module_RN4020 | Yes | Yes, plus a test pad area on the top layer; part of the size was measured from the drawing | Microchip DS50002279B, figures 4-2 to 4-4 |
+| RN4020-V/RM123 | Bluetooth_Module_RN4020 | Yes | Yes, plus a test pad area on the top layer; part of the size was measured from the drawing | Microchip DS50002279B, figures 4-2 to 4-4 |
+| RN42-I/RM | Bluetooth_Module_RN42-I_RM | No | Yes | Roving Networks DS-RN42-V3.2, page 8 |
+| RN42HID-I/RM | Bluetooth_Module_RN42 | No | Yes | Roving Networks DS-RN42-V3.2, page 8 |
+| RN4677-V/RM100 | Bluetooth_Module_RN4677-VRM100 | Yes | Yes, plus a test pad area on the top layer | Microchip DS50002370A, figures 1-7 and 1-8 |
+| RN52-I/RM | Bluetooth_Module_RN52-IRM | No | Yes | Microchip DS70005120A, figure 2-1 |
+| SPBT2632C2A.AT2 | RF_Module_SPBT2632C2A.AT2 | No | Yes; traces are allowed; part of the size was measured from the drawing | ST DocID022833 Rev 7, figures 3 and 9 |
+| SPWF01SA.11 | RF_Module_SPWF01SA.11 | No | Yes; part of the size was measured from the drawing | ST DocID025635 Rev 9, figure 6 |
+| WF121-A-V2 | WIFI_Module_WF121-A-V2 | No | Yes; part of the size was measured from the drawing | Bluegiga WF121 datasheet, figure 8 and section 13.3 |
+| WT12-A-AI5 | Bluetooth_Module_WT12-A-AI5 | No | Yes; part of the size was measured from the drawing | Bluegiga WT12 datasheet, figure 26 |
+| WT32I-A-AI6 | Bluetooth_Module_WT32I-A-AI6 | Yes | Yes; part of the size was measured from the drawing | Silicon Labs WT32i datasheet, figure 27 |
+| XB24-API-001 | XBEE-20_THT | Yes | Yes | Digi XBee S2C user guide, page 40, minimum keepout area |
+| XB24CZ7PIT-004 | XBEE-20_THT | Yes | Yes | Digi XBee S2C user guide, page 40, minimum keepout area |
+| XBP9B-DPST-001 | XBEE_PRO-20_THT_PCB_Antenna | Yes | Yes | Digi XBee S2C user guide, page 40, minimum keepout area |
+
+#### New 3D models
+
+| Part | Footprint | 3D model |
+|---|---|---|
+| 0039281043 | HeaderPin_2x2_P4.2_Drill1.4mm | Drawn from Molex's 3D file of 39281043 (sizes only; the shape is drawn new) |
+| 0473080001 | SIM_473080001 | Drawn from Molex SD-47308-001 |
+| 0473460001 | USB_Micro_B_Female_0473460001 | KiCad: `USB_Micro-B_Molex_47346-0001` |
+| 0475890001 | USB_Micro_AB_Female_0475890001 | Drawn from Molex SD-47589-001 |
+| 0548190519 | USB_Mini_B_Female_548190519 | Drawn from Molex SD-54819-026 |
+| 0734120114 | Molex_734120114_UMC_RF_CONN_Vertical | Drawn from Molex SD-73412-011 rev D |
+| 0787231001 | SD_Holder_787231001 | Drawn from Molex SD-78723-002 |
+| 0878311420 | PinHeader_2x7_P2mm_Drill1mm | Drawn from Molex SD-87831-0001 |
+| 0878321420 | PinHeader_2x7_P2mm_SMD | Drawn from Molex SD-87832-0001 |
+| 100SP1T1B4M2QE | Toggle_Switch_100SP1T1B4M2QE | Drawn from E-Switch 100 series datasheet, 5/2/2024 |
+| 100SP1T2B4M6QE | Toggle_Switch_100SP1T2B4M6QE | Drawn from E-Switch 100 series datasheet, 5/2/2024 |
+| 10103594-0001LF | USB_Micro_B_Female_10103594-0001LF | Drawn from FCI drawing 10103594 rev A |
+| 10118192-0001LF | USB_Micro_B_Female_10118192 | Drawn from FCI drawing 10118192 rev B |
+| 10118193-0001LF | USB_Micro_B_Female_10118193-0001LF | Drawn from Amphenol drawing 10118193 rev E |
+| 10118194-0001LF | USB_Micro_B_Female_10118194-0001LF | Drawn from Amphenol drawing 10118194 rev D |
+| 105-1102-001 | Test_Jack_Horiz_Red (new) | Drawn from Cinch 105-1102-001 datasheet; red body |
+| 105-1103-001 | Test_Jack_Horiz | Drawn from Cinch 105-1103-001 datasheet |
+| 1050170001 | USB_Micro_B_Female_1050170001 | Drawn from Molex SD-105017-001 |
+| 1051330001 | USB_Micro_B_Female_Vert_1051330001 | Drawn from Molex SD-105133-001 rev E; the removable pick-up cover is left off |
+| 110-109 | Gas_Sensor_110-109 | Drawn from SPEC Sensors 110-109 datasheet, April 2017; board thickness and housing width estimated. The footprint also has a new board cutout, see above |
+| 110-202 | Gas_Sensor_110-202 | Drawn from SPEC Sensors 110-202 datasheet; plastic spacer height estimated |
+| 13R106C | Inductor_13R106C | Drawn from Murata 1300R series datasheet, KMP_1300R |
+| 142-0701-801 | RF_SMA_BoardEdge_142-0701-801 | Drawn from Johnson SMA End Launch catalog pages; body sizes from the similar 142-0701-851, contact diameter estimated |
+| 1508-0-57-15-00-00-03-0 | Test-Point-Pin_SMD_D2.79mm | Drawn from Mill-Max catalog page 224.2 |
+| 1909763-1 | UMCoax_Pin_1909763-1 | KiCad: `U.FL_Hirose_U.FL-R-SMT-1_Vertical` |
+| 1935161 | Terminal_Block_D1.3mm_P5mm | KiCad: `TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal` |
+| 2000-1-2-41-00-BK | HDMI_A_Female_2000-1-2-41-00-BK | Drawn from CnC Tech drawing 2000-1-2-41-00-BK; height measured on the drawing |
+| 2001-1-2-21-00-BK | HDMI_Mini_Female_2001-1-2-21-00-BK | Drawn from CnC Tech drawing 2001-1-2-21-00-BK |
+| 2040210-1 | DisplayPort_2040210-1 | Drawn from TE's DisplayPort product guide and its 2040210-1 data page |
+| 2129320-3 | DisplayPort_Mini_2129320-3 | Drawn from TE drawing C-2129320 rev D1 |
+| 2450AT18A100E | Antenna_1.6x3.2mm_2450AT18A100E | KiCad: `Johanson_2450AT18x100` |
+| 2491 | WIFI_Module_ESP8266_2491 | Drawn from Ai-Thinker ESP series manual 1.1; cover position and antenna shape estimated |
+| 2542 | Cellular_Breakout_2542 | Drawn from Adafruit's FONA 808 guide, 2024-06-03; heights, and the positions of the parts on the board, estimated |
+| 28086 | LED_Breakout_Parallax_WS2812B | Drawn from the LED's WS2812B datasheet and the footprint's outline; board details estimated |
+| 2908-05WB-MG | MicroSD_2908-05WB-MG | Drawn from 3M TS-2197-02 |
+| 2SA1492 | TO-3P-5 | KiCad: `TO-3P-3_Vertical`; compared with the Sanken MT-100 drawing in the part's datasheet; legs shortened |
+| 2SA1943-O(Q) | TO-3P-5_2-21F1A (new) | KiCad: `TO-264-3_Vertical`; compared with the Toshiba drawing 2-21F1A; legs shortened |
+| 2SB1560 | TO-3P-5 | KiCad: `TO-3P-3_Vertical`; compared with the Sanken MT-100 drawing in the part's datasheet; legs shortened |
+| 2SC3856 | TO-3P-5 | KiCad: `TO-3P-3_Vertical`; compared with the Sanken MT-100 drawing in the part's datasheet; legs shortened |
+| 2SC5200-O(Q) | TO-3P-5_2-21F1A (new) | KiCad: `TO-264-3_Vertical`; compared with the Toshiba drawing 2-21F1A; legs shortened |
+| 2SD2390 | TO-3P-5 | KiCad: `TO-3P-3_Vertical`; compared with the Sanken MT-100 drawing in the part's datasheet; legs shortened |
+| 3220-10-0100-00 | PinHeader_2x5_P1.27mm_Drill.7mm | Drawn from CnC Tech 3220-XX-0100-00 rev A; pin height and color estimated |
+| 450-0064 | Bluetooth_Module_450-0064 | Drawn from LSR TiWi-BLE datasheet; connector position estimated |
+| 4609X-101-103LF | SIP-9_P2.54mm | KiCad: `R_Array_SIP9` |
+| 5-1814400-1 | RF_SMA_RightAngle_5-1814400-1 | Drawn from TE product sheet for the same-series 5-1814400-2; some sizes measured from its pictures |
+| 5-1814832-1 | RF_SMA_Vertical_5-1814832-1 | Drawn from TE drawing C-1814832 rev C |
+| 500-0643-00 | FLIR_Lepton_Socket_1050281001 | Drawn from FLIR Lepton datasheet, version 1.2.3, and Molex SD-105028-101 for the socket |
+| 500-0659-01 | FLIR_Lepton_Socket_1050281001 | Drawn from FLIR Lepton datasheet, version 1.2.3, and Molex SD-105028-101 for the socket |
+| 500-0690-00 | FLIR_Lepton_Socket_1050281001 | Drawn from FLIR Lepton datasheet, version 1.2.3, and Molex SD-105028-101 for the socket |
+| 500-0726-01 | FLIR_Lepton3_Socket_1050281001 (new) | Drawn from FLIR 500-0726-01-09, Rev 100, and Molex SD-105028-101 for the socket |
+| 5000 | Test_Point_D1.02mm | Drawn from Keystone page 56; red |
+| 5001 | Test_Point_D1.02mm_Black (new) | Drawn from Keystone page 56; black |
+| 5002 | Test_Point_D1.02mm_White (new) | Drawn from Keystone page 56; white |
+| 5011 | Test_Point_D1.6mm | Drawn from Keystone page 56; black |
+| 5015 | Test_Point_2.67x1.02mm | Drawn from Keystone surface-mount test point catalog page |
+| 5016 | Test_Point_3.43x1.78mm | Drawn from Keystone surface-mount test point catalog page |
+| 5017 | PC_TEST-POINT_MINI_3.43x1.78mm | Drawn from Keystone surface-mount test point catalog page |
+| 5029 | PC_Test_Point_Mini_3.8x2.03mm | Drawn from Keystone K75p61 (June 2025) |
+| 5045200691 | SIM_Nano_5045200691 | Drawn from Molex SD-504520-001; drawn without the card tray |
+| 5100TR | Jumper_Micro-Miniature_P5.31mm | Drawn from Keystone K75p60 |
+| 5102TR | Jumper_Micro-Miniature_P5.375mm | Drawn from Keystone K75p60 |
+| 54602-908LF | Ethernet_Jack_54602-908LF | Drawn from FCI drawing C-BMJ-0102 rev J |
+| 570CAC000141DG | SMD-8_7x5mm | Drawn from Silicon Labs Si570/Si571 datasheet, Rev. 1.5 |
+| 5747840-3 | DSUB-9_Jack_5747840-3 | KiCad: `DSUB-9_Pins_Horizontal`; the maker's drawing was not seen, so the size is compared with the footprint's outline |
+| 67996-412HLF | PinHeader_6x2_P2.54mm_Vertical | KiCad: `PinHeader_2x06_P2.54mm_Vertical`; height not confirmed |
+| 68021-412HLF | PinHeader_6x2_P2.54mm_Horizontal | KiCad: `PinHeader_2x06_P2.54mm_Horizontal`; height not confirmed |
+| 690-005-299-043 | USB_Mini_B_Female_690-005-299-043 | KiCad: `USB_Mini-B_Lumberg_2486_01_Horizontal` |
+| 73725-0110BLF | USB_A_Female_Vertical_RA_73725-0110BLF | Drawn from Amphenol drawing 73725 rev AM |
+| 74320-9004 | DVI_Female_74320-9004 | Drawn from Molex SD-74320-009 |
+| 74320-9010 | DVI_Female_74320-9010 | Drawn from Molex SD-74320-026 |
+| 87180-062LF | Phone_Jack_87180-062LF | Drawn from Amphenol FCI drawing 87180 rev AF |
+| 9007-05-00 | Relay_Reed_9007-05-00 | Drawn from Coto 9007 series datasheet |
+| A-DF 09 A/KG-T2S | DSUB-9_Receptical_A-DF_09_A_KG-T2S | KiCad: `DSUB-9_Socket_Horizontal`; compared with Assmann drawing ASS 4888 CO, rev 10 |
+| A1324LUA-T | Hall_Sensor_SIP-3_A132_LUA-T | Drawn from Allegro A1324/5/6 datasheet, Rev. 9; height above the board estimated |
+| A1326LUA-T | Hall_Sensor_SIP-3_A132_LUA-T | Drawn from Allegro A1324/5/6 datasheet, Rev. 9; height above the board estimated |
+| A2235-H | GSM_Module_17.8x16.5mm_A2235-H | Drawn from Lantronix A2235-H user guide |
+| ACS770ECB-200U-PFF-T | CB-5_Formed_Leads | Drawn from Allegro ACS770 datasheet, Rev. 16 |
+| ACS770LCB-050B-PFF-T | CB-5_Formed_Leads | Drawn from Allegro ACS770 datasheet, Rev. 16 |
+| ACS770LCB-100U-PFF-T | CB-5_Formed_Leads | Drawn from Allegro ACS770 datasheet, Rev. 16 |
+| ADXL362BCCZ-RL7 | TFLGA-16_3x3.25mm | Drawn from Analog Devices ADXL362 datasheet |
+| ALS-PT19-315C/L177/TR8 | LED_2-SMD_No_Lead_1.7x0.8mm | Drawn from Everlight ALS-PT19-315C datasheet, Rev.5 |
+| AMG8833 | SMD-14_Grideye | Drawn from Panasonic Grid-EYE AMG88 datasheet |
+| APDS-9960 | Ambient_Prox_APDS-9960 | Drawn from Avago APDS-9960 datasheet, November 8, 2013 |
+| ARJC02-111008B | Ethernet_Jack_ARJC02-111008B | Drawn from Abracon ARJC02-111008B datasheet, 12.26.13 |
+| AS-MLV-P2 | AS-MLV-P2_9.1x9.1mm | Drawn from ams AS-MLV-P2 datasheet, revision 1-01 |
+| AS32 2R025 | ICL_THT_P17.1mm | Drawn from Ametherm AS32 2R025 datasheet, 6/1/17 |
+| ASMB-TTB0-0A3A2 | 6-PLCC_3.5x3.5mm | Drawn from Avago ASMB-TTB0-0A3A2 datasheet, April 18, 2016 |
+| ATE1D-2M3-10-Z | Switch_Toggle_ATE1D-2M3-10-Z | Drawn from Nikkai ATE1D-2M3-10-Z drawing |
+| ATWINC1500-MR210PB | WIFI_Module_ATWINC1500-MR210PB | Drawn from Microchip DS70005304F |
+| AU-Y1006-3 | USB_A_Female_AU-Y1006-3 | Drawn from Assmann drawing ASS 5775 CO rev 04 |
+| B2B-PH-SM4-TB(LF)(SN) | PinHeader_1x2_P2mm | Drawn from JST PH datasheet |
+| B2P-VH(LF)(SN) | PinHeader_1x2_P3.96mm_Drill1.7mm | Drawn from JST VH catalog page 66 |
+| BC118_1103394 | Bluetooth_Module_BC118 | Drawn from BlueCreation BC118 datasheet; chip positions follow its photo |
+| BC127-1103383 | Bluetooth_Module_BC127 | Drawn from BlueCreation BC127 product brief; heights estimated |
+| BC9VPC | Battery_Holder_9V_BC9VPC-ND | Drawn from MPD BC9VPC datasheet, 03/07/19 |
+| BL600-SA | Bluetooth_Module_BL600-SA | Drawn from Laird BL600 datasheet, version 3.8; antenna position estimated |
+| BLE112-A-V1 | Bluetooth_Module_BLE112-A-V1 | Drawn from Bluegiga BLE112 datasheet; board thickness estimated |
+| BLE113-A-M256K | Bluetooth_Module_BLE113-A-M256K | Drawn from Bluegiga BLE113 datasheet, version 1.45 |
+| BLE113-A-V1 | Bluetooth_Module_BLE113-A-V1 | Drawn from Bluegiga BLE113 datasheet, version 1.2 |
+| BLE121LR-A-M256K | Bluetooth_Module_BLE121LR-A-M256K | Drawn from Bluegiga BLE121LR datasheet |
+| BM77SPPS3MC2-0007AA | Bluetooth_Module_BM77 | Drawn from ISSC BM77SPPx3MC2 datasheet, revision 2.1.1 |
+| BMD-300-A-R | Bluetooth_Module_BMD-300 | Drawn from u-blox UBX-19033350 R29 |
+| BPW 34 S-Z | LED_2-SMD_Gull_Wing_4.4x3.85mm | Drawn from OSRAM BPW 34 S datasheet, 2003-02-04 |
+| BPW34 | Photodiode_THT_BPW34 | Drawn from OSRAM BPW 34 datasheet, 2003-02-04 |
+| BS-7 | Battery_Holder_Coin_2032_BS-7 | Drawn from MPD BS-7 datasheet, 10/31/24 |
+| CAM-M8C-0-10 | GPS_Module_CAM-M8C-0 | Drawn from u-blox UBX-15031574 R04 |
+| CCS811B-JOPD500 | VOC_Sensor_LGA-10-1EP-2.7x4mm_CCS811B | Drawn from ams CCS811 datasheet, revision 1-00 |
+| CD2320-B11000 | 2320 | Drawn from Bourns CD2320-B1200–B11000 datasheet |
+| CMA-4544PF-W | Mic_CMA-4544PF-W | Drawn from Same Sky CMA-4544PF-W datasheet |
+| COM-12999 | LED_RGB_WP154A4SUREQBFZGC | KiCad: `LED_D5.0mm-4_RGB` |
+| COM-13909 | RF_Module_COM-13909 | Drawn from HopeRF RFM69HCW datasheet 1.1 |
+| CONSMA001-SMD-G | RF_SMA_Receptical_Vertical_CONSMA001-SMD-G | Drawn from Linx drawing C-CONSMA001-SMD rev G |
+| CPC1002NTR | SOP-4_W3.81mm | KiCad: `SOP-4_3.8x4.1mm_P2.54mm` |
+| CPC1017NTR | SOP-4_W3.81mm | KiCad: `SOP-4_3.8x4.1mm_P2.54mm` |
+| CX70M-24P1 | USB-C_Female_CX70M-24P1 | Drawn from Hirose CX Series catalog, July 2024 |
+| CY7C65213-28PVXIT | TSSOP-28_W5.60mm | KiCad: `SSOP-28_5.3x10.2mm_P0.65mm` |
+| CYBLE-022001-00 | Bluetooth_Module_CYBLE-022001-00 | Drawn from Infineon 001-95662 |
+| DC3RX19JA3R1700 | HDMI_Female_DC3RX19JA3R1700 | Drawn from JAE MB-0233-1 |
+| DFP10112 | TCO_5.5mm_Radial | Drawn from TDK-Lambda drawing DFP10112, rev P1; white color assumed from the ceramic body |
+| DMG1012T-7 | SOT-523 | Drawn from Diodes DS31783, Rev. 8 |
+| DS2413P+ | LSOJ-6_W3.76mm | Drawn from Maxim DS2413 datasheet |
+| DX07P024AJ1R1500 | USB-C_Male_EdgeMnt_DX07P024AJ1R1500 | Drawn from JAE MB-0301-2; made for a 0.8 mm board |
+| DX07P024MJ1R1500 | USB-C_Male_EdgeMnt_DX07P024MJ1R1500 | Drawn from JAE MB-0301-2; made for a 0.8 mm board |
+| DX07S024WJ3R400 | USB-C_Female_Vert_DX07S024WJ3R400 | Drawn from JAE DX07 Series product information v3.0; shell size from the USB-C standard opening |
+| E8124-015-01 | USB-C_Female_E8124-015-01 | Drawn from Pulse drawing E8124-015-01 rev D |
+| E8199-001-01 | USB_A_Female_E8199-001-01 | Drawn from the footprint's outline and the USB 3.0 opening size; no maker's drawing found |
+| EC2-12NU | Relay_THT_EC2 | KiCad: `Relay_DPDT_Kemet_EC2_NU` |
+| EC2-5NU | Relay_THT_EC2 | KiCad: `Relay_DPDT_Kemet_EC2_NU` |
+| EG1218 | Switch_Slide_11.6x4mm_EG1218 | Drawn from E-Switch drawing P040040, rev C |
+| ETC1-1-13TR | SMD-5-6_R_3.83x2.79mm | Drawn from M/A-COM ETC1-1-13TR datasheet, Rev. V12 |
+| FSM4JSMATR | Switch_Tactile_SMD_6x6mm | Drawn from TE FSM4JSMA drawing |
+| GPTS203211B | PushButton_12x12mm_THT_GPTS203211B | Drawn from CW GPTS203211B drawing |
+| GSB443T33HR | USB_Micro_A_3.1_Female_GSB443T33HR | Drawn from Amphenol drawing GSB443T33HR rev D |
+| HIH-4030-001 | Humidity_HIH-4030 | Drawn from Honeywell 50022701, issue 3; color assumed |
+| HIH6130-021-001 | Humidity_HIH61xx | Drawn from Honeywell HIH-6130/6131 datasheet, August 2011 |
+| HMC6343 | LLC-36_9x9mm_HMC6343 | Drawn from Honeywell HMC6343 datasheet, October 2008 |
+| HPP845E131R5 | 6-DFN_3x3mm | KiCad: `DFN-6-1EP_3x3mm_P0.95mm_EP1.7x2.6mm` |
+| IAQ-CORE P | Air_Quality_Module_IAQ-CORE_P | Drawn from ams iAQ-core datasheet, revision 1-00 |
+| JS202011SCQN | Switch_Slide_JS202011SCQN | Drawn from C&K JS202011 datasheet |
+| JS5208 | Switch_Nav_12.4x12.4mm_SMD_JS5208 | Drawn from E-Switch JS5208 drawing |
+| JSM1-12V-5 | Relay_JSM1-12V-5 | Drawn from Panasonic JSM1 datasheet |
+| KBP04G | SIP-4_W3.81mm | Drawn from Diodes DS21203, Rev. 13 |
+| KS-01Q-01 | PushButton_Round_D12mm_THT_KS-01Q-01 | Drawn from E-Switch KS-01Q-01 drawing |
+| L298N | Multiwatt-15 | Drawn from ST DS0218, Rev 5 |
+| LM1875T/NOPB | TO-220-5 | KiCad: `TO-220-5_P3.4x3.7mm_StaggerEven_Lead3.8mm_Vertical`; height not confirmed |
+| LNK304DG-TL | SOIC-7-8_W3.9mm | KiCad: `PowerIntegrations_SO-8C` |
+| LNK306DG-TL | SOIC-7-8_W3.9mm | KiCad: `PowerIntegrations_SO-8C` |
+| LPS25HBTR | LLGA-10_2.5x2.5mm_LPS25HB | KiCad: `ST_HLGA-10_2.5x2.5mm_P0.6mm_LayoutBorder3x2y` |
+| LSM303CTR | LGA-12_9x9mm_LSM303C | Drawn from ST DocID024975, Rev 2 |
+| LTA-1000G | LED_Bar_Graph_LTA-1000 | Drawn from Lite-On LTA-1000G datasheet, BNS-OD-C131 |
+| LTA-1000HR | LED_Bar_Graph_LTA-1000 | Drawn from Lite-On LTA-1000HR datasheet, revision A |
+| LTA-1000Y | LED_Bar_Graph_LTA-1000 | Drawn from Lite-On LTA-1000Y datasheet |
+| LTR-301 | Phototransistor_4.4x1.5mm_P2.54_Radial | Drawn from Lite-On LTR-301 datasheet; height above the board estimated |
+| LTST-C19HE1WT | LED_Dual0603 | Drawn from Lite-On datasheet DS22-2008-0044, revision C |
+| LTST-C230KFKT | LED_1206_ReverseMount_Hole2.0x2.6mm | Drawn from Lite-On LTST-C230KFKT datasheet |
+| LTV-356T | SMD-4_4.4x3.85mm_P2.54mm | Drawn from Lite-On LTV-356T datasheet, Rev P |
+| LTV-816S-TA1 | SMD-4_4.6x7.62mm_P2.54mm | KiCad: `SMDIP-4_W9.53mm` |
+| MABA-007159-000000 | SMD-5-6_3.83x2.79mm | Drawn from M/A-COM MABA-007159-000000 datasheet, V3P |
+| MAG3110FCR1 | DFN-10_2x2mm | Drawn from Freescale MAG3110 datasheet, Rev. 9.2; drawn 0.95 mm high, the real part is 0.85 mm |
+| MAX30105EFD+ | Smoke_Sensor_MAX30105EFD+ | Drawn from Maxim MAX30105 datasheet, Rev 1 |
+| MDB8S | SMD-4_5x4.4mm_P4mm | KiCad: `Diode_Bridge_Diotec_ABS` |
+| MLX90614ESF-BAA-000-TU | TO-39-4 | Drawn from Melexis MLX90614 datasheet |
+| MMA8652FCR1 | DFN-10_2x2mm | Drawn from Freescale MMA8652FC datasheet, Rev. 3.3 |
+| MMA8653FCR1 | DFN-10_2x2mm | Drawn from Freescale MMA8652FC datasheet, Rev. 3.3 |
+| MPL115A1 | TLGA-8_3x5 | KiCad: `NXP_MPL115A1_LGA-8_3x5mm_P1.25mm` |
+| MPL3115A2 | TLGA-8_3x5 | KiCad: `NXP_MPL115A1_LGA-8_3x5mm_P1.25mm` |
+| MPL3115A2R1 | TLGA-8_3x5 | KiCad: `NXP_MPL115A1_LGA-8_3x5mm_P1.25mm` |
+| MRF24J40MA-I/RM | Zigbee_Module_MRF24J40MA | Drawn from Microchip DS70329B |
+| MRF24J40MD-I/RM | Zigbee_Module_MRF24J40MD | Drawn from Microchip DS70005173A |
+| MRF24WG0MA-I/RM | WiFi_Module_MRF24WG0MA | Drawn from Microchip DS70686B |
+| MRF89XAM9A-I/RM | RF_ISM_Module_MRF89XAM9A | Drawn from Microchip DS75017B |
+| MS560702BA03-50 | SMD-8_5x3mm | Drawn from Measurement Specialties MS5607-02BA03 datasheet |
+| MS580314BA01-00 | Altimeter_MS580314BA | Drawn from Measurement Specialties MS5803-14BA datasheet, September 7, 2012 |
+| MUSBRM1C1M0 | USB-C_Rugged_RA_MUSBRM1C1M0 | Drawn from Amphenol drawing P-MUSBR-M1C1-XX rev F |
+| NL-SW-EVDO-V | Cellular_Modem_NL-SW-EVDO-V | Drawn from NimbeLink PN 30006, rev 6; only the outside size and pins are from the sheet, the rest is estimated |
+| NL-SW-LTE-GELS3-C | Cellular_Modem_NL-SW-LTE-GELS3-C | Drawn from NimbeLink PN 30122 rev 16; only the overall size is given, the rest is estimated |
+| NL-SW-LTE-TSVG | Cellular_Modem_NL-SW-LTE-TSVG | Drawn from NimbeLink PN 30012, rev 15; only the outside size and pins are from the sheet, the rest is estimated |
+| NRF51822-CFAC-R | UFBGA_WLCSP-62 | Drawn from Nordic nRF51822 product specification v3.1 |
+| NX3225GD-8MHZ-STD-CRA-3 | SMD-2_3.2x2.5mm | Black body, two pads; NDK EXS11B-10834 |
+| O128O032DLPP3N0000 | OLED_128x32_Folded | Drawn from Vishay document 37894 |
+| O128O032DSPP3N0000 | OLED_128x32_Folded | Drawn from Vishay document 37895 |
+| O128O032DWPP3N0000 | OLED_128x32_Folded | Drawn from Vishay O128O032DWPP3N0000 datasheet |
+| OKI-78SR-5/1.5-W36-C | SIP-3_P2.54mm_OKI-78SR-5_1.5-W36-C | KiCad: `Converter_DCDC_Murata_OKI-78SR_Vertical` |
+| OSTTC020162 | Term_Block_1x2_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC022162 | Term_Block_1x2_P5.08MM | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC023162 | Term_Block_1x2_P10.16mm | Drawn from the series drawing for 5.08 mm blocks; this part's own drawing not seen |
+| OSTTC030162 | Term_Block_1x3_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC032162 | TERM_BLOCK_1x3_P5.08MM | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC040162 | Term_Block_1x4_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC042162 | Term_Block_1x4_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC050162 | Term_Block_1x5_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC052162 | Term_Block_1x5_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC060162 | Term_Block_1x6_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC062162 | Term_Block_1x6_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC070162 | Term_Block_1x7_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC072162 | Term_Block_1x7_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC080162 | Term_Block_1x8_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC082162 | Term_Block_1x8_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC102162 | Term_Block_1x10_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| OSTTC120162 | Term_Block_1x12_P5mm | Drawn from On Shore drawing OSTTCXX0162 |
+| OSTTC122162 | Term_Block_1x12_P5.08mm | Drawn from On Shore drawing OSTTCXX2162 |
+| P120PK-Y25BR10K | Potentiometer_P120PK-Y25BR10K | Drawn from TT Electronics P120PK datasheet; shaft flat length estimated |
+| PD15-22C/TR8 | SMD-4_3.3x2.8_PD15-22C_TR8 | Drawn from Everlight PD15-22C/TR8 datasheet, Rev 1 |
+| PDB-C156 | Photodiode_Radial_5.1x3mm_P2.54mm | Drawn from Advanced Photonix PDB-C156 datasheet, Rev 7; height above the board estimated |
+| PEC11R-4215F-S0024 | Rotary_Encoder_Switched_PEC11R | Drawn from Bourns PEC11R datasheet, REV.D04 |
+| PHOTONH | Particle_Photon | Drawn from Particle Photon datasheet, version 32; positions of the parts on the board estimated |
+| PJ-102A | Barrel_Jack_5.5mmODx2.1mmID_PJ-102A | KiCad: `BarrelJack_Horizontal` |
+| PJ-202A | Barrel_Jack_5.5mmODx2.1mmID_PJ-202A | KiCad: `BarrelJack_Horizontal` |
+| PKMCS0909E4000-R1 | Piezo_9x9mm_PKMCS0909E4000-R1 | KiCad: `Buzzer_Murata_PKMCS0909E` |
+| PRT-13612 | Thermocouple_Connector_PCC-SMP-K | Drawn from Omega PCC-SMP datasheet |
+| QRD1114 | Reflective_Sensor_QRD1114 | Drawn from onsemi QRD1114 datasheet, Rev. 6; window sizes estimated |
+| QRE1113 | Reflective_Sensor_QRE1113 | Drawn from onsemi QRE1113 datasheet, Rev. 9; window sizes estimated |
+| QRE1113GR | SMD-4_3.4x2.7mm_P1.8mm | KiCad: `OnSemi_CASE100CY`; compared with the onsemi QRE1113 datasheet, Rev. 9 |
+| R-78E5.0-0.5 | SIP-3_P2.54mm | KiCad: `Converter_DCDC_RECOM_R-78E-0.5_THT` |
+| RA49B14B | Headphone_Jack_6.35mm_RA49B14B | Drawn from Switchcraft drawing RA49B-SER issue E; the loose nut and washer are left off |
+| RB-220-07A R | Tilt_Switch_RB-220-07A_R | Drawn from C&K RB series datasheet |
+| RB1-125BAG1A | RJ45_Female_RB1-125BAG1A | Drawn from UDE RB1-125BAG1A specification rev XA |
+| RCT-0C | PROBE_PAD_0805 | Drawn from Tyco literature 1773266 |
+| RCU-0C | PROBE_PAD_0603 | Drawn from Tyco literature 1773266 |
+| RCW-0C | PROBE_PAD_1206 | Drawn from Tyco literature 1773266; height 2 mm from the drawing, though its table says 1.25 mm |
+| RFD22301 | Bluetooth_Module_RFD22301 | Drawn from RF Digital RFD22301 datasheet, 11/22/2013 |
+| RFD77101 | Bluetooth_Module_RFD77101 | Drawn from RF Digital RFD77101 datasheet, v2.2; only the outside size is from the sheet, the rest is estimated |
+| RJLSE4208101T | Ethernet_Jack_RJLSE4208101T | Drawn from Amphenol drawing P-RJLSE-4X0XX-01X rev B |
+| RN171-I/RM | Wifi_Module_RN171 | Drawn from Microchip DS70005171B |
+| RN2483A-I/RM103 | LORA_Module_RM103 | Drawn from Microchip DS50002346C |
+| RN4020-V/RM | Bluetooth_Module_RN4020 | Drawn from Microchip DS50002279B; 2.5 mm high as in its text, though its drawing says 2.3 mm |
+| RN4020-V/RM120 | Bluetooth_Module_RN4020 | Drawn from Microchip DS50002279B; 2.5 mm high as in its text, though its drawing says 2.3 mm |
+| RN4020-V/RM123 | Bluetooth_Module_RN4020 | Drawn from Microchip DS50002279B; 2.5 mm high as in its text, though its drawing says 2.3 mm |
+| RN42-I/RM | Bluetooth_Module_RN42-I_RM | Drawn from Roving Networks DS-RN42-V3.2 |
+| RN42HID-I/RM | Bluetooth_Module_RN42 | Drawn from Roving Networks DS-RN42-V3.2 |
+| RN4677-V/RM100 | Bluetooth_Module_RN4677-VRM100 | Drawn from Microchip DS50002370A |
+| RN52-I/RM | Bluetooth_Module_RN52-IRM | Drawn from Microchip DS70005120A |
+| RXM-418-LR | RF_Module_RXM-418-LR | Drawn from TE drawing RXM-FFF-LR rev B; small parts estimated |
+| RXM-433-LR | RF_Module_RXM-433-LR | Drawn from TE drawing RXM-FFF-LR rev B; small parts estimated |
+| S1621-46R | Jumper_Tin_P10.9mm | Drawn from Harwin drawing S1621-46R |
+| S1731-46R | Jumper_Tin_P5.32mm | Drawn from Harwin drawing S1731-46R |
+| S1751-46R | PC_TEST_POINT_SMD | Drawn from Harwin drawing S1751-XXR |
+| S1911-46R | Jumper_Tin_P5.38mm | Drawn from Harwin drawing S1911-46R |
+| S2B-PH-SM4-TB(LF)(SN) | PinHeader_2x1mm_P2mm_SMD_RA | Drawn from JST PH datasheet |
+| SEN0140 | IMU_Module_SEN0140 | Drawn from DFRobot SEN0140 page; thickness, and height on its pins, estimated |
+| SFH 2430-Z | LED_2-SMD_Gull_Wing_4.4x3.85mm | Drawn from OSRAM SFH 2430 datasheet, version 1.4 |
+| SFH 5711-2/3-Z | 4-SMD_2.35x2.95mm | Drawn from OSRAM SFH 5711 datasheet, version 1.7 |
+| SHT15 | Humidity_SHT15 | Drawn from Sensirion SHT1x datasheet, version 5 |
+| SI4703-C19-GM | QFN-20-1EP_3x3mm | Drawn from Silicon Labs Si4702/03-C19 datasheet 1.1 |
+| SIT1533AI-H4-DCC-32.768E | Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E | Drawn from SiTime SiT1533 datasheet, Rev 1.4 |
+| SIT9102AI-243N25E200.00000Y | SiTIME_SMD-6-1EP | Drawn from SiTime SiT9102 datasheet, Rev. 1.52 |
+| SJ-3523-SMT-TR | Switch_Slide_11.6x4mm_SJ-3523-SMT | Drawn from Same Sky SJ-352X-SMT datasheet |
+| SJ1-2503A | Headphone_Jack_2.5mm_SJ1-2503A | Drawn from Same Sky SJ1-2503A datasheet |
+| SL32 2R025 | ICL_THT_P7.8mm | Drawn from Ametherm SL32 2R025 datasheet, 01/07/2016 |
+| SN49B12B | Headphone_Jack_6.35mm_SN49B12B | Drawn from Switchcraft drawing SN49B SERIES rev D; the loose nut and washer are left off |
+| SN74LVC1G123DCTR | MSOP-8_W2.80mm | KiCad: `SSOP-8_2.95x2.8mm_P0.65mm` |
+| SPBT2632C2A.AT2 | RF_Module_SPBT2632C2A.AT2 | Drawn from ST DocID022833, Rev 7; board thickness estimated |
+| SPH0645LM4H-B | SPH0645LM4H-B | KiCad: `Knowles_SPH0645LM4H-6_3.5x2.65mm` |
+| SPWF01SA.11 | RF_Module_SPWF01SA.11 | Drawn from ST DocID025635, Rev 9; chip positions follow its photo |
+| TB6612FNG,C,8,EL | LSSOP-24_W5.6mm | Drawn from Toshiba TB6612FNG datasheet, 2007-06-30 |
+| TC33X-2-103E | Trimpot_3.8mmx3.6mm_TC33X-2-103E | Drawn from Bourns TC33 datasheet, REV. 08 |
+| TDA7293V | Multiwatt-15 | Drawn from ST TDA7293 datasheet, Rev 8 |
+| TDA7294V | Multiwatt-15 | Drawn from ST DS0013, Rev 8 |
+| TEMT6000X01 | Phototransistor_SMD_4x2mm_TEMT6000X01 | Drawn from Vishay document 81579, Rev. 1.9 |
+| TL3315NF160Q | Switch_Tactile_SMD_4.5x4.5mm_TL3315NF160Q | Drawn from E-Switch TL3315 datasheet |
+| TLP2361(TPL,E | SOIC-6-5_W4.55mm | KiCad: `SO-5-6_4.55x3.7mm_P1.27mm` |
+| TM1000Q | 3-SIP_Module_TM1000Q | Drawn from E-Switch TM1000 datasheet |
+| TMP006AIYZFR | DSBGA-8_1.6x1.6mm | KiCad: `BGA-9_1.6x1.6mm_Layout3x3_P0.5mm` |
+| TPD1E10B06DPYR | XDFN-2_1x0.60mm | Drawn from TI TPD1E10B06 datasheet, revision F |
+| TPD2EUSB30DRTR | SOT-3 | KiCad: `Texas_DRT-3` |
+| TSL235R-LF | Light_to_Freq_TSL235R-LF | Drawn from TAOS TSL235R datasheet, September 2007; height above the board estimated |
+| TXM-433-LR | RF_Module_TXM-433-LR | Drawn from TE drawing TXM-FFF-LR rev A; small parts estimated |
+| UE27AC54100 | USB_A_Female_UE27AC54100 | Drawn from Amphenol drawing P-UE27-ACX4-X0X rev H |
+| UJ2-MBH-1-SMT-TR | USB_Mini_B_Female_UJ2-MBH-1-SMT-TR | KiCad: `USB_Mini-B_Lumberg_2486_01_Horizontal` |
+| UJ2-MIBH-4-SMT-TR | USB_Micro_B_Male_UJ2-MIBH-4-SMT-TR | Drawn from Same Sky UJ2-MIBH-4-SMT datasheet |
+| UP2-AH-1-TH | USB_Male_A_UP2-AH-1-TH | Drawn from Same Sky UP2-AH-TH datasheet |
+| UX60-MB-5ST | USB_Mini_B_Female_UX60-MB-5ST | Drawn from Hirose UX series datasheet, 2002.11 |
+| V7805-1000 | 3-SIP_Module_V7805-1000 | Drawn from CUI V78-1000 datasheet, 09/22/2021 |
+| V7805-500 | 3-SIP_Module_V7805-500 | Drawn from CUI V78-500 datasheet, 04/09/2024 |
+| VAOS-C402S9-BW/50 | LED_7Seg_VAOS-C402S9-BW_50 | Drawn from VCC VAOS-C402S9-BW/50 datasheet |
+| VAOS-C561S9-BW/43 | DIP-10_W10.16mm | Black face, white segments; VCC VAOS-C561S9-BW/43 datasheet |
+| VEML6070 | OPLGA-6_VEML6070 | Drawn from Vishay document 84277, Rev. 1.6 |
+| VL53L0CXV0DH/1 | VL53L0CXV0DH_1 | Drawn from ST DS11555, Rev 6 |
+| VL6180XV0NR/1 | LGA-12_4.8x2.8_VL6180 | Drawn from ST DocID026171, Rev 7 |
+| W25Q32JVSSIQ TR | SOIC-8_W5.6mm | KiCad: `SOIC-8_5.3x5.3mm_P1.27mm` |
+| WF111-E-V1 | WIFI_Module_WF111-E-V1 | Drawn from Bluegiga WF111 datasheet; connector position estimated |
+| WF121-A-V2 | WIFI_Module_WF121-A-V2 | Drawn from Bluegiga WF121 datasheet, version 1.4.9 |
+| WIZ810MJ | WizNet_Module_WIZ810MJ | Drawn from WIZnet WIZ810MJ datasheet, version 1.3 |
+| WIZ820IO | Mag_Jack_Module_WIZ820IO | Drawn from WIZnet WIZ820io User Manual V1.0; heights estimated |
+| WP154A4SUREQBFZGC | LED_RGB_WP154A4SUREQBFZGC | KiCad: `LED_D5.0mm-4_RGB` |
+| WRL-13678 | Wifi_Module_ESP8266_WRL-13678 | Drawn from SparkFun's ESP8266 guide for WRL-13678; heights and the positions of the parts estimated |
+| WT12-A-AI5 | Bluetooth_Module_WT12-A-AI5 | Drawn from Bluegiga WT12 datasheet 3.1 |
+| WT32I-A-AI6 | Bluetooth_Module_WT32I-A-AI6 | Drawn from Silicon Labs WT32i datasheet |
+| XB24-API-001 | XBEE-20_THT | Drawn from Digi XBee user guide; printed antenna |
+| XB24CAWIT-001 | XBEE-20_THT_Whip (new) | Drawn from Digi XBee user guide; wire antenna |
+| XB24CZ7PIT-004 | XBEE-20_THT | Drawn from Digi XBee user guide; printed antenna |
+| XB24CZ7UIS-004 | XBEE_and_XBEE-PRO_37_SMD | Drawn from Digi XBee user guide |
+| XB24CZ7WIT-004 | XBEE-20_THT_Whip (new) | Drawn from Digi XBee user guide; wire antenna |
+| XB2B-WFST-001 | XBEE_PRO-20_THT | Drawn from Digi XBee user guide; RP-SMA connector |
+| XB2B-WFWT-001 | XBEE_PRO-20_THT_Whip (new) | Drawn from Digi XBee user guide; wire antenna |
+| XBP24-DMSIT-250 | XBEE_PRO-20_THT | Drawn from Digi XBee user guide; RP-SMA connector |
+| XBP24CZ7SIT-004 | XBEE_PRO-20_THT | Drawn from Digi XBee user guide; RP-SMA connector |
+| XBP9B-DMST-002 | XBEE_PRO-20_THT | Drawn from Digi XBee user guide; RP-SMA connector |
+| XBP9B-DMSTB002 | XBEE_PRO-20_THT | Drawn from Digi XBee user guide; RP-SMA connector |
+| XBP9B-DMUT-002 | XBEE_PRO-20_THT_UFL (new) | Drawn from Digi XBee user guide; U.FL connector |
+| XBP9B-DMWT-002 | XBEE_PRO-20_THT_Whip (new) | Drawn from Digi XBee user guide; wire antenna |
+| XBP9B-DPST-001 | XBEE_PRO-20_THT_PCB_Antenna (new) | Drawn from Digi XBee user guide; printed antenna |
+| XLH536025.000000I | Oscillator_XLH536025.000000I | KiCad: `Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm` |
+| XLH736022.579200I | Oscillator_XLH736022.579200I | Drawn from Renesas XL family datasheet, March 2, 2022 |
+| XLL736200.000000I | Oscillator_FXO-LC73 | Drawn from IDT XL family datasheet, September 7, 2018 |
+
+---
+
 ## v2.0.0-HE.1
 
 Compared with Digi-Key's library as it was when this fork was made.

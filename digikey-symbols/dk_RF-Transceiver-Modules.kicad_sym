@@ -31471,7 +31471,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33407,7 +33407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33948,7 +33948,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34488,7 +34488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37188,7 +37188,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_UFL"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37728,7 +37728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38269,7 +38269,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

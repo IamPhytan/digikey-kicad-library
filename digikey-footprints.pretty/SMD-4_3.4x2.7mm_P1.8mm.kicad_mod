@@ -270,4 +270,15 @@
 		(uuid "51b5b937-b286-4cb3-ad72-08044144af77")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/OptoDevice.3dshapes/OnSemi_CASE100CY.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

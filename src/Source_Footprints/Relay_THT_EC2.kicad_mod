@@ -285,4 +285,15 @@
 		(uuid "d68a35ea-ee18-4824-b256-a5fce39e0b4c")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_DPDT_Kemet_EC2_NU.step"
+		(offset
+			(xyz 0 -5.08 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

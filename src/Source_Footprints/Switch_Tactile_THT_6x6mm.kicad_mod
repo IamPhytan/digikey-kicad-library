@@ -224,7 +224,7 @@
 		(uuid "70c7b819-5522-4d08-bb34-f37c1e6c98e9")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H4.3mm.step"
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H5mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

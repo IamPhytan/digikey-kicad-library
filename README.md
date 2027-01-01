@@ -27,7 +27,7 @@ You need **KiCad 10**. Older versions cannot open these footprints.
 3. Choose **Preferences → Manage Footprint Libraries**. On the **Global Libraries** tab, click the folder button and select the `digikey-footprints.pretty` folder.
 4. Check that the footprint library's nickname is exactly `digikey-footprints`. The symbols use this name to find their footprints.
 
-The 3D models come with KiCad, so install KiCad's own 3D model library to see them. Just over half of the footprints do not have a 3D model yet.
+Just under half of the 3D models come with KiCad, so install KiCad's own 3D model library to see them. Every footprint has a 3D model. The others were drawn for this library from the makers' drawings; they are simplified and stored inside the footprint files. Eleven are KiCad's own models with shorter legs, also stored inside.
 
 ### Update from an older copy
 
@@ -70,6 +70,7 @@ If a footprint or symbol looks wrong, [open an issue](https://github.com/Handmad
 - **Digi-Key** made the original library and supplied its part information.
 - **Damien LaRocque** converted the library to KiCad 10.
 - **Handmade Electronics** maintains this copy.
+- **The KiCad library team** made many of the 3D models. Eleven of them are stored in this library with shorter legs, under the same [CC-BY-SA 4.0 license with an exception](https://www.kicad.org/libraries/license/).
 
 ## License
 

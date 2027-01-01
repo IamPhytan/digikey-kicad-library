@@ -2366,7 +2366,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:FLIR_Lepton_Socket_1050281001"
+		(property "Footprint" "digikey-footprints:FLIR_Lepton3_Socket_1050281001"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

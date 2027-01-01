@@ -363,4 +363,15 @@
 		(uuid "08478510-f30b-4c5b-a319-bd89729ca8f8")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Sensor_Audio.3dshapes/Knowles_SPH0645LM4H-6_3.5x2.65mm.step"
+		(offset
+			(xyz 0 0.71 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

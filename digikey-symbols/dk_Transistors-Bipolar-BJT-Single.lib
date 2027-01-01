@@ -1086,7 +1086,7 @@ ENDDEF
 DEF 2SA1837_F_M__Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -94 154 60 H V C C N N
 F1 "2SA1837_F_M__Obsolete" 200 0 60 V V C C N N
-F2 "digikey-footprints:TO-220-3" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-220-3_Isolated" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SA1837.pdf" 200 300 60 H I L C N N
 F4 "2SA1837FM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2SA1837(F,M)" 200 500 60 H I L CNN "MPN"
@@ -1116,7 +1116,7 @@ ENDDEF
 DEF 2SA1943-O_Q_ Q 0 0 Y Y 1 F N
 F0 "Q" -94 154 60 H V C C N N
 F1 "2SA1943-O_Q_" 200 0 60 V V C C N N
-F2 "digikey-footprints:TO-3P-5" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-3P-5_2-21F1A" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SA1943.pdf" 200 300 60 H I L C N N
 F4 "2SA1943-OQ-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2SA1943-O(Q)" 200 500 60 H I L CNN "MPN"
@@ -1206,7 +1206,7 @@ ENDDEF
 DEF 2SC5200-O_Q__NonStock Q 0 0 Y Y 1 F N
 F0 "Q" -126 166 60 H V L C N N
 F1 "2SC5200-O_Q__NonStock" 206 0 60 V V C C N N
-F2 "digikey-footprints:TO-3P-5" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-3P-5_2-21F1A" 200 200 60 H I L C N N
 F3 "http://toshiba.semicon-storage.com/info/docget.jsp?did=20668&prodName=2SC5200" 200 300 60 H I L C N N
 F4 "2SC5200-OQ-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2SC5200-O(Q)" 200 500 60 H I L CNN "MPN"
@@ -3756,7 +3756,7 @@ ENDDEF
 DEF ZTX450 Q 0 0 Y Y 1 F N
 F0 "Q" -126 166 60 H V L C N N
 F1 "ZTX450" 206 0 60 V V C C N N
-F2 "digikey-footprints:TO-92-3" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-92-3_E-Line_ZTX450" 200 200 60 H I L C N N
 F3 "https://www.diodes.com/assets/Datasheets/ZTX450.pdf" 200 300 60 H I L C N N
 F4 "ZTX450-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ZTX450" 200 500 60 H I L CNN "MPN"

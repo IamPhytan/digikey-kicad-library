@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF 105-1102-001 U 0 40 N N 1 F N
 F0 "J" -50 50 50 H V R C N N
 F1 "105-1102-001" 50 -100 50 H V L C N N
-F2 "digikey-footprints:Test_Jack_Horiz" 200 200 60 H I L C N N
+F2 "digikey-footprints:Test_Jack_Horiz_Red" 200 200 60 H I L C N N
 F3 "https://belfuse.com/resources/Johnson/drawings/dr-1051101001.pdf" 200 300 60 H I L C N N
 F4 "J576-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "105-1102-001" 200 500 60 H I L CNN "MPN"

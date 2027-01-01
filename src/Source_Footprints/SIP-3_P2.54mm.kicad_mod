@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 2.43 -3.02 0)
+		(at 2.43 3.02 0)
 		(layer "F.SilkS")
 		(uuid "d478e5cb-0ade-43c4-89af-2bd0b969af6e")
 		(effects
@@ -15,7 +15,7 @@
 		)
 	)
 	(property "Value" "SIP-3_P2.54mm"
-		(at 2.63 7.79 0)
+		(at 2.63 -7.79 0)
 		(layer "F.Fab")
 		(uuid "b9fb8cf5-9bbc-4819-9c6e-a535aa8fd4cb")
 		(effects
@@ -50,8 +50,8 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -3.3 -2.1)
-		(end -3.3 -1.6)
+		(start -3.3 2.1)
+		(end -3.3 1.6)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -60,8 +60,8 @@
 		(uuid "c30f6521-97fc-4815-8733-bb178b349556")
 	)
 	(fp_line
-		(start -3.3 -2.1)
-		(end -2.8 -2.1)
+		(start -3.3 2.1)
+		(end -2.8 2.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -70,8 +70,8 @@
 		(uuid "a0ab2a79-e249-4e7a-b56d-5437c2c6285b")
 	)
 	(fp_line
-		(start -3.3 6.6)
-		(end -3.3 6.1)
+		(start -3.3 -6.6)
+		(end -3.3 -6.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -80,8 +80,8 @@
 		(uuid "384607a7-b250-4b42-91e8-8b74f9decd4e")
 	)
 	(fp_line
-		(start -3.3 6.6)
-		(end -2.8 6.6)
+		(start -3.3 -6.6)
+		(end -2.8 -6.6)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -90,8 +90,8 @@
 		(uuid "b13ac176-5347-48b5-bb16-0156526fc871")
 	)
 	(fp_line
-		(start 8.4 -2.1)
-		(end 7.9 -2.1)
+		(start 8.5 2.1)
+		(end 8 2.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -100,8 +100,8 @@
 		(uuid "a36fc4a9-0f5c-471c-a67a-30ba45d2d928")
 	)
 	(fp_line
-		(start 8.4 -2.1)
-		(end 8.4 -1.6)
+		(start 8.5 2.1)
+		(end 8.5 1.6)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -110,8 +110,8 @@
 		(uuid "e091d179-ec85-4b21-899e-cc2ee2fe2fc8")
 	)
 	(fp_line
-		(start 8.4 6.6)
-		(end 7.9 6.6)
+		(start 8.5 -6.6)
+		(end 8 -6.6)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -120,8 +120,8 @@
 		(uuid "b41a74ad-137a-48f5-a65d-24ae25a3691d")
 	)
 	(fp_line
-		(start 8.4 6.6)
-		(end 8.4 6.1)
+		(start 8.5 -6.6)
+		(end 8.5 -6.1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -130,8 +130,8 @@
 		(uuid "79731f0a-90bb-4c32-8999-d1538056ed27")
 	)
 	(fp_line
-		(start -3.46 -2.25)
-		(end -3.46 6.75)
+		(start -3.46 2.25)
+		(end -3.46 -6.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -140,8 +140,8 @@
 		(uuid "23b5d407-ed6b-4d30-ae32-b441e36216cc")
 	)
 	(fp_line
-		(start -3.46 -2.25)
-		(end 8.54 -2.25)
+		(start -3.46 2.25)
+		(end 8.64 2.25)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -150,8 +150,8 @@
 		(uuid "98549ed3-f342-4ca6-8ddf-592c2efcf307")
 	)
 	(fp_line
-		(start -3.46 6.75)
-		(end 8.54 6.75)
+		(start -3.46 -6.75)
+		(end 8.64 -6.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -160,8 +160,8 @@
 		(uuid "4623a32f-bf91-4246-b8f7-6fedeb8b0de6")
 	)
 	(fp_line
-		(start 8.54 -2.25)
-		(end 8.54 6.75)
+		(start 8.64 2.25)
+		(end 8.64 -6.75)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -170,8 +170,8 @@
 		(uuid "3918da48-e2e3-481b-9903-4b3fb49ca85f")
 	)
 	(fp_line
-		(start -3.21 -2)
-		(end -3.21 6.5)
+		(start -3.21 2)
+		(end -3.21 -6.5)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -180,8 +180,8 @@
 		(uuid "112a83f5-1eab-437a-a3b4-e1cb9400fa23")
 	)
 	(fp_line
-		(start -3.21 -2)
-		(end 8.29 -2)
+		(start -3.21 2)
+		(end 8.39 2)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -190,8 +190,8 @@
 		(uuid "06dde27a-fa95-4435-925b-fc9295af3540")
 	)
 	(fp_line
-		(start -3.21 6.5)
-		(end 8.29 6.5)
+		(start -3.21 -6.5)
+		(end 8.39 -6.5)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -200,8 +200,8 @@
 		(uuid "ad9cc2f0-0e80-4d2f-80fd-0648324741c2")
 	)
 	(fp_line
-		(start 8.29 -2)
-		(end 8.29 6.5)
+		(start 8.39 2)
+		(end 8.39 -6.5)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -210,7 +210,7 @@
 		(uuid "0278b29d-f396-4be8-9784-76c04dc7ac60")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 2.46 3.18 0)
+		(at 2.46 -3.18 0)
 		(layer "F.Fab")
 		(uuid "bce0f936-5f1e-412c-a420-00e5296bae14")
 		(effects
@@ -245,4 +245,15 @@
 		(uuid "c18087ed-ece1-4f05-a44d-09ebb357edd0")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_RECOM_R-78E-0.5_THT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

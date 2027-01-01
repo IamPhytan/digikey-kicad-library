@@ -1023,7 +1023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0805"
+		(property "Footprint" "digikey-footprints:LED_0805_H0.8mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5313,7 +5313,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0805"
+		(property "Footprint" "digikey-footprints:LED_0805_H0.8mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5599,7 +5599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0805"
+		(property "Footprint" "digikey-footprints:LED_0805_H0.8mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5885,7 +5885,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0805"
+		(property "Footprint" "digikey-footprints:LED_0805_H0.8mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7415,7 +7415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0603"
+		(property "Footprint" "digikey-footprints:LED_0603_H0.55mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7703,7 +7703,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0603"
+		(property "Footprint" "digikey-footprints:LED_0603_H0.55mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8037,7 +8037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0603"
+		(property "Footprint" "digikey-footprints:LED_0603_H0.55mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8323,7 +8323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0603"
+		(property "Footprint" "digikey-footprints:LED_0603_H0.35mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9780,7 +9780,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_3mm_Radial"
+		(property "Footprint" "digikey-footprints:LED_3mm_Radial_Red"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

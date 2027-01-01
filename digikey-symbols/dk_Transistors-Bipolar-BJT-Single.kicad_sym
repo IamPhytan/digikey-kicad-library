@@ -8864,7 +8864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-220-3"
+		(property "Footprint" "digikey-footprints:TO-220-3_Isolated"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9179,7 +9179,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:TO-3P-5_2-21F1A"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10126,7 +10126,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:TO-3P-5_2-21F1A"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39482,7 +39482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92-3_E-Line_ZTX450"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

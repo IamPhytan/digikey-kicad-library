@@ -220,6 +220,27 @@
 			)
 		)
 	)
+	(fp_line
+		(start -9 -9.56)
+		(end 9 -9.56)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "2ba7cc42-1bb3-5ac1-9804-2aed6cbacfa5")
+	)
+	(fp_text user "PCB Edge"
+		(at 0 -8.8 0)
+		(layer "Dwgs.User")
+		(uuid "00ed0c04-c66c-5b95-87c8-b6d656c773f4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
 	(pad "1" smd rect
 		(at -8.5 -8.255)
 		(size 2 0.9)
@@ -507,6 +528,34 @@
 		(size 0.9 0.9)
 		(layers "F.Paste")
 		(uuid "cf9253f2-52b2-45af-a561-b34726345969")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "*.Cu")
+		(uuid "56f0b4c1-6b59-5947-b52a-68a78519f8a0")
+		(name "Antenna: no copper")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -24 -30.75) (xy 24 -30.75) (xy 24 -9.56) (xy -24 -9.56)
+			)
+		)
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/ESP32-WROOM-32.step"

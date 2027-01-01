@@ -1,0 +1,296 @@
+(footprint "TO-92-3_Formed_Leads_TSSP58038"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Infrared receiver with formed leads, Vishay TSSP58038")
+	(property "Reference" "REF**"
+		(at 2.6 -3.35 0)
+		(layer "F.SilkS")
+		(uuid "5774a2c9-1904-4fbe-a6fb-f473b5ce1bca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO-92-3_Formed_Leads_TSSP58038"
+		(at 2.6 4.6 0)
+		(layer "F.Fab")
+		(uuid "c7cdde55-453a-4ce1-8fb9-6fc61b5c51b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "31c527ef-ab10-46c5-8a33-af6c27317b7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f1c35366-82f8-4dd2-9e03-cfd4440db782")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.015 -1.525)
+		(end -0.015 -1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3fa994b9-8a17-4c06-8cf3-7e7e239c6366")
+	)
+	(fp_line
+		(start -0.015 0.9)
+		(end -0.69 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f2561a2c-7bd1-4bd8-b790-25999db30570")
+	)
+	(fp_line
+		(start -0.015 1.525)
+		(end -0.015 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "67f3a954-f8c7-46bf-bb0d-d8cc2e461c3e")
+	)
+	(fp_line
+		(start 0.51 1.525)
+		(end -0.015 1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1dd974e7-5b2a-45a1-962b-6459f55a524f")
+	)
+	(fp_line
+		(start 0.56 -1.525)
+		(end -0.015 -1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ddf2f96f-e8de-4380-afa8-aaafb898c89a")
+	)
+	(fp_line
+		(start 4.66 -1.525)
+		(end 5.21 -1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18a1f544-4d05-41b2-a16f-29305a3825ed")
+	)
+	(fp_line
+		(start 5.21 -1.525)
+		(end 5.21 -1.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "601dab6e-77ad-4abf-a907-f4a999ef0cfc")
+	)
+	(fp_line
+		(start 5.21 0.95)
+		(end 5.21 1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7439d0f-20f3-47d1-9716-85d2c99cdf5c")
+	)
+	(fp_line
+		(start 5.21 1.525)
+		(end 4.785 1.525)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "acfae56d-2263-4377-a4ed-a6456916cc5b")
+	)
+	(fp_line
+		(start -1.015 -1.7)
+		(end -1.015 3.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dbfea241-b0f0-48b9-94ac-c4699e8507d0")
+	)
+	(fp_line
+		(start -1.015 -1.7)
+		(end 5.985 -1.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7f860bd9-9049-4d9f-a281-4923a6662cb9")
+	)
+	(fp_line
+		(start 5.985 -1.7)
+		(end 5.985 3.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e2944a93-0134-4147-a62f-4c265ec1a931")
+	)
+	(fp_line
+		(start 5.985 3.7)
+		(end -1.015 3.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1976f7e1-6ffe-413b-b491-e0cb272cfc44")
+	)
+	(fp_line
+		(start 0.1 -1.4)
+		(end 5.1 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "578a556a-474b-460d-be8f-fdef31973d73")
+	)
+	(fp_line
+		(start 0.1 1.4)
+		(end 0.1 -1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "98ed55f9-6c00-43d1-b538-f87f1b5c4d06")
+	)
+	(fp_line
+		(start 0.1 1.4)
+		(end 5.1 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e4f5382d-b5ae-47e3-9168-a1f26b02df55")
+	)
+	(fp_line
+		(start 5.1 -1.4)
+		(end 5.1 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e7b094ab-e852-4d54-a57a-3f2f39e02ddf")
+	)
+	(fp_arc
+		(start 2.61 3.41)
+		(mid 1.20346 2.835678)
+		(end 0.615 1.435)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f4e8c31-b846-474e-b78d-2a61ceeb5653")
+	)
+	(fp_arc
+		(start 4.61 1.4)
+		(mid 4.02128 2.821285)
+		(end 2.6 3.41)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6574111-a8fa-47d6-b0f3-67f17659e0b6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.6 -1.25 180)
+		(layer "F.Fab")
+		(uuid "78b16319-823b-4d0d-b86a-f741cf803205")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0 180)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8d834573-9aab-41df-9a0e-3644604044a6")
+	)
+	(pad "2" thru_hole circle
+		(at 2.6 0 180)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "771807ed-ff90-49ca-9b67-e76d7f14e688")
+	)
+	(pad "3" thru_hole circle
+		(at 5.2 0 180)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e6476062-1744-4841-884d-ac6dd95b4b6b")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/OptoDevice.3dshapes/Vishay_MINICAST-3Pin.step"
+		(offset
+			(xyz 0.06 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

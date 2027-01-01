@@ -284,4 +284,15 @@
 		(uuid "02579e08-9bd0-4898-93f6-a5ff75661714")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Sensor_Pressure.3dshapes/NXP_MPL115A1_LGA-8_3x5mm_P1.25mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -1099,7 +1099,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Switch_Tactile_THT_B3F-1xxx"
+		(property "Footprint" "digikey-footprints:Switch_Tactile_THT_B3F-1052"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -204,6 +204,27 @@
 			)
 		)
 	)
+	(fp_line
+		(start -3.86 0)
+		(end 3.86 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "26536209-9229-5b5f-8807-666c79f65a79")
+	)
+	(fp_text user "PCB Edge"
+		(at 0 -0.55 0)
+		(layer "Dwgs.User")
+		(uuid "997dbe82-845f-58df-960f-035ecfc626cc")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
 	(pad "1" smd rect
 		(at -1.6 -7.85)
 		(size 0.5 2.5)
@@ -275,4 +296,15 @@
 		(uuid "0a339d33-918a-4368-bb25-a5cc8a01bae3")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_Mini-B_Lumberg_2486_01_Horizontal.step"
+		(offset
+			(xyz 0 5.185 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

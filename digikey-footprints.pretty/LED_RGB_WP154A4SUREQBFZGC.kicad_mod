@@ -160,4 +160,15 @@
 		(uuid "8a561809-8c2b-4fb2-9a3f-2d1492c0c2b8")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm-4_RGB.step"
+		(offset
+			(xyz -1.905 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

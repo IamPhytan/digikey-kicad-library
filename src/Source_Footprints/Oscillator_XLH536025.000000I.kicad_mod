@@ -277,4 +277,15 @@
 		(uuid "b4b66d18-9b34-4525-8220-1dc50e636509")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm.step"
+		(offset
+			(xyz 1.27 1.125 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
 )

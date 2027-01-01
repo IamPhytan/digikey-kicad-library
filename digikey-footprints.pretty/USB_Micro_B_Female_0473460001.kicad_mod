@@ -264,6 +264,27 @@
 		(layer "F.Fab")
 		(uuid "fe4e36af-1e76-420b-8e5b-af0f539981dc")
 	)
+	(fp_line
+		(start -4.18 -1.45)
+		(end 4.18 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "ec86f6eb-891d-5e0a-957b-5e22f478c700")
+	)
+	(fp_text user "PCB Edge"
+		(at 0 -1.95 0)
+		(layer "Dwgs.User")
+		(uuid "8f276157-33ab-5181-8c41-3f2b26a8b7c9")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
 	(pad "1" smd rect
 		(at 1.3 2.66 270)
 		(size 1.38 0.45)
@@ -331,4 +352,15 @@
 		(uuid "f16928aa-a408-429e-877f-7c0f9bd04334")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_Micro-B_Molex_47346-0001.step"
+		(offset
+			(xyz 0 -1.2 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
 )

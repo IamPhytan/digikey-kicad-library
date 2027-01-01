@@ -58,7 +58,7 @@ ENDDEF
 DEF SFH_203_FA PV 0 0 Y Y 1 F N
 F0 "PV" 0 200 60 H V C C N N
 F1 "SFH_203_FA" 50 -150 60 H V C C N N
-F2 "digikey-footprints:Photodiode_5mm_Radial" 200 200 60 H I L C N N
+F2 "digikey-footprints:Photodiode_5mm_Radial_Black" 200 200 60 H I L C N N
 F3 "https://dammedia.osram.info/media/resource/hires/osram-dam-2495942/SFH%20203%20FA.pdf" 200 300 60 H I L C N N
 F4 "475-1075-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "SFH 203 FA" 200 500 60 H I L CNN "MPN"
@@ -162,7 +162,7 @@ ENDDEF
 DEF SFH_203_P_LTB PV 0 0 Y Y 1 F N
 F0 "PV" 0 200 60 H V C C N N
 F1 "SFH_203_P_LTB" 0 -150 60 H V C C N N
-F2 "digikey-footprints:Photodiode_5mm_Radial" 200 200 60 H I L C N N
+F2 "digikey-footprints:Photodiode_5mm_FlatTop_SFH203P" 200 200 60 H I L C N N
 F3 "https://dammedia.osram.info/media/resource/hires/osram-dam-2496046/SFH%20203%20P.pdf" 200 300 60 H I L C N N
 F4 "475-2649-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "SFH 203 P" 200 500 60 H I L CNN "MPN"
@@ -240,7 +240,7 @@ ENDDEF
 DEF PDB-C139 PV 0 0 Y Y 1 F N
 F0 "PV" 0 200 60 H V C C N N
 F1 "PDB-C139" 0 -150 60 H V C C N N
-F2 "digikey-footprints:Photodiode_5mm_Radial" 200 200 60 H I L C N N
+F2 "digikey-footprints:Photodiode_5mm_FlatTop_PDB-C139" 200 200 60 H I L C N N
 F3 "" 200 300 60 H I L C N N
 F4 "PDB-C139-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "PDB-C139" 200 500 60 H I L CNN "MPN"

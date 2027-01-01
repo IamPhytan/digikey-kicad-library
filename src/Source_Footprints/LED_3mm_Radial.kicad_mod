@@ -174,7 +174,7 @@
 		(uuid "2c982adc-09c3-4e6b-86d8-e2b055a69d1a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step"
+	(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm_Clear.step"
 		(offset
 			(xyz 0 0 0)
 		)

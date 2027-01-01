@@ -167,12 +167,12 @@
 		(uuid "28ae0d7d-3178-4020-b672-bfeffe89b71a")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step"
+	(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_0603_1608Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)
 		(scale
-			(xyz 1 1 1)
+			(xyz 1 1 0.8)
 		)
 		(rotate
 			(xyz 0 0 0)
