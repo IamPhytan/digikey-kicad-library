@@ -748,7 +748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -965,7 +965,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -983,7 +983,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1023,7 +1023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0805"
+		(property "Footprint" "digikey-footprints:LED_0805"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1251,7 +1251,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1269,7 +1269,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3597,7 +3597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:1206"
+		(property "Footprint" "digikey-footprints:LED_1206"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3825,7 +3825,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3843,7 +3843,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3883,7 +3883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:1206"
+		(property "Footprint" "digikey-footprints:LED_1206"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4111,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4129,7 +4129,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4169,7 +4169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:1206"
+		(property "Footprint" "digikey-footprints:LED_1206"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4397,7 +4397,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4415,7 +4415,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4455,7 +4455,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:1206"
+		(property "Footprint" "digikey-footprints:LED_1206"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4683,7 +4683,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4701,7 +4701,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4741,7 +4741,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0805"
+		(property "Footprint" "digikey-footprints:LED_0805"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4969,7 +4969,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4987,7 +4987,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5027,7 +5027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0805"
+		(property "Footprint" "digikey-footprints:LED_0805"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5255,7 +5255,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5273,7 +5273,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5313,7 +5313,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0805"
+		(property "Footprint" "digikey-footprints:LED_0805"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5541,7 +5541,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5559,7 +5559,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5599,7 +5599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0805"
+		(property "Footprint" "digikey-footprints:LED_0805"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5827,7 +5827,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5845,7 +5845,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5885,7 +5885,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0805"
+		(property "Footprint" "digikey-footprints:LED_0805"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6113,7 +6113,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6131,7 +6131,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6843,7 +6843,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7071,7 +7071,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7089,7 +7089,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7129,7 +7129,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7357,7 +7357,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7375,7 +7375,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7415,7 +7415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7643,7 +7643,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7661,7 +7661,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8037,7 +8037,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8265,7 +8265,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8283,7 +8283,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8323,7 +8323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8551,7 +8551,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8569,7 +8569,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)

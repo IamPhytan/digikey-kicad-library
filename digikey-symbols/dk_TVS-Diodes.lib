@@ -669,7 +669,7 @@ ENDDEF
 DEF PGB1010603MR D 0 40 Y Y 1 F N
 F0 "D" -216 108 60 H V L C N N
 F1 "PGB1010603MR" 4 -130 60 H V C C N N
-F2 "digikey-footprints:0603" 200 200 60 H I L C N N
+F2 "digikey-footprints:ESD_0603_PGB1010603MR" 200 200 60 H I L C N N
 F3 "https://www.littelfuse.com/data/en/data_sheets/littelfuse_pulseguard-esd_pgb1.pdf" 200 300 60 H I L C N N
 F4 "F2594CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "PGB1010603MR" 200 500 60 H I L CNN "MPN"

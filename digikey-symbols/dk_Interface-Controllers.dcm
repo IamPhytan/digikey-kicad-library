@@ -30,13 +30,13 @@ K 428-3631-1-ND
 F http://www.cypress.com/?docID=49680
 $ENDCMP
 #
-$CMP FT232RL-REEL
+$CMP FT232RL-REEL_Obsolete
 D IC USB FS SERIAL UART 28-SSOP
 K 768-1007-1-ND USBmadeEZ-UART
 F https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf
 $ENDCMP
 #
-$CMP FT232RQ-REEL
+$CMP FT232RQ-REEL_Obsolete
 D IC USB FS SERIAL UART 32-QFN
 K 768-1008-1-ND USBmadeEZ-UART
 F https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf
