@@ -1,76 +1,57 @@
-# DigiKey KiCad library, corrected by Handmade Electronics
+:warning: :warning: **Updated libraries** :warning: :warning:
 
-A KiCad 10 library of 1,073 parts. Each symbol is linked to one footprint and has an orderable part number.
+* [v6](https://github.com/IamPhytan/digikey-kicad-library/tree/v6)
+* [v7](https://github.com/IamPhytan/digikey-kicad-library/tree/v7)
+* [v8](https://github.com/IamPhytan/digikey-kicad-library/tree/v8)
+* [v9](https://github.com/IamPhytan/digikey-kicad-library/tree/v9)
+* [v10](https://github.com/IamPhytan/digikey-kicad-library/tree/v10)
 
-**Our goal is accurate footprints.** When you use a part from this library, its footprint should match the maker's specification. We are not trying to list everything DigiKey sells.
+:warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
 
-> This is an independent, corrected copy of [Digi-Key's original library](https://github.com/Digi-Key/digikey-kicad-library), which Digi-Key describes as unmaintained. **It is not an official DigiKey release.**
+> :warning: This library should be considered unmaintained, but will remain here with and advisory to watch look at the current Issues. The the individuals that were party to creation of this library are currently unable to maintain this. If there are interested in helping update these libraries to 6.0 and continued maintinence through small amounts of contract work please contact me for a chat.
 
-**[Download the latest version](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/latest)** · **[See what changed](CHANGELOG.md)**
+# digikey-kicad-library
+An atomic parts library for KiCad.
 
-## What we corrected
+The goal of the digikey-kicad-library library is to offer a collection of visually consistent and well defined parts that include assigned footprints.  The library is intended to augment KiCad's default library and give users another choice in library paradigm (meaning that it is *One Solution*, not *The Solution*).  It contains 1-to-1 symbol to footprint assignments to meet the needs of those who prefer that style.  It does not currently include the idea of a one symbol to many footprints as that defeats the purpose of having an orderable part number ready for the Bill of Materials.
 
-We compared the footprints with the makers' datasheets and drawings, and fixed the ones that were wrong. The [change log](CHANGELOG.md) lists every part we changed, why, and which document we used. Where the pads changed, a picture shows the old pads in red and the new pads in green.
+Each part has been pre-loaded with extra information based on the www.digikey.com website.  Data includes:
 
-## Before you order a board
+- Digi-Key Part Number
+- Manufacturer Part Number
+- Manufacturer
+- Category
+- Family
+- Digi-Key Datasheet Link
+- Digi-Key Detail Page Link
+- Digi-Key Short Description
+- Part Status (Active, Obsolete, NRND, etc)
 
-- **Check the footprint against the part's datasheet.** Our corrections come from documents. We have not test-fitted the parts.
-- **Check that the part is still sold.** Status labels such as Active may be out of date.
-- **Look at the three parts we could not fully check:** DS2413P+, MAX31865ATP+ and E8199-001-01.
+This is an early release to help refine what this library to going be and solicit feedback on organizational philosophy. There are ongoing quality refinements, additions, and other work in the background.  Please post issues in the issue tracker or on the Digi-Key Forum. https://forum.digikey.com/c/kicad
 
-## Install
+The usable libraries are located in the `digikey-footprints.pretty/` and `digikey-symbols/` folders.
 
-You need **KiCad 10**. Older versions cannot open these footprints.
+## Organization
+The current organization of the library follows Digi-Key's [family taxonomy](http://www.eewiki.net/display/Resources/Become+a+Digi-Key+Master#BecomeaDigi-KeyMaster-Digi-KeyTerminology), but this is subject to change based on feedback.  The intention is not to offer a complete library that includes all of Digi-Key's parts, but to offer a useful subset which will grow over time.  At this time capacitors and resistors have been excluded, but we are looking at a sane way to make this happen.
 
-1. Open the [latest release](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/latest) and download **Source code (zip)**. Unzip it somewhere permanent, because KiCad reads the files from there.
-2. In KiCad, choose **Preferences → Manage Symbol Libraries**. On the **Global Libraries** tab, click the folder button. Open the `digikey-symbols` folder and select all the `.kicad_sym` files.
-3. Choose **Preferences → Manage Footprint Libraries**. On the **Global Libraries** tab, click the folder button and select the `digikey-footprints.pretty` folder.
-4. Check that the footprint library's nickname is exactly `digikey-footprints`. The symbols use this name to find their footprints.
+Library metadata will be updated regularly and symbols for parts which may not be readily available will have its corresponding status appended to each symbol name.
 
-The 3D models come with KiCad, so install KiCad's own 3D model library to see them. Just over half of the footprints do not have a 3D model yet.
+## Installation
+For instructions on how to install/import please see this Digi-Key TechForum post:
 
-### Update from an older copy
+[Importing the Digi-Key KiCad Library into KiCad 5.0.0+](https://forum.digikey.com/t/importing-the-digi-key-kicad-library-into-kicad-5-0-0/4075)
 
-Finished designs keep their own copies of the old symbols and footprints. Read the top of the [change log](CHANGELOG.md) before you update one. **Update the symbol and footprint together**, because some LEDs have new pin numbers.
 
-### Older versions of KiCad
+## Contributing
+Please make pull requests against the footprints and symbols in the `src/` folder.  There is one part per .lib and it should be named with the Digi-Key PN.  ex `123-2245-ND.lib`
 
-Damien LaRocque keeps versions for KiCad [6](https://github.com/IamPhytan/digikey-kicad-library/tree/v6), [7](https://github.com/IamPhytan/digikey-kicad-library/tree/v7), [8](https://github.com/IamPhytan/digikey-kicad-library/tree/v8) and [9](https://github.com/IamPhytan/digikey-kicad-library/tree/v9). They do not include the corrections made here.
+## Additional Resources
+Digi-Key has a separate Partner Library located at the link below.  The Partner Library contains parts submitted by manufacturers rather than parts curated by Digi-Key's Application Engineering team.
 
-## What is in the library
+https://github.com/Digi-Key/digikey-partner-kicad-library
 
-| Folder | Contents |
-|---|---|
-| `digikey-symbols` | Symbols, grouped by DigiKey's part families |
-| `digikey-footprints.pretty` | Footprints |
-| `pad-changes` | Pictures of the pads we changed |
-| `src` | Source files, with one part in each symbol file |
+## Licensing
 
-Each symbol also carries the DigiKey part number, the maker and its part number, the category and family, a short description, links to the datasheet and DigiKey's product page, and the part status. Digi-Key took this information from [digikey.com](https://www.digikey.com) when it made the library. It may be out of date.
+The digikey-kicad-library is licensed under a CC-BY-SA 4.0 license (with an exception) so please see the LICENSE.md for more information.
 
-### Name endings
 
-| Ending | Meaning |
-|---|---|
-| `_Obsolete` | No longer made |
-| `_NRND` | Not recommended for new designs |
-| `_LTB` | Last time buy: the maker has set a final order date |
-| `_NonStock` | DigiKey did not keep it in stock when the library was made |
-
-## Report a mistake
-
-If a footprint or symbol looks wrong, [open an issue](https://github.com/Handmade-Electronics/digikey-kicad-library/issues/new). You need a free GitHub account. Please include:
-
-- the part number
-- what is wrong
-- a link to the maker's datasheet, and the page that shows it
-
-## Credits
-
-- **Digi-Key** made the original library and supplied its part information.
-- **Damien LaRocque** converted the library to KiCad 10.
-- **Handmade Electronics** maintains this copy.
-
-## License
-
-The library is licensed under [CC-BY-SA 4.0, with an exception](LICENSE.md). You can use it in any design, including commercial and closed ones, without sharing your design or giving credit. If you share the library itself, changed or not, you must keep the same license and the credits.
