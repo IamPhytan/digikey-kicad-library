@@ -261,8 +261,9 @@ KiCad draws these legs at full length. We shortened them, because they are norma
 
 - 26 new footprints, for parts that shared a footprint but have a different body: `FLIR_Lepton3_Socket_1050281001`, `LED_0603_H0.35mm`, `LED_0603_H0.55mm`, `LED_0805_H0.8mm`, `LED_3mm_Radial_Black`, `LED_3mm_Radial_Red`, `LED_5mm_Radial_Black`, `Photodiode_5mm_FlatTop_PDB-C139`, `Photodiode_5mm_FlatTop_SFH203P`, `Photodiode_5mm_Radial_Black`, `PinHeader_1x3_P2.54mm_640456-3`, `Switch_Tactile_THT_B3F-1052`, `TO-220-3_Isolated`, `TO-3P-5_2-21F1A`, `TO-92-3_E-Line_ZTX450`, `TO-92-3_Formed_Leads_BS08D`, `TO-92-3_Formed_Leads_TSSP58038`, `TO-92Flat-3_OH090U`, `TO-92Flat-3_US5881`, `Test_Jack_Horiz_Red`, `Test_Point_D1.02mm_Black`, `Test_Point_D1.02mm_White`, `XBEE-20_THT_Whip`, `XBEE_PRO-20_THT_PCB_Antenna`, `XBEE_PRO-20_THT_UFL`, `XBEE_PRO-20_THT_Whip`. Their pads are copies of the ones the parts used before.
 - 3D models for 263 more footprints, listed below. All 499 footprints now have one.
-- Some 3D models were drawn for this library from the makers' drawings. They are simplified, and they are stored inside the footprint files, so they need no setup.
-- 11 of KiCad's own 3D models are also stored inside the footprint files, with shorter legs. Credit for them goes to the KiCad library team.
+- Some 3D models were drawn for this library from the makers' drawings. They are simplified.
+- Every 3D model is now stored inside its footprint file, including the ones that come with KiCad. The 3D viewer needs no extra setup, and a board you share keeps its 3D models.
+- Just under half of the 3D models are KiCad's own. We shortened the legs on 11 of them. Credit for them goes to the KiCad library team.
 
 #### Board edge line
 
@@ -652,6 +653,10 @@ The BMD-300 area should reach both ends of your board edge. It is drawn 100 mm l
 | XLH536025.000000I | Oscillator_XLH536025.000000I | KiCad: `Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm` |
 | XLH736022.579200I | Oscillator_XLH736022.579200I | Drawn from Renesas XL family datasheet, March 2, 2022 |
 | XLL736200.000000I | Oscillator_FXO-LC73 | Drawn from IDT XL family datasheet, September 7, 2018 |
+
+### Removed
+
+- The folder `src/Source_Footprints`. It was a second copy of the footprints, and KiCad does not use it. It also held 8 old footprints that no part used. The footprints are in `digikey-footprints.pretty`.
 
 ---
 

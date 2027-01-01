@@ -12,6 +12,8 @@ A KiCad 10 library of 1,073 parts. Each symbol is linked to one footprint and ha
 
 We compared the footprints with the makers' datasheets and drawings, and fixed the ones that were wrong. The [change log](CHANGELOG.md) lists every part we changed, why, and which document we used. Where the pads changed, a picture shows the old pads in red and the new pads in green.
 
+Many connectors and radio modules also show where the edge of your board goes. Radio modules with a built-in antenna show where to keep copper away, if the maker gives that information.
+
 ## Before you order a board
 
 - **Check the footprint against the part's datasheet.** Our corrections come from documents. We have not test-fitted the parts.
@@ -27,7 +29,7 @@ You need **KiCad 10**. Older versions cannot open these footprints.
 3. Choose **Preferences → Manage Footprint Libraries**. On the **Global Libraries** tab, click the folder button and select the `digikey-footprints.pretty` folder.
 4. Check that the footprint library's nickname is exactly `digikey-footprints`. The symbols use this name to find their footprints.
 
-Just under half of the 3D models come with KiCad, so install KiCad's own 3D model library to see them. Every footprint has a 3D model. The others were drawn for this library from the makers' drawings; they are simplified and stored inside the footprint files. Eleven are KiCad's own models with shorter legs, also stored inside.
+Every footprint has a 3D model stored inside it, so the 3D viewer needs no extra setup. Just under half of the models are KiCad's own. Most of the others were drawn for this library from the makers' drawings, and they are simplified.
 
 ### Update from an older copy
 
@@ -44,7 +46,7 @@ Damien LaRocque keeps versions for KiCad [6](https://github.com/IamPhytan/digike
 | `digikey-symbols` | Symbols, grouped by DigiKey's part families |
 | `digikey-footprints.pretty` | Footprints |
 | `pad-changes` | Pictures of the pads we changed |
-| `src` | Source files, with one part in each symbol file |
+| `src` | The same symbols, with one part in each file |
 
 Each symbol also carries the DigiKey part number, the maker and its part number, the category and family, a short description, links to the datasheet and DigiKey's product page, and the part status. Digi-Key took this information from [digikey.com](https://www.digikey.com) when it made the library. It may be out of date.
 
@@ -70,7 +72,7 @@ If a footprint or symbol looks wrong, [open an issue](https://github.com/Handmad
 - **Digi-Key** made the original library and supplied its part information.
 - **Damien LaRocque** converted the library to KiCad 10.
 - **Handmade Electronics** maintains this copy.
-- **The KiCad library team** made many of the 3D models. Eleven of them are stored in this library with shorter legs, under the same [CC-BY-SA 4.0 license with an exception](https://www.kicad.org/libraries/license/).
+- **The KiCad library team** made just under half of the 3D models. They are stored in this library under the same [CC-BY-SA 4.0 license with an exception](https://www.kicad.org/libraries/license/). We shortened the legs on eleven of them.
 
 ## License
 
