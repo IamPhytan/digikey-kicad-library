@@ -1,6 +1,6 @@
 # Change log
 
-This fork is maintained by Handmade Electronics. It is not an official Digi-Key release.
+These corrections were made by Handmade Electronics. This is not an official Digi-Key release.
 Changes are listed with the most serious first:
 
 | Level | Meaning |
