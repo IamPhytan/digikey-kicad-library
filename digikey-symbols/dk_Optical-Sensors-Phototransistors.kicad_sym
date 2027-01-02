@@ -676,7 +676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_3mm_Radial"
+		(property "Footprint" "digikey-footprints:LED_3mm_Radial_Black"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -939,7 +939,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -957,7 +957,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)

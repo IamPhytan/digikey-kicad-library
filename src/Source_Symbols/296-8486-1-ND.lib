@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF 296-8486-1-ND U 0 0 Y Y 1 F N
 F0 "U" -100 250 60 H V R CNN
 F1 "296-8486-1-ND" 75 -250 60 H V L CNN
-F2 "digikey-footprints:SOT-753" 200 100 60 H I L CNN
+F2 "digikey-footprints:SC-70-5" 200 100 60 H I L CNN
 F3 "" 200 200 60 H I L CNN
 DRAW
 S -200 200 200 -200 0 1 0 f

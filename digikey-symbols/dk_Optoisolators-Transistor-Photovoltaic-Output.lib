@@ -246,7 +246,7 @@ ENDDEF
 DEF ILD207T U 0 40 Y Y 1 F N
 F0 "U" 0 350 60 H V C C N N
 F1 "ILD207T" 0 -275 60 H V C C N N
-F2 "digikey-footprints:SOIC-8_W3.9mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:SOIC-8_5.84x3.91mm_Gap4.32mm" 200 200 60 H I L C N N
 F3 "http://www.vishay.com/docs/83647/ild205t.pdf" 200 300 60 V I L C N N
 F4 "751-1310-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ILD207T" 200 500 60 H I L CNN "MPN"

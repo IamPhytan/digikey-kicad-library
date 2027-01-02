@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "LNK304DG-TL"
+	(symbol "LNK304DG-TL_NRND"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "LNK304DG-TL"
+		(property "Value" "LNK304DG-TL_NRND"
 			(at 1.27 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -148,7 +148,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -160,7 +160,18 @@
 				(justify left)
 			)
 		)
-		(symbol "LNK304DG-TL_0_1"
+		(property "ki_keywords" "596-1237-1-ND LinkSwitch®-TN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LNK304DG-TL_NRND_0_1"
 			(rectangle
 				(start -2.54 3.81)
 				(end 5.08 -6.35)
@@ -173,7 +184,7 @@
 				)
 			)
 		)
-		(symbol "LNK304DG-TL_1_1"
+		(symbol "LNK304DG-TL_NRND_1_1"
 			(pin passive line
 				(at -5.08 -5.08 0)
 				(length 2.54)
@@ -303,7 +314,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "LNK306DG-TL"
+	(symbol "LNK306DG-TL_NRND"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -319,7 +330,7 @@
 				)
 			)
 		)
-		(property "Value" "LNK306DG-TL"
+		(property "Value" "LNK306DG-TL_NRND"
 			(at 1.27 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -449,7 +460,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -461,7 +472,18 @@
 				(justify left)
 			)
 		)
-		(symbol "LNK306DG-TL_0_1"
+		(property "ki_keywords" "596-1239-1-ND LinkSwitch®-TN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LNK306DG-TL_NRND_0_1"
 			(rectangle
 				(start -2.54 3.81)
 				(end 5.08 -6.35)
@@ -474,7 +496,7 @@
 				)
 			)
 		)
-		(symbol "LNK306DG-TL_1_1"
+		(symbol "LNK306DG-TL_NRND_1_1"
 			(pin passive line
 				(at -5.08 -5.08 0)
 				(length 2.54)

@@ -817,7 +817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Photodiode_5mm_Radial"
+		(property "Footprint" "digikey-footprints:Photodiode_5mm_FlatTop_PDB-C139"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1604,7 +1604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Photodiode_5mm_Radial"
+		(property "Footprint" "digikey-footprints:Photodiode_5mm_Radial_Black"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1837,7 +1837,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SFH_203_P"
+	(symbol "SFH_203_P_LTB"
 		(pin_names
 			(offset 0)
 		)
@@ -1856,7 +1856,7 @@
 				)
 			)
 		)
-		(property "Value" "SFH_203_P"
+		(property "Value" "SFH_203_P_LTB"
 			(at 0 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1866,7 +1866,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Photodiode_5mm_Radial"
+		(property "Footprint" "digikey-footprints:Photodiode_5mm_FlatTop_SFH203P"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1986,7 +1986,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Last Time Buy"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2009,7 +2009,7 @@
 				)
 			)
 		)
-		(symbol "SFH_203_P_0_1"
+		(symbol "SFH_203_P_LTB_0_1"
 			(polyline
 				(pts
 					(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
@@ -2059,7 +2059,7 @@
 				)
 			)
 		)
-		(symbol "SFH_203_P_1_1"
+		(symbol "SFH_203_P_LTB_1_1"
 			(pin passive line
 				(at -5.08 0 0)
 				(length 3.81)
@@ -2361,7 +2361,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SFH_229"
+	(symbol "SFH_229_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -2380,7 +2380,7 @@
 				)
 			)
 		)
-		(property "Value" "SFH_229"
+		(property "Value" "SFH_229_Obsolete"
 			(at 0 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2510,7 +2510,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2533,7 +2533,7 @@
 				)
 			)
 		)
-		(symbol "SFH_229_0_1"
+		(symbol "SFH_229_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
@@ -2583,7 +2583,7 @@
 				)
 			)
 		)
-		(symbol "SFH_229_1_1"
+		(symbol "SFH_229_Obsolete_1_1"
 			(pin passive line
 				(at -5.08 0 0)
 				(length 3.81)
@@ -2885,7 +2885,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SFH_2701"
+	(symbol "SFH_2701_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -2904,7 +2904,7 @@
 				)
 			)
 		)
-		(property "Value" "SFH_2701"
+		(property "Value" "SFH_2701_Obsolete"
 			(at 0 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3034,7 +3034,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3057,7 +3057,7 @@
 				)
 			)
 		)
-		(symbol "SFH_2701_0_1"
+		(symbol "SFH_2701_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
@@ -3107,7 +3107,7 @@
 				)
 			)
 		)
-		(symbol "SFH_2701_1_1"
+		(symbol "SFH_2701_Obsolete_1_1"
 			(pin passive line
 				(at -5.08 0 0)
 				(length 3.81)

@@ -81,7 +81,6 @@ X SCL/SCLK 23 -800 -100 100 R 50 50 1 0 I
 X NC 14 100 -300 100 L 50 50 1 0 N N
 X SDA/SDI 24 -800 -200 100 R 50 50 1 0 I
 X NC 15 100 -400 100 L 50 50 1 0 N N
-X ~ 25 200 -700 100 L 50 50 1 0 U
 X NC 16 100 -500 100 L 50 50 1 0 N N
 X NC 17 100 -600 100 L 50 50 1 0 N N
 X GND 18 -300 -900 100 U 50 50 1 0 W
@@ -125,11 +124,11 @@ X INT_XL 12 -800 100 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# LSM9DS1TR
+# LSM9DS1TR_Obsolete
 #
-DEF LSM9DS1TR U 0 40 Y Y 1 F N
+DEF LSM9DS1TR_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -501 739 60 H V L C N N
-F1 "LSM9DS1TR" 227 -453 60 H V L C N N
+F1 "LSM9DS1TR_Obsolete" 227 -453 60 H V L C N N
 F2 "digikey-footprints:LGA-24_3x3.5mm_LSM9DS1" 200 200 60 H I L C N N
 F3 "http://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a/d6/25/eb/48/46/DM00103319.pdf/files/DM00103319.pdf/jcr:content/translations/en.DM00103319.pdf" 200 300 60 H I L C N N
 F4 "497-14946-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -140,14 +139,14 @@ F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a
 F9 "/product-detail/en/stmicroelectronics/LSM9DS1TR/497-14946-1-ND/4988079" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IMU ACCEL/GYRO/MAG I2C/SPI 24LGA" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 X VDDIO 1 -200 800 100 D 50 50 1 0 W
 X SCL/SPC 2 -600 300 100 R 50 50 1 0 I
 X VDDIO 3 -100 800 100 D 50 50 1 0 W
 X SDA/SDI/SDO 4 -600 400 100 R 50 50 1 0 B
 X SDO_A/G 5 600 400 100 L 50 50 1 0 O
-X SDO_A/G 6 600 300 100 L 50 50 1 0 O
+X SDO_M 6 600 300 100 L 50 50 1 0 O
 X CS_A/G 7 -600 200 100 R 50 50 1 0 I
 X CS_M 8 -600 100 100 R 50 50 1 0 I
 X DRDY_M 9 600 200 100 L 50 50 1 0 O
@@ -170,11 +169,11 @@ S -500 700 500 -400 0 1 0 f
 ENDDRAW
 ENDDEF
 #
-# LSM6DS3TR
+# LSM6DS3TR_Obsolete
 #
-DEF LSM6DS3TR U 0 40 Y Y 1 F N
+DEF LSM6DS3TR_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -308 436 60 H V L C N N
-F1 "LSM6DS3TR" 118 -353 60 H V L C N N
+F1 "LSM6DS3TR_Obsolete" 118 -353 60 H V L C N N
 F2 "digikey-footprints:LGA-14L_2.5x3mm__LSM6DS3" 200 200 60 H I L C N N
 F3 "http://www.st.com/content/ccc/resource/technical/document/datasheet/a3/f5/4f/ae/8e/44/41/d7/DM00133076.pdf/files/DM00133076.pdf/jcr:content/translations/en.DM00133076.pdf" 200 300 60 H I L C N N
 F4 "497-15383-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -185,7 +184,7 @@ F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/a3/f5/4f
 F9 "/product-detail/en/stmicroelectronics/LSM6DS3TR/497-15383-1-ND/5180534" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IMU ACCEL/GYRO I2C/SPI 14VFLGA" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 X SDO/SA0 1 500 300 100 L 50 50 1 0 O
 X SDx 2 500 200 100 L 50 50 1 0 O
@@ -240,11 +239,11 @@ X INT2 9 -400 100 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# BNO055
+# BNO055_NRND
 #
-DEF BNO055 U 0 40 Y Y 1 F N
+DEF BNO055_NRND U 0 40 Y Y 1 F N
 F0 "U" -600 550 50 H V L C N N
-F1 "BNO055" -50 -50 50 V V C C N N
+F1 "BNO055_NRND" -50 -50 50 V V C C N N
 F2 "digikey-footprints:LGA-28_5.2x3.8mm_BNO0055" 200 200 60 H I L C N N
 F3 "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BNO055-DS000.pdf" 200 300 60 H I L C N N
 F4 "828-1058-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -255,7 +254,7 @@ F8 "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BNO055-DS
 F9 "/product-detail/en/bosch-sensortec/BNO055/828-1058-1-ND/6136309" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "IMU ACCEL/GYRO/MAG I2C 28LGA" 200 1000 60 H I L CNN "Description"
 F11 "Bosch Sensortec" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -600 500 600 -700 0 1 0 f
 X PIN1 1 -600 -400 100 R 50 50 1 1 N N

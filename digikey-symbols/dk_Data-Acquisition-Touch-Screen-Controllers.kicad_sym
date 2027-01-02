@@ -164,6 +164,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "AR1100-I/SS-ND mTouch™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "AR1100-I_SS_0_1"
 			(rectangle
 				(start -11.43 17.78)

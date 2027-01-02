@@ -2918,7 +2918,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "1N5817"
+	(symbol "1N5817_Obsolete"
 		(pin_numbers
 			(hide yes)
 		)
@@ -2942,7 +2942,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "1N5817"
+		(property "Value" "1N5817_Obsolete"
 			(at 1.27 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3072,7 +3072,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3095,7 +3095,7 @@
 				)
 			)
 		)
-		(symbol "1N5817_0_1"
+		(symbol "1N5817_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
@@ -3145,7 +3145,7 @@
 				)
 			)
 		)
-		(symbol "1N5817_1_1"
+		(symbol "1N5817_Obsolete_1_1"
 			(pin passive line
 				(at -5.08 0 0)
 				(length 3.81)
@@ -3185,7 +3185,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "1N5819"
+	(symbol "1N5819_Obsolete"
 		(pin_numbers
 			(hide yes)
 		)
@@ -3209,7 +3209,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Value" "1N5819"
+		(property "Value" "1N5819_Obsolete"
 			(at 0 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3339,7 +3339,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3362,7 +3362,7 @@
 				)
 			)
 		)
-		(symbol "1N5819_0_1"
+		(symbol "1N5819_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -1.27 1.27) (xy -1.27 -1.27) (xy 1.27 0) (xy -1.27 1.27)
@@ -3412,7 +3412,7 @@
 				)
 			)
 		)
-		(symbol "1N5819_1_1"
+		(symbol "1N5819_Obsolete_1_1"
 			(pin passive line
 				(at -5.08 0 0)
 				(length 3.81)

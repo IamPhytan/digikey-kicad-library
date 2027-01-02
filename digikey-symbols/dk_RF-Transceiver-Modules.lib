@@ -104,11 +104,11 @@ X RESET 29 -500 200 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# BLE113-A-V1
+# BLE113-A-V1_Obsolete
 #
-DEF BLE113-A-V1 MOD 0 40 Y Y 1 F N
+DEF BLE113-A-V1_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -450 850 60 H V C C N N
-F1 "BLE113-A-V1" 0 0 60 V V C C N N
+F1 "BLE113-A-V1_Obsolete" 0 0 60 V V C C N N
 F2 "digikey-footprints:Bluetooth_Module_BLE113-A-V1" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113.pdf" 200 300 60 H I L C N N
 F4 "1446-1028-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -119,7 +119,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113.pdf" 200 
 F9 "/product-detail/en/silicon-labs/BLE113-A-V1/1446-1028-1-ND/4245526" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Silicon Labs" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -500 800 600 -800 0 1 0 f
 X GND 1 -400 -900 100 U 50 50 1 1 W
@@ -182,7 +182,7 @@ S -700 900 700 -400 0 1 0 f
 X GND 1 -300 -500 100 U 50 50 1 1 W
 X SDIO_DATA[0] 2 800 700 100 L 50 50 1 1 B
 X SDIO_DATA[1] 3 800 600 100 L 50 50 1 1 B
-X SDIO_DATA[4] 4 800 500 100 L 50 50 1 1 B
+X SDIO_DATA[2] 4 800 500 100 L 50 50 1 1 B
 X SDIO_DATA[3] 5 800 400 100 L 50 50 1 1 B
 X SDIO_SPI_SCLK 6 800 300 100 L 50 50 1 1 I
 X SDIO_SPI_MOSI 7 800 200 100 L 50 50 1 1 I
@@ -215,11 +215,11 @@ X GND 29 100 -500 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# WF121-A-V2
+# WF121-A-V2_Obsolete
 #
-DEF WF121-A-V2 MOD 0 40 Y Y 1 F N
+DEF WF121-A-V2_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -607 654 60 H V L C N N
-F1 "WF121-A-V2" 45 -336 60 V V C C N N
+F1 "WF121-A-V2_Obsolete" 45 -336 60 V V C C N N
 F2 "digikey-footprints:WIFI_Module_WF121-A-V2" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/WF121_Datasheet.pdf" 200 300 60 H I L C N N
 F4 "1446-1033-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -230,7 +230,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/WF121_Datasheet.
 F9 "/product-detail/en/silicon-labs/WF121-A-V2/1446-1033-1-ND/4245508" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE WIFI CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Silicon Labs" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 X SPI_MISO 52 -700 -1600 100 R 50 50 1 0 U
 X SPI_CLK 53 -700 -1700 100 R 50 50 1 0 U
@@ -291,11 +291,11 @@ X ANT 49 800 400 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# BLE113-A-M256K
+# BLE113-A-M256K_Obsolete
 #
-DEF BLE113-A-M256K MOD 0 40 Y Y 1 F N
+DEF BLE113-A-M256K_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -903 646 60 H V L C N N
-F1 "BLE113-A-M256K" -300 0 60 V V C C N N
+F1 "BLE113-A-M256K_Obsolete" -300 0 60 V V C C N N
 F2 "digikey-footprints:Bluetooth_Module_BLE113-A-M256K" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113_DS_V1.45.pdf" 200 300 60 H I L C N N
 F4 "1446-1035-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -306,7 +306,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113_DS_V1.45.
 F9 "/product-detail/en/silicon-labs/BLE113-A-M256K/1446-1035-1-ND/4806562" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Silicon Labs" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -900 600 200 -800 0 1 0 f
 X GND 1 -800 -900 100 U 50 50 1 1 W
@@ -644,11 +644,11 @@ X SPIMISO 19 600 700 100 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# BC127-1103383
+# BC127-1103383_Obsolete
 #
-DEF BC127-1103383 MOD 0 40 Y Y 1 F N
+DEF BC127-1103383_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -607 654 60 H V L C N N
-F1 "BC127-1103383" 425 -1550 60 H V L C N N
+F1 "BC127-1103383_Obsolete" 425 -1550 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_BC127" 200 200 60 H I L C N N
 F3 "" 200 300 60 H I L C N N
 F4 "1495-1000-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -659,7 +659,7 @@ F8 "" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/sierra-wireless/BC127-1103383/1495-1000-1-ND/4733175" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Sierra Wireless" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -600 600 800 -1500 0 1 0 f
 X GND 1 -200 -1600 100 U 50 50 1 1 W
@@ -716,11 +716,11 @@ X PCM_IN 49 -700 -900 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# BC118_1103394
+# BC118_1103394_Obsolete
 #
-DEF BC118_1103394 MOD 0 40 Y Y 1 F N
+DEF BC118_1103394_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -807 554 60 H V L C N N
-F1 "BC118_1103394" -47 554 60 H V L C N N
+F1 "BC118_1103394_Obsolete" -47 554 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_BC118" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/BlueCreation%20PDFs/BC118_DS.pdf" 200 300 60 H I L C N N
 F4 "1495-1003-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -731,7 +731,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/BlueCreation%20PDFs/BC118_DS.pdf
 F9 "/product-detail/en/sierra-wireless/BC118_1103394/1495-1003-1-ND/4860037" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Sierra Wireless" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 500 700 -800 0 1 0 f
 X GND 1 -700 -900 100 U 50 50 1 1 W
@@ -915,11 +915,11 @@ X PO.28 39 600 -100 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# WRL-13678
+# WRL-13678_Obsolete
 #
-DEF WRL-13678 MOD 0 40 Y Y 1 F N
+DEF WRL-13678_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -73 239 60 H V L C N N
-F1 "WRL-13678" 128 -456 60 H V R C N N
+F1 "WRL-13678_Obsolete" 128 -456 60 H V R C N N
 F2 "digikey-footprints:Wifi_Module_ESP8266_WRL-13678" 200 200 60 H I L C N N
 F3 "https://nurdspace.nl/images/e/e0/ESP8266_Specifications_English.pdf" 200 300 60 H I L C N N
 F4 "1568-1235-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -930,7 +930,7 @@ F8 "https://nurdspace.nl/images/e/e0/ESP8266_Specifications_English.pdf" 200 800
 F9 "/product-detail/en/sparkfun-electronics/WRL-13678/1568-1235-ND/5725944" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "TXRX ESP8266 MOD WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "SparkFun Electronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S 300 200 -200 -400 0 1 0 f
 X GND 1 200 -500 100 U 50 50 1 1 W
@@ -1049,12 +1049,12 @@ X PO.21 39 800 -200 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# ESP32-WROOM-32
+# ESP32-WROOM-32_NRND
 #
-DEF ESP32-WROOM-32 MOD 0 40 Y Y 1 F N
+DEF ESP32-WROOM-32_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -400 50 60 H V L C N N
-F1 "ESP32-WROOM-32" 200 -1000 60 V V C C N N
-F2 "digikey-footprints:ESP32-WROOM-32D" 200 200 60 H I L C N N
+F1 "ESP32-WROOM-32_NRND" 200 -1000 60 V V C C N N
+F2 "digikey-footprints:ESP32-WROOM-32" 200 200 60 H I L C N N
 F3 "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf" 200 300 60 H I L C N N
 F4 "1904-1010-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ESP32-WROOM-32" 200 500 60 H I L CNN "MPN"
@@ -1064,7 +1064,7 @@ F8 "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_d
 F9 "/product-detail/en/espressif-systems/ESP32-WROOM-32/1904-1010-1-ND/8544305" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SMD MODULE, ESP32-D0WDQ6, 32MBIT" 200 1000 60 H I L CNN "Description"
 F11 "Espressif Systems" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 0 800 -2000 0 1 0 f
 X GND 1 0 -2100 100 U 50 50 1 1 W
@@ -1109,11 +1109,11 @@ X GND 39 300 -2100 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# CYBLE-022001-00
+# CYBLE-022001-00_Obsolete
 #
-DEF CYBLE-022001-00 MOD 0 40 Y Y 1 F N
+DEF CYBLE-022001-00_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -179 342 60 H V R C N N
-F1 "CYBLE-022001-00" 23 -854 60 H V L C N N
+F1 "CYBLE-022001-00_Obsolete" 23 -854 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_CYBLE-022001-00" 200 200 60 H I L C N N
 F3 "http://www.cypress.com/file/140791/download" 200 300 60 H I L C N N
 F4 "428-3408-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1124,7 +1124,7 @@ F8 "http://www.cypress.com/file/140791/download" 200 800 60 H I L CNN "DK_Datash
 F9 "/product-detail/en/cypress-semiconductor-corp/CYBLE-022001-00/428-3408-1-ND/5355485" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Cypress Semiconductor Corp" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 300 300 -800 0 1 0 f
 X GND 1 -100 -900 100 U 50 50 1 1 W
@@ -1290,7 +1290,7 @@ X TXD1 6 500 -1100 100 L 50 50 1 1 O
 X GPIO[9] 7 -500 -800 100 R 50 50 1 1 B
 X RXD1 8 -500 -200 100 R 50 50 1 1 I
 X CTS1_DN 9 -500 100 100 R 50 50 1 1 I
-X RST1_DP 10 500 -1200 100 L 50 50 1 1 O
+X RTS1_DP 10 500 -1200 100 L 50 50 1 1 O
 X GPIO[5] 20 500 -500 100 L 50 50 1 1 B
 X ~ 30 -500 -700 100 R 50 50 1 1 U
 X GPIO[11] 11 -500 -1000 100 R 50 50 1 1 B
@@ -1314,11 +1314,11 @@ X ~ 29 -500 -600 100 R 50 50 1 1 U
 ENDDRAW
 ENDDEF
 #
-# XB24CZ7UIS-004
+# XB24CZ7UIS-004_NRND
 #
-DEF XB24CZ7UIS-004 MOD 0 40 Y Y 1 F N
+DEF XB24CZ7UIS-004_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -800 50 60 H V L C N N
-F1 "XB24CZ7UIS-004" 100 -1000 60 V V C C N N
+F1 "XB24CZ7UIS-004_NRND" 100 -1000 60 V V C C N N
 F2 "digikey-footprints:XBEE_and_XBEE-PRO_37_SMD" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 V I L C N N
 F4 "602-1192-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1329,7 +1329,7 @@ F8 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200
 F9 "/product-detail/en/digi-international/XB24CZ7UIS-004/602-1192-ND/2522075" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE 802.15.4 U.FL ANT" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 0 1000 -1900 0 1 0 f
 X GND 1 -200 -2000 100 U 50 50 1 1 W
@@ -1500,7 +1500,7 @@ ENDDEF
 DEF XBP9B-DMUT-002 MOD 0 40 Y Y 1 F N
 F0 "MOD" -500 400 60 H V C C N N
 F1 "XBP9B-DMUT-002" 33 -854 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_UFL" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf" 200 300 60 H I L C N N
 F4 "602-1300-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XBP9B-DMUT-002" 200 500 60 H I L CNN "MPN"
@@ -1541,7 +1541,7 @@ ENDDEF
 DEF XBP9B-DMWT-002 MOD 0 40 Y Y 1 F N
 F0 "MOD" -500 1148 60 H V L C N N
 F1 "XBP9B-DMWT-002" 36 -150 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf" 200 300 60 H I L C N N
 F4 "602-1301-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XBP9B-DMWT-002" 200 500 60 H I L CNN "MPN"
@@ -1623,7 +1623,7 @@ ENDDEF
 DEF XBP9B-DPST-001 MOD 0 40 Y Y 1 F N
 F0 "MOD" -709 646 60 H V L C N N
 F1 "XBP9B-DPST-001" 38 -549 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf" 200 300 60 H I L C N N
 F4 "602-1349-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XBP9B-DPST-001" 200 500 60 H I L CNN "MPN"
@@ -1659,12 +1659,12 @@ X AD1/DIO1 19 -800 -200 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# XB2B-WFWT-001
+# XB2B-WFWT-001_NRND
 #
-DEF XB2B-WFWT-001 MOD 0 40 Y Y 1 F N
+DEF XB2B-WFWT-001_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -609 646 60 H V L C N N
-F1 "XB2B-WFWT-001" -83 -448 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F1 "XB2B-WFWT-001_NRND" -83 -448 60 H V L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/pdf/ds_xbeewifis6b.pdf" 200 300 60 H I L C N N
 F4 "602-1377-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB2B-WFWT-001" 200 500 60 H I L CNN "MPN"
@@ -1674,7 +1674,7 @@ F8 "https://www.digi.com/pdf/ds_xbeewifis6b.pdf" 200 800 60 H I L CNN "DK_Datash
 F9 "/product-detail/en/digi-international/XB2B-WFWT-001/602-1377-ND/3946451" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE WIFI WIRE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -600 600 600 -400 0 1 0 f
 X Vcc 1 0 700 100 D 50 50 1 1 W
@@ -1700,12 +1700,12 @@ X AD1/DIO1 19 -700 -100 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# XB2B-WFST-001
+# XB2B-WFST-001_NRND
 #
-DEF XB2B-WFST-001 MOD 0 40 Y Y 1 F N
+DEF XB2B-WFST-001_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -704 746 60 H V L C N N
-F1 "XB2B-WFST-001" 32 -446 60 H V L C N N
-F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
+F1 "XB2B-WFST-001_NRND" 32 -446 60 H V L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
 F3 "https://www.digi.com/pdf/ds_xbeewifis6b.pdf" 200 300 60 H I L C N N
 F4 "602-1380-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB2B-WFST-001" 200 500 60 H I L CNN "MPN"
@@ -1715,7 +1715,7 @@ F8 "https://www.digi.com/pdf/ds_xbeewifis6b.pdf" 200 800 60 H I L CNN "DK_Datash
 F9 "/product-detail/en/digi-international/XB2B-WFST-001/602-1380-ND/3946448" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE WIFI RP-SMA ANT" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -700 700 700 -400 0 1 0 f
 X Vcc 1 0 800 100 D 50 50 1 1 W
@@ -1741,11 +1741,11 @@ X AD1-DIO1 19 800 -200 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# XB24CZ7PIT-004
+# XB24CZ7PIT-004_NRND
 #
-DEF XB24CZ7PIT-004 MOD 0 40 Y Y 1 F N
+DEF XB24CZ7PIT-004_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -707 736 60 H V L C N N
-F1 "XB24CZ7PIT-004" -82 -352 60 H V L C N N
+F1 "XB24CZ7PIT-004_NRND" -82 -352 60 H V L C N N
 F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 H I L C N N
 F4 "602-1557-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1756,7 +1756,7 @@ F8 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200
 F9 "/product-detail/en/digi-international/XB24CZ7PIT-004/602-1557-ND/5322371" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD 802.15.4 TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -700 700 500 -300 0 1 0 f
 X Vcc 1 -100 800 100 D 50 50 1 1 W
@@ -1782,12 +1782,12 @@ X AD1/DIO1 19 -800 0 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# XB24CZ7WIT-004
+# XB24CZ7WIT-004_NRND
 #
-DEF XB24CZ7WIT-004 MOD 0 40 Y Y 1 F N
+DEF XB24CZ7WIT-004_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -608 540 60 H V L C N N
-F1 "XB24CZ7WIT-004" 17 -550 60 H V L C N N
-F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
+F1 "XB24CZ7WIT-004_NRND" 17 -550 60 H V L C N N
+F2 "digikey-footprints:XBEE-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 H I L C N N
 F4 "602-1560-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB24CZ7WIT-004" 200 500 60 H I L CNN "MPN"
@@ -1797,7 +1797,7 @@ F8 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200
 F9 "/product-detail/en/digi-international/XB24CZ7WIT-004/602-1560-ND/5322374" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE 802.15.4 WIRE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -600 500 700 -500 0 1 0 f
 X Vcc 1 0 600 100 D 50 50 1 1 W
@@ -1823,11 +1823,11 @@ X AD1/DIO1 19 -700 -200 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# XBP24CZ7SIT-004
+# XBP24CZ7SIT-004_NRND
 #
-DEF XBP24CZ7SIT-004 MOD 0 40 Y Y 1 F N
+DEF XBP24CZ7SIT-004_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -709 746 60 H V L C N N
-F1 "XBP24CZ7SIT-004" -77 -444 60 H V L C N N
+F1 "XBP24CZ7SIT-004_NRND" -77 -444 60 H V L C N N
 F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 H I L C N N
 F4 "602-1562-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1838,7 +1838,7 @@ F8 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200
 F9 "/product-detail/en/digi-international/XBP24CZ7SIT-004/602-1562-ND/5322376" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MODULE 802.15.4 RP-SMA" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -700 700 700 -400 0 1 0 f
 X Vcc 1 -100 800 100 D 50 50 1 1 W
@@ -1864,12 +1864,12 @@ X AD1-DIO1 19 -800 -100 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# XB24CAWIT-001
+# XB24CAWIT-001_NRND
 #
-DEF XB24CAWIT-001 MOD 0 40 Y Y 1 F N
+DEF XB24CAWIT-001_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -607 544 60 H V L C N N
-F1 "XB24CAWIT-001" -65 -553 60 H V L C N N
-F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
+F1 "XB24CAWIT-001_NRND" -65 -553 60 H V L C N N
+F2 "digikey-footprints:XBEE-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 H I L C N N
 F4 "602-1891-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB24CAWIT-001" 200 500 60 H I L CNN "MPN"
@@ -1879,7 +1879,7 @@ F8 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200
 F9 "/product-detail/en/digi-international/XB24CAWIT-001/602-1891-ND/6010100" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD 802.15.4  WIRE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Digi International" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 S -600 500 600 -500 0 1 0 f
 X Vcc 1 0 600 100 D 50 50 1 1 W
@@ -1905,11 +1905,11 @@ X AD1/DIO1 19 -700 -200 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# RN42-I_RM
+# RN42-I_RM_NRND
 #
-DEF RN42-I_RM MOD 0 40 Y Y 1 F N
+DEF RN42-I_RM_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -503 1144 60 H V L C N N
-F1 "RN42-I_RM" 130 -453 60 H V L C N N
+F1 "RN42-I_RM_NRND" 130 -453 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN42-I_RM" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993" 200 300 60 H I L C N N
 F4 "740-1038-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -1920,7 +1920,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993" 200
 F9 "/product-detail/en/microchip-technology/RN42-I-RM/740-1038-ND/2357707" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 X ~ 36 -600 -300 100 R 50 50 1 0 U
 S -500 1100 500 -400 0 1 0 f
@@ -2046,6 +2046,7 @@ F9 "/product-detail/en/microchip-technology/ATWINC1500-MR210PB/ATWINC1500-MR210P
 F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MRF24WG0MA-I/RM" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S 400 700 -600 -700 0 1 0 f
 X GPIO_6 1 500 -400 100 L 50 50 1 1 B
@@ -2080,11 +2081,11 @@ X PADDLE_GND 29 0 -800 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# BL600-SA
+# BL600-SA_Obsolete
 #
-DEF BL600-SA MOD 0 40 Y Y 1 F N
+DEF BL600-SA_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -300 1100 60 H V C C N N
-F1 "BL600-SA" 100 0 60 V V C C N N
+F1 "BL600-SA_Obsolete" 100 0 60 V V C C N N
 F2 "digikey-footprints:Bluetooth_Module_BL600-SA" 200 200 60 H I L C N N
 F3 "https://assets.lairdtech.com/home/brandworld/files/Product%20Brief%20-%20Bx600%20Breakout%20Boards%20and%20DVK-BL600.pdf" 200 300 60 H I L C N N
 F4 "BL600-SA-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2095,7 +2096,7 @@ F8 "https://assets.lairdtech.com/home/brandworld/files/Product%20Brief%20-%20Bx6
 F9 "/product-detail/en/laird-wireless-thermal-systems/BL600-SA/BL600-SA-ND/3995738" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Laird - Wireless & Thermal Systems" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -500 1000 700 -1200 0 1 0 f
 X GND 1 -300 -1400 200 U 50 50 1 1 W
@@ -2145,11 +2146,11 @@ X SIO_27/NC 39 900 -900 200 L 50 50 1 1 N
 ENDDRAW
 ENDDEF
 #
-# BM77SPPS3MC2-0007AA
+# BM77SPPS3MC2-0007AA_Obsolete
 #
-DEF BM77SPPS3MC2-0007AA MOD 0 40 Y Y 1 F N
+DEF BM77SPPS3MC2-0007AA_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -177 552 60 H V R C N N
-F1 "BM77SPPS3MC2-0007AA" 237 -1254 60 H V L C N N
+F1 "BM77SPPS3MC2-0007AA_Obsolete" 237 -1254 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_BM77" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572189" 200 300 60 H I L C N N
 F4 "BM77SPPS3MC2-0007AA-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2160,7 +2161,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572189" 200
 F9 "/product-detail/en/microchip-technology/BM77SPPS3MC2-0007AA/BM77SPPS3MC2-0007AA-ND/5032945" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -400 500 500 -1200 1 1 0 f
 X GND 1 -300 -1300 100 U 50 50 1 1 W
@@ -2265,11 +2266,11 @@ X GND 12 0 -400 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# MRF24WG0MA-I_RM
+# MRF24WG0MA-I_RM_Obsolete
 #
-DEF MRF24WG0MA-I_RM MOD 0 40 Y Y 1 F N
+DEF MRF24WG0MA-I_RM_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -602 748 60 H V L C N N
-F1 "MRF24WG0MA-I_RM" 325 -749 60 H V L C N N
+F1 "MRF24WG0MA-I_RM_Obsolete" 325 -749 60 H V L C N N
 F2 "digikey-footprints:WiFi_Module_MRF24WG0MA" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342" 200 300 60 H I L C N N
 F4 "MRF24WG0MA-I/RM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2278,9 +2279,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver Modules" 200 700 60 H I L CNN "Family"
 F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/microchip-technology/MRF24WG0MA-I-RM/MRF24WG0MA-I-RM-ND/3872301" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
+F10 "RF TXRX MODULE WIFI TRACE ANT. Replaced by ATWINC1500-MR210PB: different design. New pins and software" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "ATWINC1500-MR210PB (different design). New pins and software" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -600 700 600 -700 0 1 0 f
 X GND 1 -400 -800 100 U 50 50 1 1 W
@@ -2427,7 +2429,7 @@ ENDDEF
 #
 DEF RN4020-V_RM MOD 0 40 Y Y 1 F N
 F0 "MOD" -501 545 60 H V L C N N
-F1 "RN4020-V_RM" 141 -649 60 H V L C N N
+F1 "RN4020-V_RM" 240 -649 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN4020" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en570043" 200 300 60 H I L C N N
 F4 "RN4020-V/RM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2459,6 +2461,8 @@ X PIO[4] 13 700 0 100 L 50 50 1 1 B
 X VDD 23 0 600 100 D 50 50 1 1 W
 X CTS/PIO[5] 14 -600 100 100 R 50 50 1 1 I
 X GND 24 100 -700 100 U 50 50 1 1 W
+X GND 9 0 -700 100 U 50 50 1 1 W
+X GND 16 200 -700 100 U 50 50 1 1 W
 X WAKE_HW 15 -600 0 100 R 50 50 1 1 I
 X SPI/~PIO 17 -600 -100 100 R 50 50 1 1 I
 X RTS/PIO 18 700 -100 100 L 50 50 1 1 O
@@ -2470,7 +2474,7 @@ ENDDEF
 #
 DEF RN4020-V_RM120 MOD 0 40 Y Y 1 F N
 F0 "MOD" -267 552 60 H V R C N N
-F1 "RN4020-V_RM120" 120 -657 60 H V L C N N
+F1 "RN4020-V_RM120" 240 -657 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN4020" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en570043" 200 300 60 H I L C N N
 F4 "RN4020-V/RM120-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2502,6 +2506,8 @@ X PIO[4] 13 700 0 100 L 50 50 1 1 B
 X VDD 23 0 600 100 D 50 50 1 1 W
 X CTS/PIO[5] 14 -600 0 100 R 50 50 1 1 I
 X GND 24 100 -700 100 U 50 50 1 1 W
+X GND 9 0 -700 100 U 50 50 1 1 W
+X GND 16 200 -700 100 U 50 50 1 1 W
 X WAKE_HW 15 -600 -100 100 R 50 50 1 1 I
 X SPI/~PIO 17 -600 -200 100 R 50 50 1 1 I
 X RTS/PIO 18 700 -100 100 L 50 50 1 1 O
@@ -2513,7 +2519,7 @@ ENDDEF
 #
 DEF RN4020-V_RM123 MOD 0 40 Y Y 1 F N
 F0 "MOD" -504 555 60 H V L C N N
-F1 "RN4020-V_RM123" 132 -552 60 H V L C N N
+F1 "RN4020-V_RM123" 340 -552 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN4020" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en570043" 200 300 60 H I L C N N
 F4 "RN4020-V/RM123-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2545,6 +2551,8 @@ X PIO[4] 13 700 0 100 L 50 50 1 1 B
 X VDD 23 0 600 100 D 50 50 1 1 W
 X CTS/PIO[5] 14 -600 100 100 R 50 50 1 1 I
 X GND 24 100 -600 100 U 50 50 1 1 W
+X GND 9 200 -600 100 U 50 50 1 1 W
+X GND 16 300 -600 100 U 50 50 1 1 W
 X WAKE_HW 15 -600 0 100 R 50 50 1 1 I
 X SPI/~PIO 17 -600 -100 100 R 50 50 1 1 I
 X RTS/PIO 18 700 -100 100 L 50 50 1 1 O
@@ -2552,11 +2560,11 @@ X PWM4/PIO 19 700 -200 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# RN42HID-I_RM
+# RN42HID-I_RM_NRND
 #
-DEF RN42HID-I_RM MOD 0 40 Y Y 1 F N
+DEF RN42HID-I_RM_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -501 651 60 H V L C N N
-F1 "RN42HID-I_RM" 123 -957 60 H V L C N N
+F1 "RN42HID-I_RM_NRND" 123 -957 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN42" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993" 200 300 60 H I L C N N
 F4 "RN42HID-I/RM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2567,7 +2575,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993" 200
 F9 "/product-detail/en/microchip-technology/RN42HID-I-RM/RN42HID-I-RM-ND/3597485" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 X SHLD 36 600 -800 100 L 50 50 1 0 U
 S -500 600 500 -900 1 1 0 f
@@ -2606,11 +2614,11 @@ X GND 29 100 -1000 100 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# RN4677-V_RM100
+# RN4677-V_RM100_Obsolete
 #
-DEF RN4677-V_RM100 MOD 0 40 Y Y 1 F N
+DEF RN4677-V_RM100_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -168 1143 60 H V R C N N
-F1 "RN4677-V_RM100" 311 -648 60 H V L C N N
+F1 "RN4677-V_RM100_Obsolete" 311 -648 60 H V L C N N
 F2 "digikey-footprints:Bluetooth_Module_RN4677-VRM100" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en574083" 200 300 60 H I L C N N
 F4 "RN4677-V/RM100-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2621,7 +2629,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en574083" 200
 F9 "/product-detail/en/microchip-technology/RN4677-V-RM100/RN4677-V-RM100-ND/5323580" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH CHIP ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 1100 500 -600 0 1 0 f
 X GND 1 -200 -700 100 U 50 50 1 1 W
@@ -2636,7 +2644,7 @@ X WAKEUP 9 -400 600 100 R 50 50 1 1 I
 X PMULDO_O 10 600 800 100 L 50 50 1 1 w
 X EAN 20 -400 300 100 R 50 50 1 1 I
 X LED1 30 600 -300 100 L 50 50 1 1 O
-X PO4 11 -400 0 100 R 50 50 1 1 O
+X P04 11 -400 0 100 R 50 50 1 1 O
 X ~RST_N 21 -400 200 100 R 50 50 1 1 I
 X GND 31 100 -700 100 U 50 50 1 1 O
 X P15 12 600 700 100 L 50 50 1 1 O
@@ -2660,11 +2668,11 @@ X P37 29 600 -200 100 L 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# RN52-I_RM
+# RN52-I_RM_Obsolete
 #
-DEF RN52-I_RM MOD 0 40 Y Y 1 F N
+DEF RN52-I_RM_Obsolete MOD 0 40 Y Y 1 F N
 F0 "MOD" -799 640 60 H V L C N N
-F1 "RN52-I_RM" 3 -384 60 V V C C N N
+F1 "RN52-I_RM_Obsolete" 3 -384 60 V V C C N N
 F2 "digikey-footprints:Bluetooth_Module_RN52-IRM" 200 200 60 H I L C N N
 F3 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en560775" 200 300 60 H I L C N N
 F4 "RN52-I/RM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -2675,7 +2683,7 @@ F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en560775" 200
 F9 "/product-detail/en/microchip-technology/RN52-I-RM/RN52-I-RM-ND/3884028" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RF TXRX MOD BLUETOOTH TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -800 600 800 -1500 0 1 0 f
 X GND 1 -300 -1600 100 U 50 50 1 1 W

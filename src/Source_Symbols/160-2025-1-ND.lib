@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF 160-2025-1-ND D 0 0 Y Y 1 F N
 F0 "D" -150 100 60 H V C CNN
 F1 "160-2025-1-ND" -50 -150 60 H V C CNN
-F2 "digikey-footprints:1206" 100 150 60 H I L CNN
+F2 "digikey-footprints:LED_1206_ReverseMount_Hole2.0x2.6mm" 100 150 60 H I L CNN
 F3 "" 200 300 60 H I L CNN
 DRAW
 P 2 0 1 0 -25 150 -75 100 N

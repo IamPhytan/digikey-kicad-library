@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "A2235-H"
+	(symbol "A2235-H_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -22,7 +22,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "A2235-H"
+		(property "Value" "A2235-H_Obsolete"
 			(at 2.54 -5.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -152,7 +152,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -164,7 +164,18 @@
 				(justify left)
 			)
 		)
-		(symbol "A2235-H_0_1"
+		(property "ki_keywords" "1530-1011-1-ND SiRFstarIV™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "A2235-H_Obsolete_0_1"
 			(rectangle
 				(start -10.16 10.16)
 				(end 15.24 -25.4)
@@ -177,7 +188,7 @@
 				)
 			)
 		)
-		(symbol "A2235-H_1_1"
+		(symbol "A2235-H_Obsolete_1_1"
 			(pin input line
 				(at -12.7 5.08 0)
 				(length 2.54)
@@ -597,7 +608,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CAM-M8C-0-10"
+	(symbol "CAM-M8C-0-10_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -617,7 +628,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAM-M8C-0-10"
+		(property "Value" "CAM-M8C-0-10_NRND"
 			(at 2.032 -3.937 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -747,7 +758,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -770,7 +781,7 @@
 				)
 			)
 		)
-		(symbol "CAM-M8C-0-10_0_1"
+		(symbol "CAM-M8C-0-10_NRND_0_1"
 			(rectangle
 				(start -17.78 12.7)
 				(end 20.32 -22.86)
@@ -783,7 +794,7 @@
 				)
 			)
 		)
-		(symbol "CAM-M8C-0-10_1_1"
+		(symbol "CAM-M8C-0-10_NRND_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)

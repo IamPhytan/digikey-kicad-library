@@ -75,11 +75,11 @@ X ADC1 16 200 600 200 D 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# LIS3DSHTR
+# LIS3DSHTR_Obsolete
 #
-DEF LIS3DSHTR U 0 40 Y Y 1 F N
+DEF LIS3DSHTR_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -300 550 60 H V C C N N
-F1 "LIS3DSHTR" 700 -700 60 H V C C N N
+F1 "LIS3DSHTR_Obsolete" 700 -700 60 H V C C N N
 F2 "digikey-footprints:VFLGA-16_3x3mm" 200 200 60 H I L C N N
 F3 "http://www.st.com/content/ccc/resource/technical/document/datasheet/23/c3/ea/bf/8f/d9/41/df/DM00040962.pdf/files/DM00040962.pdf/jcr:content/translations/en.DM00040962.pdf" 200 300 60 H I L C N N
 F4 "497-13244-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -88,9 +88,10 @@ F6 "Sensors, Transducers" 200 600 60 H I L CNN "Category"
 F7 "Motion Sensors - Accelerometers" 200 700 60 H I L CNN "Family"
 F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/23/c3/ea/bf/8f/d9/41/df/DM00040962.pdf/files/DM00040962.pdf/jcr:content/translations/en.DM00040962.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/stmicroelectronics/LIS3DSHTR/497-13244-1-ND/3635108" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "ACCEL 2-16G I2C/SPI 16LGA" 200 1000 60 H I L CNN "Description"
+F10 "ACCEL 2-16G I2C/SPI 16LGA. Replaced by LIS2HH12TR: different design. 8 g at most instead of 16 g. Smaller package, other pins and software" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "LIS2HH12TR (different design). 8 g at most instead of 16 g. Smaller package, other pins and software" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -400 500 300 -400 0 1 0 f
 X VDD_IO 1 -100 700 200 D 50 50 1 1 W
@@ -233,6 +234,7 @@ F9 "/product-detail/en/stmicroelectronics/LIS2HH12TR/497-15069-1-ND/5043075" 200
 F10 "ACCELEROMETER 2-8G I2C/SPI 12LGA" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "LIS3DSHTR" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -400 300 300 -400 0 1 0 f
 X SCL/SPC 1 -600 100 200 R 50 50 1 1 I
@@ -293,7 +295,7 @@ ENDDEF
 DEF ADXL335BCPZ-RL7 U 0 40 Y Y 1 F N
 F0 "U" -250 450 60 H V C C N N
 F1 "ADXL335BCPZ-RL7" 700 -600 60 H V C C N N
-F2 "digikey-footprints:LFQFN-16-1EP_3x3mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:LFQFN-16-1EP_4x4mm" 200 200 60 H I L C N N
 F3 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf" 200 300 60 H I L C N N
 F4 "ADXL335BCPZ-RL7CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ADXL335BCPZ-RL7" 200 500 60 H I L CNN "MPN"
@@ -304,6 +306,7 @@ F9 "/product-detail/en/analog-devices-inc/ADXL335BCPZ-RL7/ADXL335BCPZ-RL7CT-ND/1
 F10 "ACCELEROMETER 3G ANALOG 16LFCSP" 200 1000 60 H I L CNN "Description"
 F11 "Analog Devices Inc." 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "ADXL337BCPZ-RL7" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -300 400 300 -500 0 1 0 f
 X NC 1 -500 -200 200 R 50 50 1 1 N
@@ -326,11 +329,11 @@ X ~ 17 500 -100 200 L 50 50 1 1 U
 ENDDRAW
 ENDDEF
 #
-# ADXL337BCPZ-RL7
+# ADXL337BCPZ-RL7_NRND
 #
-DEF ADXL337BCPZ-RL7 U 0 40 Y Y 1 F N
+DEF ADXL337BCPZ-RL7_NRND U 0 40 Y Y 1 F N
 F0 "U" -200 550 60 H V C C N N
-F1 "ADXL337BCPZ-RL7" 800 -800 60 H V C C N N
+F1 "ADXL337BCPZ-RL7_NRND" 800 -800 60 H V C C N N
 F2 "digikey-footprints:LFQFN-16-1EP_3x3mm" 200 200 60 H I L C N N
 F3 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL337.pdf" 200 300 60 H I L C N N
 F4 "ADXL337BCPZ-RL7CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -339,9 +342,10 @@ F6 "Sensors, Transducers" 200 600 60 H I L CNN "Category"
 F7 "Motion Sensors - Accelerometers" 200 700 60 H I L CNN "Family"
 F8 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL337.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/analog-devices-inc/ADXL337BCPZ-RL7/ADXL337BCPZ-RL7CT-ND/3042473" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "ACCELEROMETER 3G ANALOG 16LFCSP" 200 1000 60 H I L CNN "Description"
+F10 "ACCELEROMETER 3G ANALOG 16LFCSP. Replaced by ADXL335BCPZ-RL7: different pins. Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm" 200 1000 60 H I L CNN "Description"
 F11 "Analog Devices Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "ADXL335BCPZ-RL7 (different pins). Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X RES 1 -100 -700 200 U 50 50 1 1 I
@@ -541,11 +545,11 @@ X GND 16 200 -700 200 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# ADXL377BCPZ-RL7
+# ADXL377BCPZ-RL7_Obsolete
 #
-DEF ADXL377BCPZ-RL7 U 0 40 Y Y 1 F N
+DEF ADXL377BCPZ-RL7_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -250 550 60 H V C C N N
-F1 "ADXL377BCPZ-RL7" 800 -800 60 H V C C N N
+F1 "ADXL377BCPZ-RL7_Obsolete" 800 -800 60 H V C C N N
 F2 "digikey-footprints:LFQFN-16-1EP_3x3mm" 200 200 60 H I L C N N
 F3 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL377.pdf" 200 300 60 H I L C N N
 F4 "ADXL377BCPZ-RL7CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -556,7 +560,7 @@ F8 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL377.
 F9 "/product-detail/en/analog-devices-inc/ADXL377BCPZ-RL7/ADXL377BCPZ-RL7CT-ND/3678489" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCEL 200G ANALOG 16LFCSP" 200 1000 60 H I L CNN "Description"
 F11 "Analog Devices Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X RES 1 -500 400 200 R 50 50 1 1 I
@@ -610,11 +614,11 @@ X RES 10 -100 -500 200 U 50 50 1 1 W
 ENDDRAW
 ENDDEF
 #
-# MMA8451QR1
+# MMA8451QR1_Obsolete
 #
-DEF MMA8451QR1 U 0 40 Y Y 1 F N
+DEF MMA8451QR1_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 550 60 H V C C N N
-F1 "MMA8451QR1" 700 -800 60 H V C C N N
+F1 "MMA8451QR1_Obsolete" 700 -800 60 H V C C N N
 F2 "digikey-footprints:VQFN-16_3x3mm" 200 200 60 H I L C N N
 F3 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8451Q.pdf" 200 300 60 H I L C N N
 F4 "MMA8451QR1CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -625,7 +629,7 @@ F8 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8451Q.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MMA8451QR1/MMA8451QR1CT-ND/3524270" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCELEROMETER 2-8G I2C 16QFN" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X VDDIO 1 100 700 200 D 50 50 1 1 W
@@ -647,11 +651,11 @@ X NC 16 -500 -400 200 R 50 50 1 1 N
 ENDDRAW
 ENDDEF
 #
-# MMA8451QT
+# MMA8451QT_Obsolete
 #
-DEF MMA8451QT U 0 40 Y Y 1 F N
+DEF MMA8451QT_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 550 60 H V C C N N
-F1 "MMA8451QT" 700 -800 60 H V C C N N
+F1 "MMA8451QT_Obsolete" 700 -800 60 H V C C N N
 F2 "digikey-footprints:VQFN-16_3x3mm" 200 200 60 H I L C N N
 F3 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8451Q.pdf" 200 300 60 H I L C N N
 F4 "MMA8451QT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -662,7 +666,7 @@ F8 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8451Q.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MMA8451QT/MMA8451QT-ND/2444755" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCELEROMETER 2-8G I2C 16QFN" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X VDDIO 1 100 700 200 D 50 50 1 1 W
@@ -684,11 +688,11 @@ X NC 16 -500 -400 200 R 50 50 1 1 N
 ENDDRAW
 ENDDEF
 #
-# MMA8452QR1
+# MMA8452QR1_Obsolete
 #
-DEF MMA8452QR1 U 0 40 Y Y 1 F N
+DEF MMA8452QR1_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 550 60 H V C C N N
-F1 "MMA8452QR1" 800 -800 60 H V C C N N
+F1 "MMA8452QR1_Obsolete" 800 -800 60 H V C C N N
 F2 "digikey-footprints:VQFN-16_3x3mm" 200 200 60 H I L C N N
 F3 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8452Q.pdf" 200 300 60 H I L C N N
 F4 "MMA8452QR1CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -699,7 +703,7 @@ F8 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8452Q.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MMA8452QR1/MMA8452QR1CT-ND/3524271" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCELEROMETER 2-8G I2C 16QFN" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X VDDIO 1 100 700 200 D 50 50 1 1 W
@@ -721,11 +725,11 @@ X NC 16 -500 -400 200 R 50 50 1 1 N
 ENDDRAW
 ENDDEF
 #
-# MMA8452QT
+# MMA8452QT_Obsolete
 #
-DEF MMA8452QT U 0 40 Y Y 1 F N
+DEF MMA8452QT_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 550 60 H V C C N N
-F1 "MMA8452QT" 700 -800 60 H V C C N N
+F1 "MMA8452QT_Obsolete" 700 -800 60 H V C C N N
 F2 "digikey-footprints:VQFN-16_3x3mm" 200 200 60 H I L C N N
 F3 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8452Q.pdf" 200 300 60 H I L C N N
 F4 "MMA8452QT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -736,7 +740,7 @@ F8 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8452Q.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MMA8452QT/MMA8452QT-ND/2444756" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCELEROMETER 2-8G I2C 16QFN" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X VDDIO 1 100 700 200 D 50 50 1 1 W
@@ -758,11 +762,11 @@ X NC 16 -500 -400 200 R 50 50 1 1 N
 ENDDRAW
 ENDDEF
 #
-# MMA8652FCR1
+# MMA8652FCR1_Obsolete
 #
-DEF MMA8652FCR1 U 0 40 Y Y 1 F N
+DEF MMA8652FCR1_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 350 60 H V C C N N
-F1 "MMA8652FCR1" 700 -600 60 H V C C N N
+F1 "MMA8652FCR1_Obsolete" 700 -600 60 H V C C N N
 F2 "digikey-footprints:DFN-10_2x2mm" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MMA8652FC.pdf" 200 300 60 H I L C N N
 F4 "MMA8652FCR1CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -773,7 +777,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/NXP%20PDFs/MMA8652FC.pdf" 200 80
 F9 "/product-detail/en/nxp-usa-inc/MMA8652FCR1/MMA8652FCR1CT-ND/3831434" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCELEROMETER 2-8G I2C 10DFN" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 300 400 -300 0 1 0 f
 X VDD 1 0 400 100 D 50 50 1 1 I
@@ -789,11 +793,11 @@ X SDA 10 -400 -100 100 R 50 50 1 1 B
 ENDDRAW
 ENDDEF
 #
-# MMA8653FCR1
+# MMA8653FCR1_Obsolete
 #
-DEF MMA8653FCR1 U 0 40 Y Y 1 F N
+DEF MMA8653FCR1_Obsolete U 0 40 Y Y 1 F N
 F0 "U" -200 350 60 H V C C N N
-F1 "MMA8653FCR1" 700 -600 60 H V C C N N
+F1 "MMA8653FCR1_Obsolete" 700 -600 60 H V C C N N
 F2 "digikey-footprints:DFN-10_2x2mm" 200 200 60 H I L C N N
 F3 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8653FC.pdf" 200 300 60 H I L C N N
 F4 "MMA8653FCR1CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -804,7 +808,7 @@ F8 "http://cache.freescale.com/files/sensors/doc/data_sheet/MMA8653FC.pdf" 200 8
 F9 "/product-detail/en/nxp-usa-inc/MMA8653FCR1/MMA8653FCR1CT-ND/3831441" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "ACCELEROMETER 2-8G I2C 10DFN" 200 1000 60 H I L CNN "Description"
 F11 "NXP USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 300 400 -300 0 1 0 f
 X VDD 1 0 500 200 D 50 50 1 1 W

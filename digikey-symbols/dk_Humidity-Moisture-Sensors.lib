@@ -104,11 +104,11 @@ X EP 7 0 -200 100 U 50 50 1 1 w
 ENDDRAW
 ENDDEF
 #
-# HIH-4030-001
+# HIH-4030-001_Obsolete
 #
-DEF HIH-4030-001 U 0 20 Y Y 1 F N
+DEF HIH-4030-001_Obsolete U 0 20 Y Y 1 F N
 F0 "U" 200 350 60 H V C C N N
-F1 "HIH-4030-001" 100 450 60 H V L C N N
+F1 "HIH-4030-001_Obsolete" 100 450 60 H V L C N N
 F2 "digikey-footprints:Humidity_HIH-4030" 200 200 60 H I L C N N
 F3 "http://sensing.honeywell.com/index.php/ci_id/51625/la_id/1/document/1/re_id/0" 200 300 60 H I L C N N
 F4 "480-3166-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -119,7 +119,7 @@ F8 "http://sensing.honeywell.com/index.php/ci_id/51625/la_id/1/document/1/re_id/
 F9 "/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH-4030-001/480-3166-1-ND/1886071" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SENSOR HUMIDITY 5V ANLG 3.5% SMD" 200 1000 60 H I L CNN "Description"
 F11 "Honeywell Sensing and Productivity Solutions" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S 300 300 -100 -100 0 1 0 f
 X GND 1 0 -200 100 U 50 50 1 1 W
@@ -129,11 +129,11 @@ X PAD 4 100 -200 100 U 50 50 1 1 U
 ENDDRAW
 ENDDEF
 #
-# HIH6130-021-001
+# HIH6130-021-001_Obsolete
 #
-DEF HIH6130-021-001 U 0 20 Y Y 1 F N
+DEF HIH6130-021-001_Obsolete U 0 20 Y Y 1 F N
 F0 "U" -250 350 60 H V C C N N
-F1 "HIH6130-021-001" -100 450 60 H V R C N N
+F1 "HIH6130-021-001_Obsolete" -100 450 60 H V R C N N
 F2 "digikey-footprints:Humidity_HIH61xx" 200 200 60 H I L C N N
 F3 "https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-product-sheet-009059-6-en.pdf" 200 300 60 H I L C N N
 F4 "480-3651-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -144,7 +144,7 @@ F8 "https://sensing.honeywell.com/honeywell-sensing-humidicon-hih6100-series-pro
 F9 "/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH6130-021-001/480-3651-1-ND/2704704" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "SENSOR HUMID/TEMP 5V I2C 4% SMD" 200 1000 60 H I L CNN "Description"
 F11 "Honeywell Sensing and Productivity Solutions" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -300 300 300 -100 0 1 0 f
 X Vcore 1 -100 -200 100 U 50 50 1 1 P

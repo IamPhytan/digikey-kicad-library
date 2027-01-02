@@ -266,7 +266,7 @@ ENDDEF
 DEF B3F-1052 S 0 40 Y Y 1 F N
 F0 "S" 0 200 60 H V C C N N
 F1 "B3F-1052" 0 -200 60 H V C C N N
-F2 "digikey-footprints:Switch_Tactile_THT_B3F-1xxx" 200 200 60 H I L C N N
+F2 "digikey-footprints:Switch_Tactile_THT_B3F-1052" 200 200 60 H I L C N N
 F3 "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3f.pdf" 200 300 60 H I L C N N
 F4 "SW405-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "B3F-1052" 200 500 60 H I L CNN "MPN"

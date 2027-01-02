@@ -6,7 +6,7 @@ K 1568-1214-ND
 F https://cdn.sparkfun.com/datasheets/Components/LED/COM-12877.pdf
 $ENDCMP
 #
-$CMP 28086
+$CMP 28086_Obsolete
 D ADDRESS LED MODULE SER RGB 10PK
 K 28086-ND 
 F https://www.parallax.com/sites/default/files/downloads/28085-WS2812B-RGB-LED-Datasheet.pdf

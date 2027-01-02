@@ -164,6 +164,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "500-0643-00-ND Lepton®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "500-0643-00_0_1"
 			(rectangle
 				(start -12.7 12.7)
@@ -940,6 +951,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "500-0659-01-ND Lepton®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "500-0659-01_0_1"
@@ -1720,6 +1742,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "500-0690-00-ND Lepton®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "500-0690-00_0_1"
 			(rectangle
 				(start -12.7 12.7)
@@ -2366,7 +2399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:FLIR_Lepton_Socket_1050281001"
+		(property "Footprint" "digikey-footprints:FLIR_Lepton3_Socket_1050281001"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2496,6 +2529,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "500-0726-01-ND Lepton®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "500-0726-01_1_1"

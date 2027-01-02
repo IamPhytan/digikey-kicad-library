@@ -164,6 +164,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "490-1014-1-ND EMIFIL®, BLM18"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "BLM18AG601SN1D_0_1"
 			(polyline
 				(pts
@@ -402,6 +413,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "490-5216-1-ND EMIFIL®, BLM18"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "BLM18HE152SN1D_0_1"
@@ -644,6 +666,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "490-1037-1-ND EMIFIL®, BLM18"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "BLM18PG121SN1D_0_1"
 			(polyline
 				(pts
@@ -882,6 +915,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "490-5223-1-ND EMIFIL®, BLM18"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "BLM18PG471SN1D_0_1"
@@ -1124,6 +1168,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "490-1054-1-ND EMIFIL®, BLM21"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "BLM21PG221SN1D_0_1"
 			(polyline
 				(pts
@@ -1362,6 +1417,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "490-5988-1-ND EMIFIL®, BLM21"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "BLM21PG331SN1D_0_1"

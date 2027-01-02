@@ -24,7 +24,7 @@ K 475-1077-ND
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2496034/SFH%20213.pdf
 $ENDCMP
 #
-$CMP SFH_229
+$CMP SFH_229_Obsolete
 D SENSOR PHOTODIODE 860NM RADIAL
 K 475-1078-ND 
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2496019/SFH%20229.pdf
@@ -36,7 +36,7 @@ K 475-2579-1-ND
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2496025/SFH%202430.pdf
 $ENDCMP
 #
-$CMP SFH_203_P
+$CMP SFH_203_P_LTB
 D SENSOR PHOTODIODE 850NM RADIAL
 K 475-2649-ND 
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2496046/SFH%20203%20P.pdf
@@ -48,7 +48,7 @@ K 475-2659-1-ND
 F https://media.digikey.com/pdf/Data%20Sheets/Osram%20PDFs/bpw34_spdf.pdf
 $ENDCMP
 #
-$CMP SFH_2701
+$CMP SFH_2701_Obsolete
 D SENSOR PHOTODIODE 820NM 2SMD
 K 475-2967-1-ND 
 F https://dammedia.osram.info/media/resource/hires/osram-dam-2495903/SFH%202701.pdf

@@ -445,7 +445,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BNO055"
+	(symbol "BNO055_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -465,7 +465,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BNO055"
+		(property "Value" "BNO055_NRND"
 			(at -1.27 -1.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -595,7 +595,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -618,7 +618,7 @@
 				)
 			)
 		)
-		(symbol "BNO055_0_1"
+		(symbol "BNO055_NRND_0_1"
 			(rectangle
 				(start -15.24 12.7)
 				(end 15.24 -17.78)
@@ -631,7 +631,7 @@
 				)
 			)
 		)
-		(symbol "BNO055_1_1"
+		(symbol "BNO055_NRND_1_1"
 			(pin no_connect line
 				(at -15.24 -10.16 0)
 				(length 2.54)
@@ -1554,7 +1554,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "LSM6DS3TR"
+	(symbol "LSM6DS3TR_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -1574,7 +1574,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LSM6DS3TR"
+		(property "Value" "LSM6DS3TR_Obsolete"
 			(at 2.9972 -8.9662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1705,7 +1705,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1728,7 +1728,7 @@
 				)
 			)
 		)
-		(symbol "LSM6DS3TR_0_1"
+		(symbol "LSM6DS3TR_Obsolete_0_1"
 			(rectangle
 				(start -7.62 10.16)
 				(end 10.16 -7.62)
@@ -1741,7 +1741,7 @@
 				)
 			)
 		)
-		(symbol "LSM6DS3TR_1_0"
+		(symbol "LSM6DS3TR_Obsolete_1_0"
 			(pin output line
 				(at 12.7 7.62 180)
 				(length 2.54)
@@ -1999,7 +1999,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "LSM9DS1TR"
+	(symbol "LSM9DS1TR_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2019,7 +2019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LSM9DS1TR"
+		(property "Value" "LSM9DS1TR_Obsolete"
 			(at 5.7658 -11.5062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2150,7 +2150,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2173,7 +2173,7 @@
 				)
 			)
 		)
-		(symbol "LSM9DS1TR_0_1"
+		(symbol "LSM9DS1TR_Obsolete_0_1"
 			(rectangle
 				(start -12.7 17.78)
 				(end 12.7 -10.16)
@@ -2186,7 +2186,7 @@
 				)
 			)
 		)
-		(symbol "LSM9DS1TR_1_0"
+		(symbol "LSM9DS1TR_Obsolete_1_0"
 			(pin power_in line
 				(at -5.08 20.32 270)
 				(length 2.54)
@@ -2280,7 +2280,7 @@
 			(pin output line
 				(at 15.24 7.62 180)
 				(length 2.54)
-				(name "SDO_A/G"
+				(name "SDO_M"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3419,6 +3419,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "1428-1019-1-ND MotionTracking™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "MPU-9250_Obsolete_0_1"
 			(rectangle
 				(start -17.78 10.16)
@@ -3832,24 +3843,6 @@
 					)
 				)
 				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin unspecified line
-				(at 5.08 -17.78 180)
-				(length 2.54)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "25"
 					(effects
 						(font
 							(size 1.27 1.27)

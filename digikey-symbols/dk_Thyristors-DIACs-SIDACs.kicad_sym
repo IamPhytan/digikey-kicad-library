@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3_Formed_Leads"
+		(property "Footprint" "digikey-footprints:TO-92-3_Formed_Leads_BS08D"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

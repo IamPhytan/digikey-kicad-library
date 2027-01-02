@@ -2491,7 +2491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:MSOP-10-1EP_W3mm"
+		(property "Footprint" "digikey-footprints:MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

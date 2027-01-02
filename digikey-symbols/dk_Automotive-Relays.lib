@@ -1,11 +1,11 @@
 EESchema-LIBRARY Version 2.3
 #encoding utf-8
 #
-# JSM1-12V-5
+# JSM1-12V-5_Obsolete
 #
-DEF JSM1-12V-5 RLY 0 1 Y N 1 F N
+DEF JSM1-12V-5_Obsolete RLY 0 1 Y N 1 F N
 F0 "RLY" -150 200 60 H V L C N N
-F1 "JSM1-12V-5" 50 -350 60 H V C C N N
+F1 "JSM1-12V-5_Obsolete" 50 -350 60 H V C C N N
 F2 "digikey-footprints:Relay_JSM1-12V-5" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Panasonic%20Electric%20Works%20PDFs/JS-M_Series_Rev_Dec_2011.pdf" 200 300 60 H I L C N N
 F4 "255-1240-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -16,7 +16,7 @@ F8 "https://media.digikey.com/pdf/Data%20Sheets/Panasonic%20Electric%20Works%20P
 F9 "/product-detail/en/panasonic-electric-works/JSM1-12V-5/255-1240-ND/274764" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "RELAY AUTOMOTIVE SPDT 15A 12V" 200 1000 60 H I L CNN "Description"
 F11 "Panasonic Electric Works" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 A -88 -37 62 -1265 -528 0 1 0 N -125 -87 -50 -87
 A -87 -137 62 535 1272 0 1 0 N -50 -87 -125 -87

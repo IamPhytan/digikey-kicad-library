@@ -6,7 +6,7 @@ K CD2320-B11000CT-ND
 F https://media.digikey.com/pdf/Data%20Sheets/Bourns%20PDFs/CD2320-B1.pdf
 $ENDCMP
 #
-$CMP DF04M
+$CMP DF04M_Obsolete
 D BRIDGE RECT 1P 400V 1.5A 4DIP
 K DF04M-ND 
 F https://www.onsemi.com/pub/Collateral/DF10M-D.pdf

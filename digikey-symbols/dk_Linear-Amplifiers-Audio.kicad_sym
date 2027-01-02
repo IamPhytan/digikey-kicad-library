@@ -2013,6 +2013,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "LM3886T/NOPB-ND Overture™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "LM3886T_NOPB_0_1"
 			(rectangle
 				(start -7.62 2.54)

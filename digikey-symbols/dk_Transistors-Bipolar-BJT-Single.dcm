@@ -348,7 +348,7 @@ K BC557BTACT-ND
 F https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf
 $ENDCMP
 #
-$CMP BC560CTA
+$CMP BC560CTA_Obsolete
 D TRANS PNP 45V 0.1A TO-92
 K BC560CTACT-ND 
 F https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf
@@ -384,7 +384,7 @@ K FMMT493CT-ND
 F https://www.diodes.com/assets/Datasheets/FMMT493.pdf
 $ENDCMP
 #
-$CMP KSA1220AYS
+$CMP KSA1220AYS_Obsolete
 D TRANS PNP 160V 1.2A TO-126
 K KSA1220AYSFS-ND 
 F https://www.onsemi.com/pub/Collateral/KSA1220A-D.pdf
@@ -463,14 +463,14 @@ F https://www.diodes.com/assets/Datasheets/ds30041.pdf
 $ENDCMP
 #
 $CMP MMBT2222A_Obsolete
-D TRANS NPN 40V 1A SOT-23
+D TRANS NPN 40V 1A SOT-23. Replaced by MMBT2222ALT1G: same footprint and pins. 0.6 A continuous instead of 1 A
 K MMBT2222AFSCT-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/Fairchild%20PDFs/MMBT2222A.pdf
 $ENDCMP
 #
 $CMP MMBT2222ALT1G
 D TRANS NPN 40V 0.6A SOT23
-K MMBT2222ALT1GOSCT-ND Automotive, AEC-Q101
+K MMBT2222ALT1GOSCT-ND Automotive, AEC-Q101 MMBT2222A
 F http://www.onsemi.com/pub/Collateral/MMBT2222LT1-D.PDF
 $ENDCMP
 #
@@ -505,14 +505,14 @@ F https://www.mccsemi.com/pdf/Products/MMBT2907A(SOT-23).pdf
 $ENDCMP
 #
 $CMP MMBT2907A_Obsolete
-D TRANS PNP 60V 0.8A SOT-23
+D TRANS PNP 60V 0.8A SOT-23. Replaced by MMBT2907ALT1G: same footprint and pins. 0.6 A continuous instead of 0.8 A
 K MMBT2907AFSCT-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/PN2907A,MMBT2907A,PZT2907A.pdf
 $ENDCMP
 #
 $CMP MMBT2907ALT1G
 D TRANS PNP 60V 0.6A SOT23
-K MMBT2907ALT1GOSCT-ND 
+K MMBT2907ALT1GOSCT-ND  MMBT2907A
 F http://www.onsemi.com/pub/Collateral/MMBT2907ALT1-D.PDF
 $ENDCMP
 #
@@ -523,14 +523,14 @@ F https://www.diodes.com/assets/Datasheets/ds30036.pdf
 $ENDCMP
 #
 $CMP MMBT3904_Obsolete
-D TRANS NPN 40V 0.2A SOT-23
+D TRANS NPN 40V 0.2A SOT-23. Replaced by MMBT3904LT1G: same footprint and pins
 K MMBT3904FSCT-ND 
 F https://www.onsemi.com/pub/Collateral/PZT3904-D.pdf
 $ENDCMP
 #
 $CMP MMBT3904LT1G
 D TRANS NPN 40V 0.2A SOT23
-K MMBT3904LT1GOSCT-ND 
+K MMBT3904LT1GOSCT-ND  MMBT3904
 F http://www.onsemi.com/pub/Collateral/MMBT3904LT1-D.PDF
 $ENDCMP
 #
@@ -565,14 +565,14 @@ F https://www.mccsemi.com/pdf/Products/MMBT3906(SOT-23).pdf
 $ENDCMP
 #
 $CMP MMBT3906_Obsolete
-D TRANS PNP 40V 0.2A SOT-23
+D TRANS PNP 40V 0.2A SOT-23. Replaced by MMBT3906LT1G: same footprint and pins
 K MMBT3906FSCT-ND 
 F https://www.onsemi.com/pub/Collateral/2N3906-D.pdf
 $ENDCMP
 #
 $CMP MMBT3906LT1G
 D TRANS PNP 40V 0.2A SOT23
-K MMBT3906LT1GOSCT-ND 
+K MMBT3906LT1GOSCT-ND  MMBT3906
 F http://www.onsemi.com/pub/Collateral/MMBT3906LT1-D.PDF
 $ENDCMP
 #
@@ -583,26 +583,26 @@ F https://www.diodes.com/assets/Datasheets/ds30039.pdf
 $ENDCMP
 #
 $CMP MMBT4401_Obsolete
-D TRANS NPN 40V 0.6A SOT-23
+D TRANS NPN 40V 0.6A SOT-23. Replaced by MMBT4401LT1G: same footprint and pins
 K MMBT4401FSCT-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/2N4401_MMBT4401.pdf
 $ENDCMP
 #
 $CMP MMBT4401LT1G
 D TRANS NPN 40V 0.6A SOT23
-K MMBT4401LT1GOSCT-ND 
+K MMBT4401LT1GOSCT-ND  MMBT4401
 F http://www.onsemi.com/pub/Collateral/MMBT4401LT1-D.PDF
 $ENDCMP
 #
 $CMP MMBT4403_Obsolete
-D TRANS PNP 40V 0.6A SOT-23
+D TRANS PNP 40V 0.6A SOT-23. Replaced by MMBT4403LT1G: same footprint and pins
 K MMBT4403FSCT-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/Fairchild%20PDFs/MMBT4403.pdf
 $ENDCMP
 #
 $CMP MMBT4403LT1G
 D TRANS PNP 40V 0.6A SOT23
-K MMBT4403LT1GOSCT-ND 
+K MMBT4403LT1GOSCT-ND  MMBT4403
 F http://www.onsemi.com/pub/Collateral/MMBT4403LT1-D.PDF
 $ENDCMP
 #
@@ -613,14 +613,14 @@ F http://www.onsemi.com/pub/Collateral/MMBT5550LT1-D.PDF
 $ENDCMP
 #
 $CMP MMBTA06_Obsolete
-D TRANS NPN 80V 0.5A SOT-23
+D TRANS NPN 80V 0.5A SOT-23. Replaced by MMBTA06LT1G: same footprint and pins
 K MMBTA06FSCT-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/MPSA06,MMBTA06,PZTA06.pdf
 $ENDCMP
 #
 $CMP MMBTA06LT1G
 D TRANS NPN 80V 0.5A SOT23
-K MMBTA06LT1GOSCT-ND 
+K MMBTA06LT1GOSCT-ND  MMBTA06
 F http://www.onsemi.com/pub/Collateral/MMBTA05LT1-D.PDF
 $ENDCMP
 #
@@ -648,7 +648,7 @@ K MPSA06-ND
 F https://www.onsemi.com/pub/Collateral/MPSA05-D.PDF
 $ENDCMP
 #
-$CMP MPSA42-AP
+$CMP MPSA42-AP_Obsolete
 D TRANS NPN 300V 0.625A TO-92
 K MPSA42-APMSCT-ND 
 F https://www.mccsemi.com/pdf/Products/MPSA42~MPSA43(TO-92).pdf
@@ -666,7 +666,7 @@ K MPSA56-APMSCT-ND
 F https://www.mccsemi.com/pdf/Products/MPSA55-MPSA56(TO-92).pdf
 $ENDCMP
 #
-$CMP MPSA92-AP
+$CMP MPSA92-AP_Obsolete
 D TRANS PNP 300V 0.3A TO-92
 K MPSA92-APMSCT-ND 
 F https://www.mccsemi.com/pdf/Products/MPSA92(TO-92).pdf
@@ -696,7 +696,7 @@ K PN2222ATFCT-ND
 F https://www.onsemi.com/pub/Collateral/PN2222A-D.pdf
 $ENDCMP
 #
-$CMP PN2907A-AP
+$CMP PN2907A-AP_Obsolete
 D TRANS PNP 60V 0.6A TO92
 K PN2907A-APCT-ND 
 F https://www.mccsemi.com/pdf/Products/PN2907A(TO-92).pdf
@@ -715,14 +715,14 @@ F https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/PN2222A,
 $ENDCMP
 #
 $CMP TIP120488_Obsolete
-D TRANS NPN DARL 60V 5A TO-220
+D TRANS NPN DARL 60V 5A TO-220. Replaced by TIP120G: same footprint and pins
 K TIP120-ND 
 F https://www.onsemi.com/pub/Collateral/TIP122-D.PDF
 $ENDCMP
 #
 $CMP TIP120G
 D TRANS NPN DARL 60V 5A TO220AB
-K TIP120GOS-ND 
+K TIP120GOS-ND  TIP120
 F https://www.onsemi.com/pub/Collateral/TIP120-D.PDF
 $ENDCMP
 #

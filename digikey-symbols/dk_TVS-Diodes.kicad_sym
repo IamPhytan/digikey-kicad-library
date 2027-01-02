@@ -2119,7 +2119,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PESD1CAN-UX"
+	(symbol "PESD1CAN-UX_NRND"
 		(pin_names
 			(offset 0)
 		)
@@ -2139,7 +2139,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD1CAN-UX"
+		(property "Value" "PESD1CAN-UX_NRND"
 			(at 1.27 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2269,7 +2269,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2292,7 +2292,7 @@
 				)
 			)
 		)
-		(symbol "PESD1CAN-UX_0_1"
+		(symbol "PESD1CAN-UX_NRND_0_1"
 			(rectangle
 				(start -5.08 5.08)
 				(end 5.461 -5.08)
@@ -2544,7 +2544,7 @@
 				)
 			)
 		)
-		(symbol "PESD1CAN-UX_1_1"
+		(symbol "PESD1CAN-UX_NRND_1_1"
 			(pin bidirectional line
 				(at -12.7 2.54 0)
 				(length 5.08)
@@ -2602,7 +2602,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PESD1CAN_215"
+	(symbol "PESD1CAN_215_NRND"
 		(pin_names
 			(offset 0)
 		)
@@ -2622,7 +2622,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD1CAN_215"
+		(property "Value" "PESD1CAN_215_NRND"
 			(at 0 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2752,7 +2752,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2775,7 +2775,7 @@
 				)
 			)
 		)
-		(symbol "PESD1CAN_215_0_1"
+		(symbol "PESD1CAN_215_NRND_0_1"
 			(rectangle
 				(start -5.08 5.08)
 				(end 5.08 -5.08)
@@ -3075,7 +3075,7 @@
 				)
 			)
 		)
-		(symbol "PESD1CAN_215_1_1"
+		(symbol "PESD1CAN_215_NRND_1_1"
 			(pin passive line
 				(at -7.62 2.54 0)
 				(length 2.54)
@@ -3133,7 +3133,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PESD2CAN_215"
+	(symbol "PESD2CAN_215_NRND"
 		(pin_names
 			(offset 0)
 		)
@@ -3153,7 +3153,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PESD2CAN_215"
+		(property "Value" "PESD2CAN_215_NRND"
 			(at 0 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3283,7 +3283,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3306,7 +3306,7 @@
 				)
 			)
 		)
-		(symbol "PESD2CAN_215_0_1"
+		(symbol "PESD2CAN_215_NRND_0_1"
 			(rectangle
 				(start -5.08 5.08)
 				(end 4.826 -5.08)
@@ -3606,7 +3606,7 @@
 				)
 			)
 		)
-		(symbol "PESD2CAN_215_1_1"
+		(symbol "PESD2CAN_215_NRND_1_1"
 			(pin bidirectional line
 				(at -7.62 2.54 0)
 				(length 2.54)
@@ -3694,7 +3694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:ESD_0603_PGB1010603MR"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3824,6 +3824,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "F2594CT-ND PulseGuard® PGB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PGB1010603MR_0_1"
@@ -4656,6 +4667,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "RCLAMP0504SCT-ND RailClamp®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RCLAMP0504S_TCT_0_1"
@@ -5505,6 +5527,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "RCLAMP0524PACT-ND RailClamp®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RCLAMP0524PATCT_0_1"
@@ -6476,6 +6509,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "RCLAMP0524PCT-ND RailClamp®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RCLAMP0524P_TCT_NRND_0_1"
@@ -7993,6 +8037,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "F2715CT-ND SP05, SPA®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "SP0503BAHTG_0_1"
 			(polyline
 				(pts
@@ -8408,6 +8463,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "SRV05-4CT-ND RailClamp®, SR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "SRV05-4_TCT_0_1"

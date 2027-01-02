@@ -483,6 +483,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "497-3122-5-ND Snubberless™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "BTA16-600BWRG_0_1"
 			(polyline
 				(pts

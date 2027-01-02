@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.4
 DEF A19470-ND U 0 40 Y Y 1 F N
 F0 "U" -100 50 50 H V R CNN
 F1 "A19470-ND" 100 -150 50 H V C CNN
-F2 "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm" 300 300 60 H I L CNN
+F2 "digikey-footprints:PinHeader_1x3_P2.54mm_640456-3" 300 300 60 H I L CNN
 F3 "" 0 -200 60 H I C CNN
 DRAW
 S -50 0 250 -100 1 1 0 f

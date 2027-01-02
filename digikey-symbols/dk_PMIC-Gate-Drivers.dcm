@@ -12,7 +12,7 @@ K FAN3111ESXCT-ND
 F https://www.onsemi.com/pub/Collateral/FAN3111E-D.pdf
 $ENDCMP
 #
-$CMP IR2110PBF
+$CMP IR2110PBF_NRND
 D IC DRIVER HIGH/LOW SIDE 14DIP
 K IR2110PBF-ND 
 F https://www.infineon.com/dgdl/ir2110.pdf?fileId=5546d462533600a4015355c80333167e

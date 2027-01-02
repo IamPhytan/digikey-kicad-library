@@ -2182,7 +2182,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2200,7 +2200,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4450,7 +4450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:TO-92-3"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8864,7 +8864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-220-3"
+		(property "Footprint" "digikey-footprints:TO-220-3_Isolated"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9179,7 +9179,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:TO-3P-5_2-21F1A"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10126,7 +10126,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:TO-3P-5_2-21F1A"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12969,7 +12969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOT-23-3"
+		(property "Footprint" "digikey-footprints:TO-92-3_Formed_Leads"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13208,7 +13208,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13244,7 +13244,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13885,7 +13885,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BC560CTA"
+	(symbol "BC560CTA_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -13904,7 +13904,7 @@
 				)
 			)
 		)
-		(property "Value" "BC560CTA"
+		(property "Value" "BC560CTA_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14034,7 +14034,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14057,7 +14057,7 @@
 				)
 			)
 		)
-		(symbol "BC560CTA_0_1"
+		(symbol "BC560CTA_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -14142,7 +14142,7 @@
 				)
 			)
 		)
-		(symbol "BC560CTA_1_1"
+		(symbol "BC560CTA_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 -5.08 90)
 				(length 2.54)
@@ -14486,7 +14486,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -14504,7 +14504,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16679,7 +16679,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16697,7 +16697,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17673,7 +17673,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "KSA1220AYS"
+	(symbol "KSA1220AYS_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -17692,7 +17692,7 @@
 				)
 			)
 		)
-		(property "Value" "KSA1220AYS"
+		(property "Value" "KSA1220AYS_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17822,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17845,7 +17845,7 @@
 				)
 			)
 		)
-		(symbol "KSA1220AYS_0_1"
+		(symbol "KSA1220AYS_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -17930,7 +17930,7 @@
 				)
 			)
 		)
-		(symbol "KSA1220AYS_1_1"
+		(symbol "KSA1220AYS_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -19223,7 +19223,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -19241,7 +19241,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -20544,7 +20544,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOT-23-3"
+		(property "Footprint" "digikey-footprints:TO-220-3"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22570,7 +22570,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT2222ALT1GOSCT-ND Automotive, AEC-Q101"
+		(property "Replaces" "MMBT2222A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT2222ALT1GOSCT-ND Automotive, AEC-Q101 MMBT2222A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23094,7 +23106,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 40V 1A SOT-23"
+		(property "Description" "TRANS NPN 40V 1A SOT-23. Replaced by MMBT2222ALT1G: same footprint and pins. 0.6 A continuous instead of 1 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23191,6 +23203,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT2222ALT1G (same footprint and pins). 0.6 A continuous instead of 1 A"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23958,7 +23982,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -23976,7 +24000,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24273,7 +24297,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24291,7 +24315,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24463,7 +24487,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT2907ALT1GOSCT-ND"
+		(property "Replaces" "MMBT2907A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT2907ALT1GOSCT-ND MMBT2907A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24588,7 +24624,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24606,7 +24642,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24670,7 +24706,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS PNP 60V 0.8A SOT-23"
+		(property "Description" "TRANS PNP 60V 0.8A SOT-23. Replaced by MMBT2907ALT1G: same footprint and pins. 0.6 A continuous instead of 0.8 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24767,6 +24803,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT2907ALT1G (same footprint and pins). 0.6 A continuous instead of 0.8 A"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24903,7 +24951,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24921,7 +24969,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25726,7 +25774,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT3904LT1GOSCT-ND"
+		(property "Replaces" "MMBT3904"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT3904LT1GOSCT-ND MMBT3904"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26882,7 +26942,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 40V 0.2A SOT-23"
+		(property "Description" "TRANS NPN 40V 0.2A SOT-23. Replaced by MMBT3904LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26979,6 +27039,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT3904LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27173,7 +27245,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-3P-5"
+		(property "Footprint" "digikey-footprints:SOT-23-3"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27430,7 +27502,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27448,7 +27520,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27745,7 +27817,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27763,7 +27835,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27935,7 +28007,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT3906LT1GOSCT-ND"
+		(property "Replaces" "MMBT3906"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT3906LT1GOSCT-ND MMBT3906"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28142,7 +28226,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS PNP 40V 0.2A SOT-23"
+		(property "Description" "TRANS PNP 40V 0.2A SOT-23. Replaced by MMBT3906LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28239,6 +28323,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT3906LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28375,7 +28471,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -28393,7 +28489,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -28882,7 +28978,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT4401LT1GOSCT-ND"
+		(property "Replaces" "MMBT4401"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT4401LT1GOSCT-ND MMBT4401"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29090,7 +29198,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 40V 0.6A SOT-23"
+		(property "Description" "TRANS NPN 40V 0.6A SOT-23. Replaced by MMBT4401LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29187,6 +29295,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT4401LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29513,7 +29633,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT4403LT1GOSCT-ND"
+		(property "Replaces" "MMBT4403"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT4403LT1GOSCT-ND MMBT4403"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29720,7 +29852,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS PNP 40V 0.6A SOT-23"
+		(property "Description" "TRANS PNP 40V 0.6A SOT-23. Replaced by MMBT4403LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29817,6 +29949,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT4403LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29953,7 +30097,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -29971,7 +30115,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -30460,7 +30604,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBTA06LT1GOSCT-ND"
+		(property "Replaces" "MMBTA06"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBTA06LT1GOSCT-ND MMBTA06"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30668,7 +30824,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 80V 0.5A SOT-23"
+		(property "Description" "TRANS NPN 80V 0.5A SOT-23. Replaced by MMBTA06LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30765,6 +30921,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBTA06LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32510,7 +32678,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MPSA42-AP"
+	(symbol "MPSA42-AP_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -32530,7 +32698,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MPSA42-AP"
+		(property "Value" "MPSA42-AP_Obsolete"
 			(at 5.2324 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32660,7 +32828,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32683,7 +32851,7 @@
 				)
 			)
 		)
-		(symbol "MPSA42-AP_0_1"
+		(symbol "MPSA42-AP_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -32768,7 +32936,7 @@
 				)
 			)
 		)
-		(symbol "MPSA42-AP_1_1"
+		(symbol "MPSA42-AP_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 -5.08 90)
 				(length 2.54)
@@ -33141,7 +33309,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MPSA92-AP"
+	(symbol "MPSA92-AP_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -33160,7 +33328,7 @@
 				)
 			)
 		)
-		(property "Value" "MPSA92-AP"
+		(property "Value" "MPSA92-AP_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33290,7 +33458,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33313,7 +33481,7 @@
 				)
 			)
 		)
-		(symbol "MPSA92-AP_0_1"
+		(symbol "MPSA92-AP_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -33398,7 +33566,7 @@
 				)
 			)
 		)
-		(symbol "MPSA92-AP_1_1"
+		(symbol "MPSA92-AP_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -34058,7 +34226,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -34076,7 +34244,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35351,7 +35519,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "PN2907A-AP"
+	(symbol "PN2907A-AP_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -35370,7 +35538,7 @@
 				)
 			)
 		)
-		(property "Value" "PN2907A-AP"
+		(property "Value" "PN2907A-AP_Obsolete"
 			(at 5.08 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35500,7 +35668,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35523,7 +35691,7 @@
 				)
 			)
 		)
-		(symbol "PN2907A-AP_0_1"
+		(symbol "PN2907A-AP_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 0) (xy -2.54 0)
@@ -35608,7 +35776,7 @@
 				)
 			)
 		)
-		(symbol "PN2907A-AP_1_1"
+		(symbol "PN2907A-AP_Obsolete_1_1"
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -36327,7 +36495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-220-3"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36983,7 +37151,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN DARL 60V 5A TO-220"
+		(property "Description" "TRANS NPN DARL 60V 5A TO-220. Replaced by TIP120G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37080,6 +37248,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "TIP120G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37407,7 +37587,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "TIP120GOS-ND"
+		(property "Replaces" "TIP120 (onsemi)"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "TIP120GOS-ND TIP120"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38144,7 +38336,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -38162,7 +38354,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -38180,7 +38372,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -39482,7 +39674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92-3_E-Line_ZTX450"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

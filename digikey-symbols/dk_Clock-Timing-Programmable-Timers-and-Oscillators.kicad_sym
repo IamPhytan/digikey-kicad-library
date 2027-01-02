@@ -1503,6 +1503,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "296-1336-1-ND LinCMOS™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "TLC555CDR_0_1"
 			(rectangle
 				(start -8.89 5.08)
@@ -1825,6 +1836,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "296-1857-5-ND LinCMOS™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "TLC555CP_0_1"

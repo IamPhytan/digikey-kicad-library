@@ -1787,7 +1787,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "ATWINC1500-MR210PB-ND"
+		(property "Replaces" "MRF24WG0MA-I/RM"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATWINC1500-MR210PB-ND MRF24WG0MA-I/RM"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2341,7 +2353,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BC118_1103394"
+	(symbol "BC118_1103394_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2361,7 +2373,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC118_1103394"
+		(property "Value" "BC118_1103394_Obsolete"
 			(at -1.1938 14.0716 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2492,7 +2504,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2515,7 +2527,7 @@
 				)
 			)
 		)
-		(symbol "BC118_1103394_0_1"
+		(symbol "BC118_1103394_Obsolete_0_1"
 			(rectangle
 				(start -20.32 12.7)
 				(end 17.78 -20.32)
@@ -2528,7 +2540,7 @@
 				)
 			)
 		)
-		(symbol "BC118_1103394_1_1"
+		(symbol "BC118_1103394_Obsolete_1_1"
 			(pin power_in line
 				(at -17.78 -22.86 90)
 				(length 2.54)
@@ -3162,7 +3174,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BC127-1103383"
+	(symbol "BC127-1103383_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -3182,7 +3194,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BC127-1103383"
+		(property "Value" "BC127-1103383_Obsolete"
 			(at 10.795 -39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3313,7 +3325,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,7 +3348,7 @@
 				)
 			)
 		)
-		(symbol "BC127-1103383_0_1"
+		(symbol "BC127-1103383_Obsolete_0_1"
 			(rectangle
 				(start -15.24 15.24)
 				(end 20.32 -38.1)
@@ -3349,7 +3361,7 @@
 				)
 			)
 		)
-		(symbol "BC127-1103383_1_1"
+		(symbol "BC127-1103383_Obsolete_1_1"
 			(pin power_in line
 				(at -5.08 -40.64 90)
 				(length 2.54)
@@ -4271,7 +4283,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BL600-SA"
+	(symbol "BL600-SA_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -4290,7 +4302,7 @@
 				)
 			)
 		)
-		(property "Value" "BL600-SA"
+		(property "Value" "BL600-SA_Obsolete"
 			(at 2.54 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,7 +4432,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4443,7 +4455,7 @@
 				)
 			)
 		)
-		(symbol "BL600-SA_0_1"
+		(symbol "BL600-SA_Obsolete_0_1"
 			(rectangle
 				(start -12.7 25.4)
 				(end 17.78 -30.48)
@@ -4456,7 +4468,7 @@
 				)
 			)
 		)
-		(symbol "BL600-SA_1_1"
+		(symbol "BL600-SA_Obsolete_1_1"
 			(pin power_in line
 				(at -7.62 -35.56 90)
 				(length 5.08)
@@ -5983,7 +5995,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BLE113-A-M256K"
+	(symbol "BLE113-A-M256K_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -6003,7 +6015,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BLE113-A-M256K"
+		(property "Value" "BLE113-A-M256K_Obsolete"
 			(at -7.62 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6133,7 +6145,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,7 +6168,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-M256K_0_1"
+		(symbol "BLE113-A-M256K_Obsolete_0_1"
 			(rectangle
 				(start -22.86 15.24)
 				(end 5.08 -20.32)
@@ -6169,7 +6181,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-M256K_1_1"
+		(symbol "BLE113-A-M256K_Obsolete_1_1"
 			(pin power_in line
 				(at -20.32 -22.86 90)
 				(length 2.54)
@@ -6823,7 +6835,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BLE113-A-V1"
+	(symbol "BLE113-A-V1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -6842,7 +6854,7 @@
 				)
 			)
 		)
-		(property "Value" "BLE113-A-V1"
+		(property "Value" "BLE113-A-V1_Obsolete"
 			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6972,7 +6984,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6995,7 +7007,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-V1_0_1"
+		(symbol "BLE113-A-V1_Obsolete_0_1"
 			(rectangle
 				(start -12.7 20.32)
 				(end 15.24 -20.32)
@@ -7008,7 +7020,7 @@
 				)
 			)
 		)
-		(symbol "BLE113-A-V1_1_1"
+		(symbol "BLE113-A-V1_Obsolete_1_1"
 			(pin power_in line
 				(at -10.16 -22.86 90)
 				(length 2.54)
@@ -8500,7 +8512,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "BM77SPPS3MC2-0007AA"
+	(symbol "BM77SPPS3MC2-0007AA_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -8520,7 +8532,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "BM77SPPS3MC2-0007AA"
+		(property "Value" "BM77SPPS3MC2-0007AA_Obsolete"
 			(at 6.0198 -31.8516 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8651,7 +8663,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8686,7 @@
 				)
 			)
 		)
-		(symbol "BM77SPPS3MC2-0007AA_1_1"
+		(symbol "BM77SPPS3MC2-0007AA_Obsolete_1_1"
 			(rectangle
 				(start -10.16 12.7)
 				(end 12.7 -30.48)
@@ -10797,7 +10809,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "CYBLE-022001-00"
+	(symbol "CYBLE-022001-00_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10817,7 +10829,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CYBLE-022001-00"
+		(property "Value" "CYBLE-022001-00_Obsolete"
 			(at 0.5842 -21.6916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10948,7 +10960,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10960,7 +10972,18 @@
 				(justify left)
 			)
 		)
-		(symbol "CYBLE-022001-00_0_1"
+		(property "ki_keywords" "428-3408-1-ND EZ-BLE™ PRoC™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "CYBLE-022001-00_Obsolete_0_1"
 			(rectangle
 				(start -10.16 7.62)
 				(end 7.62 -20.32)
@@ -10973,7 +10996,7 @@
 				)
 			)
 		)
-		(symbol "CYBLE-022001-00_1_1"
+		(symbol "CYBLE-022001-00_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 -22.86 90)
 				(length 2.54)
@@ -11978,7 +12001,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ESP32-WROOM-32"
+	(symbol "ESP32-WROOM-32_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -11998,7 +12021,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-WROOM-32"
+		(property "Value" "ESP32-WROOM-32_NRND"
 			(at 5.08 -25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12008,7 +12031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:ESP32-WROOM-32D"
+		(property "Footprint" "digikey-footprints:ESP32-WROOM-32"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12128,7 +12151,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12151,7 +12174,7 @@
 				)
 			)
 		)
-		(symbol "ESP32-WROOM-32_0_1"
+		(symbol "ESP32-WROOM-32_NRND_0_1"
 			(rectangle
 				(start -10.16 0)
 				(end 20.32 -50.8)
@@ -12164,7 +12187,7 @@
 				)
 			)
 		)
-		(symbol "ESP32-WROOM-32_1_1"
+		(symbol "ESP32-WROOM-32_NRND_1_1"
 			(pin power_in line
 				(at 0 -53.34 90)
 				(length 2.54)
@@ -13687,7 +13710,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MRF24WG0MA-I_RM"
+	(symbol "MRF24WG0MA-I_RM_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -13707,7 +13730,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MRF24WG0MA-I_RM"
+		(property "Value" "MRF24WG0MA-I_RM_Obsolete"
 			(at 8.255 -19.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13742,7 +13765,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "RF TXRX MODULE WIFI TRACE ANT"
+		(property "Description" "RF TXRX MODULE WIFI TRACE ANT. Replaced by ATWINC1500-MR210PB: different design. New pins and software"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13838,7 +13861,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "ATWINC1500-MR210PB (different design). New pins and software"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13861,7 +13896,7 @@
 				)
 			)
 		)
-		(symbol "MRF24WG0MA-I_RM_0_1"
+		(symbol "MRF24WG0MA-I_RM_Obsolete_0_1"
 			(rectangle
 				(start -15.24 17.78)
 				(end 15.24 -17.78)
@@ -13874,7 +13909,7 @@
 				)
 			)
 		)
-		(symbol "MRF24WG0MA-I_RM_1_1"
+		(symbol "MRF24WG0MA-I_RM_Obsolete_1_1"
 			(pin power_in line
 				(at -10.16 -20.32 90)
 				(length 2.54)
@@ -15109,6 +15144,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "1477-1002-ND Skywire™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "NL-SW-EVDO-V_Obsolete_0_1"
 			(rectangle
 				(start -10.16 15.24)
@@ -15645,6 +15691,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1477-1048-ND Skywire™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "NL-SW-LTE-GELS3-C_Discontinued_0_1"
@@ -16185,6 +16242,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1477-1011-ND Skywire™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "NL-SW-LTE-TSVG_Obsolete_1_1"
@@ -17255,6 +17323,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1562-1034-ND Simblee™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RFD77101_Obsolete_1_0"
@@ -20232,7 +20311,7 @@
 			)
 		)
 		(property "Value" "RN4020-V_RM"
-			(at 3.5814 -16.4846 0)
+			(at 6.096 -16.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20795,6 +20874,42 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(embedded_fonts no)
 	)
@@ -20819,7 +20934,7 @@
 			)
 		)
 		(property "Value" "RN4020-V_RM120"
-			(at 3.048 -16.6878 0)
+			(at 6.096 -16.6878 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21383,6 +21498,42 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 0 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -17.78 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(embedded_fonts no)
 	)
@@ -21407,7 +21558,7 @@
 			)
 		)
 		(property "Value" "RN4020-V_RM123"
-			(at 3.3528 -14.0208 0)
+			(at 8.636 -14.0208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21971,10 +22122,46 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 5.08 -15.24 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 -15.24 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN42-I_RM"
+	(symbol "RN42-I_RM_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -21994,7 +22181,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN42-I_RM"
+		(property "Value" "RN42-I_RM_NRND"
 			(at 3.302 -11.5062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22125,7 +22312,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22148,7 +22335,7 @@
 				)
 			)
 		)
-		(symbol "RN42-I_RM_0_1"
+		(symbol "RN42-I_RM_NRND_0_1"
 			(rectangle
 				(start -12.7 27.94)
 				(end 12.7 -10.16)
@@ -22161,7 +22348,7 @@
 				)
 			)
 		)
-		(symbol "RN42-I_RM_1_0"
+		(symbol "RN42-I_RM_NRND_1_0"
 			(pin unspecified line
 				(at -15.24 -7.62 0)
 				(length 2.54)
@@ -22181,7 +22368,7 @@
 				)
 			)
 		)
-		(symbol "RN42-I_RM_1_1"
+		(symbol "RN42-I_RM_NRND_1_1"
 			(pin power_in line
 				(at -5.08 -12.7 90)
 				(length 2.54)
@@ -22761,7 +22948,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN42HID-I_RM"
+	(symbol "RN42HID-I_RM_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -22781,7 +22968,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN42HID-I_RM"
+		(property "Value" "RN42HID-I_RM_NRND"
 			(at 3.1242 -24.3078 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22912,7 +23099,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22935,7 +23122,7 @@
 				)
 			)
 		)
-		(symbol "RN42HID-I_RM_1_0"
+		(symbol "RN42HID-I_RM_NRND_1_0"
 			(pin unspecified line
 				(at 15.24 -20.32 180)
 				(length 2.54)
@@ -22955,7 +23142,7 @@
 				)
 			)
 		)
-		(symbol "RN42HID-I_RM_1_1"
+		(symbol "RN42HID-I_RM_NRND_1_1"
 			(rectangle
 				(start -12.7 15.24)
 				(end 12.7 -22.86)
@@ -23546,7 +23733,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN4677-V_RM100"
+	(symbol "RN4677-V_RM100_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -23566,7 +23753,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RN4677-V_RM100"
+		(property "Value" "RN4677-V_RM100_Obsolete"
 			(at 7.8994 -16.4592 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23697,7 +23884,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23720,7 +23907,7 @@
 				)
 			)
 		)
-		(symbol "RN4677-V_RM100_0_1"
+		(symbol "RN4677-V_RM100_Obsolete_0_1"
 			(rectangle
 				(start -7.62 27.94)
 				(end 12.7 -15.24)
@@ -23733,7 +23920,7 @@
 				)
 			)
 		)
-		(symbol "RN4677-V_RM100_1_1"
+		(symbol "RN4677-V_RM100_Obsolete_1_1"
 			(pin power_in line
 				(at -5.08 -17.78 90)
 				(length 2.54)
@@ -23917,7 +24104,7 @@
 			(pin output line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "PO4"
+				(name "P04"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24331,7 +24518,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RN52-I_RM"
+	(symbol "RN52-I_RM_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -24351,7 +24538,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RN52-I_RM"
+		(property "Value" "RN52-I_RM_Obsolete"
 			(at 0.0762 -9.7536 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24481,7 +24668,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24504,7 +24691,7 @@
 				)
 			)
 		)
-		(symbol "RN52-I_RM_0_1"
+		(symbol "RN52-I_RM_Obsolete_0_1"
 			(rectangle
 				(start -20.32 15.24)
 				(end 20.32 -38.1)
@@ -24517,7 +24704,7 @@
 				)
 			)
 		)
-		(symbol "RN52-I_RM_1_1"
+		(symbol "RN52-I_RM_Obsolete_1_1"
 			(pin power_in line
 				(at -7.62 -40.64 90)
 				(length 2.54)
@@ -26271,7 +26458,7 @@
 			(pin output line
 				(at 12.7 -30.48 180)
 				(length 2.54)
-				(name "RST1_DP"
+				(name "RTS1_DP"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -26894,7 +27081,7 @@
 			(pin bidirectional line
 				(at 20.32 12.7 180)
 				(length 2.54)
-				(name "SDIO_DATA[4]"
+				(name "SDIO_DATA[2]"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27434,7 +27621,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WF121-A-V2"
+	(symbol "WF121-A-V2_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -27454,7 +27641,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WF121-A-V2"
+		(property "Value" "WF121-A-V2_Obsolete"
 			(at 1.143 -8.5344 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27584,7 +27771,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27607,7 +27794,7 @@
 				)
 			)
 		)
-		(symbol "WF121-A-V2_0_1"
+		(symbol "WF121-A-V2_Obsolete_0_1"
 			(rectangle
 				(start 17.78 15.24)
 				(end -15.24 -50.8)
@@ -27620,7 +27807,7 @@
 				)
 			)
 		)
-		(symbol "WF121-A-V2_1_0"
+		(symbol "WF121-A-V2_Obsolete_1_0"
 			(pin unspecified line
 				(at -17.78 -40.64 0)
 				(length 2.54)
@@ -27694,7 +27881,7 @@
 				)
 			)
 		)
-		(symbol "WF121-A-V2_1_1"
+		(symbol "WF121-A-V2_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 -53.34 90)
 				(length 2.54)
@@ -28616,7 +28803,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WRL-13678"
+	(symbol "WRL-13678_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -28636,7 +28823,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WRL-13678"
+		(property "Value" "WRL-13678_Obsolete"
 			(at 3.2512 -11.5824 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28767,7 +28954,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28790,7 +28977,7 @@
 				)
 			)
 		)
-		(symbol "WRL-13678_0_1"
+		(symbol "WRL-13678_Obsolete_0_1"
 			(rectangle
 				(start 7.62 5.08)
 				(end -5.08 -10.16)
@@ -28803,7 +28990,7 @@
 				)
 			)
 		)
-		(symbol "WRL-13678_1_1"
+		(symbol "WRL-13678_Obsolete_1_1"
 			(pin power_in line
 				(at 5.08 -12.7 90)
 				(length 2.54)
@@ -30955,6 +31142,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1273-ND XBee® 802.15.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XB24-API-001_Obsolete_0_1"
 			(rectangle
 				(start -20.32 17.78)
@@ -31332,7 +31530,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CAWIT-001"
+	(symbol "XB24CAWIT-001_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -31352,7 +31550,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CAWIT-001"
+		(property "Value" "XB24CAWIT-001_NRND"
 			(at -1.651 -14.0462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31363,7 +31561,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31483,7 +31681,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31495,7 +31693,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CAWIT-001_0_1"
+		(property "ki_keywords" "602-1891-ND XBee® 802.15.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XB24CAWIT-001_NRND_0_1"
 			(rectangle
 				(start -15.24 12.7)
 				(end 15.24 -12.7)
@@ -31508,7 +31717,7 @@
 				)
 			)
 		)
-		(symbol "XB24CAWIT-001_1_1"
+		(symbol "XB24CAWIT-001_NRND_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)
@@ -31873,7 +32082,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CZ7PIT-004"
+	(symbol "XB24CZ7PIT-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -31893,7 +32102,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CZ7PIT-004"
+		(property "Value" "XB24CZ7PIT-004_NRND"
 			(at -2.0828 -8.9408 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32024,7 +32233,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32036,7 +32245,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CZ7PIT-004_0_1"
+		(property "ki_keywords" "602-1557-ND XBee® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XB24CZ7PIT-004_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
 				(end 12.7 -7.62)
@@ -32049,7 +32269,7 @@
 				)
 			)
 		)
-		(symbol "XB24CZ7PIT-004_1_1"
+		(symbol "XB24CZ7PIT-004_NRND_1_1"
 			(pin power_in line
 				(at -2.54 20.32 270)
 				(length 2.54)
@@ -32414,7 +32634,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CZ7UIS-004"
+	(symbol "XB24CZ7UIS-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -32434,7 +32654,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CZ7UIS-004"
+		(property "Value" "XB24CZ7UIS-004_NRND"
 			(at 2.54 -25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32564,7 +32784,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32576,7 +32796,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CZ7UIS-004_0_1"
+		(property "ki_keywords" "602-1192-ND XBee® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XB24CZ7UIS-004_NRND_0_1"
 			(rectangle
 				(start -20.32 0)
 				(end 25.4 -48.26)
@@ -32589,7 +32820,7 @@
 				)
 			)
 		)
-		(symbol "XB24CZ7UIS-004_1_1"
+		(symbol "XB24CZ7UIS-004_NRND_1_1"
 			(pin power_in line
 				(at -5.08 -50.8 90)
 				(length 2.54)
@@ -33268,7 +33499,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB24CZ7WIT-004"
+	(symbol "XB24CZ7WIT-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -33288,7 +33519,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB24CZ7WIT-004"
+		(property "Value" "XB24CZ7WIT-004_NRND"
 			(at 0.4318 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33299,7 +33530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33419,7 +33650,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33431,7 +33662,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XB24CZ7WIT-004_0_1"
+		(property "ki_keywords" "602-1560-ND XBee® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XB24CZ7WIT-004_NRND_0_1"
 			(rectangle
 				(start -15.24 12.7)
 				(end 17.78 -12.7)
@@ -33444,7 +33686,7 @@
 				)
 			)
 		)
-		(symbol "XB24CZ7WIT-004_1_1"
+		(symbol "XB24CZ7WIT-004_NRND_1_1"
 			(pin power_in line
 				(at 0 15.24 270)
 				(length 2.54)
@@ -33809,7 +34051,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB2B-WFST-001"
+	(symbol "XB2B-WFST-001_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -33829,7 +34071,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB2B-WFST-001"
+		(property "Value" "XB2B-WFST-001_NRND"
 			(at 0.8128 -11.3284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33840,7 +34082,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33960,7 +34202,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33972,7 +34214,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XB2B-WFST-001_0_1"
+		(property "ki_keywords" "602-1380-ND XBee® Wi-Fi"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XB2B-WFST-001_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
 				(end 17.78 -10.16)
@@ -33985,7 +34238,7 @@
 				)
 			)
 		)
-		(symbol "XB2B-WFST-001_1_1"
+		(symbol "XB2B-WFST-001_NRND_1_1"
 			(pin power_in line
 				(at 0 20.32 270)
 				(length 2.54)
@@ -34349,7 +34602,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XB2B-WFWT-001"
+	(symbol "XB2B-WFWT-001_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -34369,7 +34622,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XB2B-WFWT-001"
+		(property "Value" "XB2B-WFWT-001_NRND"
 			(at -2.1082 -11.3792 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34380,7 +34633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34500,7 +34753,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34512,7 +34765,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XB2B-WFWT-001_0_1"
+		(property "ki_keywords" "602-1377-ND XBee® Wi-Fi"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XB2B-WFWT-001_NRND_0_1"
 			(rectangle
 				(start -15.24 15.24)
 				(end 15.24 -10.16)
@@ -34525,7 +34789,7 @@
 				)
 			)
 		)
-		(symbol "XB2B-WFWT-001_1_1"
+		(symbol "XB2B-WFWT-001_NRND_1_1"
 			(pin power_in line
 				(at 0 17.78 270)
 				(length 2.54)
@@ -35053,6 +35317,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1281-ND XBee-Pro® DigiMesh® 2.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XBP24-DMSIT-250_Obsolete_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -35430,7 +35705,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "XBP24CZ7SIT-004"
+	(symbol "XBP24CZ7SIT-004_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -35450,7 +35725,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XBP24CZ7SIT-004"
+		(property "Value" "XBP24CZ7SIT-004_NRND"
 			(at -1.9558 -11.2776 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35581,7 +35856,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35593,7 +35868,18 @@
 				(justify left)
 			)
 		)
-		(symbol "XBP24CZ7SIT-004_0_1"
+		(property "ki_keywords" "602-1562-ND XBee-Pro® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "XBP24CZ7SIT-004_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
 				(end 17.78 -10.16)
@@ -35606,7 +35892,7 @@
 				)
 			)
 		)
-		(symbol "XBP24CZ7SIT-004_1_1"
+		(symbol "XBP24CZ7SIT-004_NRND_1_1"
 			(pin power_in line
 				(at -2.54 20.32 270)
 				(length 2.54)
@@ -36131,6 +36417,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1299-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DMST-002_0_1"
@@ -36673,6 +36970,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1346-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XBP9B-DMSTB002_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -37080,7 +37388,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_UFL"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37210,6 +37518,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1300-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DMUT-002_0_1"
@@ -37620,7 +37939,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37750,6 +38069,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1301-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DMWT-002_0_1"
@@ -38161,7 +38491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38291,6 +38621,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1349-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DPST-001_0_1"

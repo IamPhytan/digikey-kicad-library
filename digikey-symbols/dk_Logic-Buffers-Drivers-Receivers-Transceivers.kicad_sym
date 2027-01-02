@@ -3206,7 +3206,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOT-753"
+		(property "Footprint" "digikey-footprints:SC-70-5"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5489,7 +5489,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "SN74LVC2G17DBVR_Discontinued"
+	(symbol "SN74LVC2G17DBVR"
 		(pin_names
 			(offset 0)
 		)
@@ -5509,7 +5509,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74LVC2G17DBVR_Discontinued"
+		(property "Value" "SN74LVC2G17DBVR"
 			(at 1.7272 -10.4648 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5640,7 +5640,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Discontinued at Digi-Key NonStock"
+		(property "Status" "Active"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5663,7 +5663,7 @@
 				)
 			)
 		)
-		(symbol "SN74LVC2G17DBVR_Discontinued_0_1"
+		(symbol "SN74LVC2G17DBVR_0_1"
 			(rectangle
 				(start -5.08 6.8326)
 				(end 5.08 -9.398)
@@ -5820,7 +5820,7 @@
 				)
 			)
 		)
-		(symbol "SN74LVC2G17DBVR_Discontinued_1_1"
+		(symbol "SN74LVC2G17DBVR_1_1"
 			(pin input line
 				(at -7.62 2.54 0)
 				(length 2.54)

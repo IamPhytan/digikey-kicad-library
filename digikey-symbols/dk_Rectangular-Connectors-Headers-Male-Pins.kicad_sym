@@ -2665,6 +2665,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "609-3695-1-ND Minitek127® 1.27mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "20021121-00010C4LF_1_1"
 			(rectangle
 				(start -2.54 6.35)
@@ -4725,7 +4736,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm"
+		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.54mm_640456-3"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5131,6 +5142,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "609-3219-ND BERGSTIK® II"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "67996-412HLF_0_1"
 			(rectangle
 				(start -2.54 6.35)
@@ -5523,6 +5545,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "609-3355-ND BERGSTIK® II"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "68021-412HLF_0_1"
@@ -6526,7 +6559,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x2_P3.96mm_Drill1.6mm"
+		(property "Footprint" "digikey-footprints:PinHeader_1x2_P3.96mm_Drill1.7mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1,7 +1,7 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP AD595AQ
-D IC THERMOCOUPLE A W/COMP 14CDIP
+$CMP AD595AQ_NRND
+D IC THERMOCOUPLE A W/COMP 14CDIP. Replaced by AD8495ARMZ: different design. Gives 5 mV per degree C instead of 10 mV, so the circuit or software must change
 K AD595AQ-ND 
 F https://www.analog.com/media/en/technical-documentation/data-sheets/AD594_595.pdf
 $ENDCMP

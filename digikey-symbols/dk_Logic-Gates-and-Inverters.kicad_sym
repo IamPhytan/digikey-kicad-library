@@ -1778,7 +1778,7 @@
 			(pin power_in line
 				(at -2.54 -20.32 90)
 				(length 2.54)
-				(name "VCC"
+				(name "VSS"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2553,7 +2553,7 @@
 			(pin power_in line
 				(at 0 -20.32 90)
 				(length 2.54)
-				(name "VCC"
+				(name "VSS"
 					(effects
 						(font
 							(size 1.27 1.27)

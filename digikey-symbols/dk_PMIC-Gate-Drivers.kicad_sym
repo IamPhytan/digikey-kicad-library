@@ -318,7 +318,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "IR2110PBF"
+	(symbol "IR2110PBF_NRND"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -334,7 +334,7 @@
 				)
 			)
 		)
-		(property "Value" "IR2110PBF"
+		(property "Value" "IR2110PBF_NRND"
 			(at 13.97 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -464,7 +464,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -487,7 +487,7 @@
 				)
 			)
 		)
-		(symbol "IR2110PBF_0_1"
+		(symbol "IR2110PBF_NRND_0_1"
 			(rectangle
 				(start -6.35 6.35)
 				(end 6.35 -8.89)
@@ -500,7 +500,7 @@
 				)
 			)
 		)
-		(symbol "IR2110PBF_1_1"
+		(symbol "IR2110PBF_NRND_1_1"
 			(pin output line
 				(at 10.16 -5.08 180)
 				(length 3.81)

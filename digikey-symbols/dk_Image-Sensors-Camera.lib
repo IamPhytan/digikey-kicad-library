@@ -168,7 +168,7 @@ ENDDEF
 DEF 500-0726-01 U 0 40 Y Y 1 F N
 F0 "U" -600 850 50 H V L C N N
 F1 "500-0726-01" 50 100 50 V V C C N N
-F2 "digikey-footprints:FLIR_Lepton_Socket_1050281001" 200 200 60 H I L C N N
+F2 "digikey-footprints:FLIR_Lepton3_Socket_1050281001" 200 200 60 H I L C N N
 F3 " https://www.flir.com/globalassets/imported-assets/document/lepton-3-3.5-datasheet.pdf" 200 300 60 H I L C N N
 F4 "500-0726-01-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "500-0726-01" 200 500 60 H I L CNN "MPN"

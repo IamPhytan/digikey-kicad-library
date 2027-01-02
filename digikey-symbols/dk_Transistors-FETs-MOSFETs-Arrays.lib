@@ -199,11 +199,11 @@ X N2D/P2D 6 -400 -300 100 R 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# FDG6303N
+# FDG6303N_Obsolete
 #
-DEF FDG6303N Q 0 0 Y Y 1 F N
+DEF FDG6303N_Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -200 400 60 H V C C N N
-F1 "FDG6303N" -100 -400 60 H V L C N N
+F1 "FDG6303N_Obsolete" -100 -400 60 H V L C N N
 F2 "digikey-footprints:SOT-363" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/FDG6303N-D.PDF" 200 300 60 H I L C N N
 F4 "FDG6303NCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -214,7 +214,7 @@ F8 "https://www.onsemi.com/pub/Collateral/FDG6303N-D.PDF" 200 800 60 H I L CNN "
 F9 "/product-detail/en/on-semiconductor/FDG6303N/FDG6303NCT-ND/965594" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "MOSFET 2N-CH 25V 0.5A SC70-6" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 S -100 300 100 -300 0 1 0 f
 X S2 1 -200 200 100 R 50 50 1 1 I

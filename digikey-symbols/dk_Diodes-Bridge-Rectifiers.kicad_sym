@@ -410,7 +410,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "DF04M"
+	(symbol "DF04M_Obsolete"
 		(pin_names
 			(offset 0.762)
 		)
@@ -430,7 +430,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DF04M"
+		(property "Value" "DF04M_Obsolete"
 			(at 1.27 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -441,7 +441,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:DIP-4_W7.62mm"
+		(property "Footprint" "digikey-footprints:DIP-4_W7.62mm_P5.08mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -561,7 +561,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -584,7 +584,7 @@
 				)
 			)
 		)
-		(symbol "DF04M_0_1"
+		(symbol "DF04M_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -3.81 5.08) (xy -1.27 2.54)
@@ -742,7 +742,7 @@
 				)
 			)
 		)
-		(symbol "DF04M_1_1"
+		(symbol "DF04M_Obsolete_1_1"
 			(pin power_out line
 				(at 10.16 0 180)
 				(length 3.81)

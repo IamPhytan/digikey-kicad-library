@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "PCA9306D_118"
+	(symbol "PCA9306D_118_Obsolete"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "PCA9306D_118"
+		(property "Value" "PCA9306D_118_Obsolete"
 			(at -2.54 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149,7 +149,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -172,7 +172,7 @@
 				)
 			)
 		)
-		(symbol "PCA9306D_118_0_1"
+		(symbol "PCA9306D_118_Obsolete_0_1"
 			(rectangle
 				(start -7.62 10.16)
 				(end 5.08 -5.08)
@@ -185,7 +185,7 @@
 				)
 			)
 		)
-		(symbol "PCA9306D_118_1_1"
+		(symbol "PCA9306D_118_Obsolete_1_1"
 			(pin power_in line
 				(at 0 -7.62 90)
 				(length 2.54)

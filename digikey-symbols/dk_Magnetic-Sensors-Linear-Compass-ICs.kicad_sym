@@ -978,7 +978,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "LIS3MDLTR"
+	(symbol "LIS3MDLTR_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -997,7 +997,7 @@
 				)
 			)
 		)
-		(property "Value" "LIS3MDLTR"
+		(property "Value" "LIS3MDLTR_Obsolete"
 			(at 5.08 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1128,7 +1128,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1151,7 +1151,7 @@
 				)
 			)
 		)
-		(symbol "LIS3MDLTR_0_1"
+		(symbol "LIS3MDLTR_Obsolete_0_1"
 			(rectangle
 				(start -10.16 10.16)
 				(end 10.16 -12.7)
@@ -1164,7 +1164,7 @@
 				)
 			)
 		)
-		(symbol "LIS3MDLTR_1_1"
+		(symbol "LIS3MDLTR_Obsolete_1_1"
 			(pin input line
 				(at -12.7 2.54 0)
 				(length 2.54)

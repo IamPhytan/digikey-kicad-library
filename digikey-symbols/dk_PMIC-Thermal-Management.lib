@@ -1,11 +1,11 @@
 EESchema-LIBRARY Version 2.3
 #encoding utf-8
 #
-# AD595AQ
+# AD595AQ_NRND
 #
-DEF AD595AQ U 0 40 Y Y 1 F N
+DEF AD595AQ_NRND U 0 40 Y Y 1 F N
 F0 "U" -350 350 60 H V C C N N
-F1 "AD595AQ" -100 -600 60 V V L C N N
+F1 "AD595AQ_NRND" -100 -600 60 V V L C N N
 F2 "digikey-footprints:DIP-14_W3mm" 200 200 60 H I L C N N
 F3 "https://www.analog.com/media/en/technical-documentation/data-sheets/AD594_595.pdf" 200 300 60 H I L C N N
 F4 "AD595AQ-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -14,9 +14,10 @@ F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
 F7 "PMIC - Thermal Management" 200 700 60 H I L CNN "Family"
 F8 "https://www.analog.com/media/en/technical-documentation/data-sheets/AD594_595.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/analog-devices-inc/AD595AQ/AD595AQ-ND/612045" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC THERMOCOUPLE A W/COMP 14CDIP" 200 1000 60 H I L CNN "Description"
+F10 "IC THERMOCOUPLE A W/COMP 14CDIP. Replaced by AD8495ARMZ: different design. Gives 5 mV per degree C instead of 10 mV, so the circuit or software must change" 200 1000 60 H I L CNN "Description"
 F11 "Analog Devices Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "AD8495ARMZ (different design). Gives 5 mV per degree C instead of 10 mV, so the circuit or software must change" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -400 300 300 -700 0 1 0 f
 X +IN 1 -500 100 100 R 50 50 1 1 I
@@ -124,7 +125,7 @@ DRAW
 S -400 200 300 -1000 0 1 0 f
 X BIAS 1 400 -100 100 L 50 50 1 1 O
 X REFIN+ 2 -500 100 100 R 50 50 1 1 I
-X REFIM- 3 -500 0 100 R 50 50 1 1 I
+X REFIN- 3 -500 0 100 R 50 50 1 1 I
 X ISENSOR 4 -500 -100 100 R 50 50 1 1 I
 X FORCE+ 5 400 -200 100 L 50 50 1 1 O
 X FORCE2 6 -500 -200 100 R 50 50 1 1 I

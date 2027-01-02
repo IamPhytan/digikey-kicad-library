@@ -2288,7 +2288,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FDG6303N"
+	(symbol "FDG6303N_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -2307,7 +2307,7 @@
 				)
 			)
 		)
-		(property "Value" "FDG6303N"
+		(property "Value" "FDG6303N_Obsolete"
 			(at -2.54 -10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2438,7 +2438,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2461,7 +2461,7 @@
 				)
 			)
 		)
-		(symbol "FDG6303N_0_1"
+		(symbol "FDG6303N_Obsolete_0_1"
 			(rectangle
 				(start -2.54 7.62)
 				(end 2.54 -7.62)
@@ -2474,7 +2474,7 @@
 				)
 			)
 		)
-		(symbol "FDG6303N_1_1"
+		(symbol "FDG6303N_Obsolete_1_1"
 			(pin input line
 				(at -5.08 5.08 0)
 				(length 2.54)

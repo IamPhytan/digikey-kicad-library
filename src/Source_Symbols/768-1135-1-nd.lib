@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.4
 DEF 768-1135-1-ND U 0 40 Y Y 1 F N
 F0 "U" -400 350 50 H V L CNN
 F1 "768-1135-1-ND" -100 -550 50 H V L CNN
-F2 "digikey-footprints:SOIC-16_W3.90mm" 600 300 60 H I L CNN
+F2 "digikey-footprints:SSOP-16_W3.90mm" 600 300 60 H I L CNN
 F3 "" -100 -200 60 H I C CNN
 DRAW
 S -400 300 400 -500 0 1 0 f

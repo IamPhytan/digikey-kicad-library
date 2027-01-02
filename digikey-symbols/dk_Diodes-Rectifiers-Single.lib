@@ -266,11 +266,11 @@ X ~ K 200 0 150 L 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# 1N5817
+# 1N5817_Obsolete
 #
-DEF 1N5817 D 0 0 N N 1 F N
+DEF 1N5817_Obsolete D 0 0 N N 1 F N
 F0 "D" 0 100 60 H V C B N N
-F1 "1N5817" 50 -100 60 H V C C N N
+F1 "1N5817_Obsolete" 50 -100 60 H V C C N N
 F2 "digikey-footprints:DO-41" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/1N5817-D.PDF" 200 300 60 H I L C N N
 F4 "1N5817FSCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -281,7 +281,7 @@ F8 "https://www.onsemi.com/pub/Collateral/1N5817-D.PDF" 200 800 60 H I L CNN "DK
 F9 "/product-detail/en/on-semiconductor/1N5817/1N5817FSCT-ND/1532776" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "DIODE SCHOTTKY 20V 1A DO41" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 P 2 0 1 0 50 -50 25 -50 N
 P 2 0 1 0 50 50 50 -50 N
@@ -292,11 +292,11 @@ X ~ K 200 0 150 L 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# 1N5819
+# 1N5819_Obsolete
 #
-DEF 1N5819 D 0 0 N N 1 F N
+DEF 1N5819_Obsolete D 0 0 N N 1 F N
 F0 "D" 0 100 60 H V C B N N
-F1 "1N5819" 0 -150 60 H V C C N N
+F1 "1N5819_Obsolete" 0 -150 60 H V C C N N
 F2 "digikey-footprints:DO-41" 200 200 60 H I L C N N
 F3 "https://www.onsemi.com/pub/Collateral/1N5817-D.PDF" 200 300 60 H I L C N N
 F4 "1N5819FSCT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -307,7 +307,7 @@ F8 "https://www.onsemi.com/pub/Collateral/1N5817-D.PDF" 200 800 60 H I L CNN "DK
 F9 "/product-detail/en/on-semiconductor/1N5819/1N5819FSCT-ND/965482" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "DIODE SCHOTTKY 40V 1A DO41" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 P 2 0 1 0 50 -50 25 -50 N
 P 2 0 1 0 50 50 50 -50 N

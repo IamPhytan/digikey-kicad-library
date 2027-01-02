@@ -34,7 +34,7 @@ ENDDEF
 DEF SFH_4545 D 0 0 Y Y 1 F N
 F0 "D" -75 175 60 H V C C N N
 F1 "SFH_4545" 225 -125 60 H V C C N N
-F2 "digikey-footprints:LED_5mm_Radial" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_5mm_Radial_Black" 200 200 60 H I L C N N
 F3 "https://dammedia.osram.info/media/resource/hires/osram-dam-2496274/SFH%204545.pdf" 200 300 60 H I L C N N
 F4 "475-2919-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "SFH 4545" 200 500 60 H I L CNN "MPN"

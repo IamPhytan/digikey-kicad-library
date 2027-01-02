@@ -812,7 +812,7 @@
 			(pin bidirectional line
 				(at -20.32 10.16 0)
 				(length 5.08)
-				(name "GPIO4"
+				(name "GPIO2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2440,6 +2440,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "296-39656-1-ND SimpleLink™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "CC2650F128RGZT_0_1"
 			(rectangle
 				(start -12.7 38.1)
@@ -3498,6 +3509,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "296-38902-1-ND SimpleLink™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "CC3200R1M2RGCR_0_1"
@@ -4846,6 +4868,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "CSR1010A05-IQQM-RCT-ND µEnergy®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "CSR1010A05-IQQM-R_0_1"
@@ -7664,7 +7697,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51422-QFAC-R"
+	(symbol "NRF51422-QFAC-R_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -7683,7 +7716,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51422-QFAC-R"
+		(property "Value" "NRF51422-QFAC-R_NRND"
 			(at 25.4 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7717,7 +7750,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7813,7 +7846,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7836,7 +7881,7 @@
 				)
 			)
 		)
-		(symbol "NRF51422-QFAC-R_0_1"
+		(symbol "NRF51422-QFAC-R_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -7849,7 +7894,7 @@
 				)
 			)
 		)
-		(symbol "NRF51422-QFAC-R_1_1"
+		(symbol "NRF51422-QFAC-R_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -8735,7 +8780,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-CFAC-R"
+	(symbol "NRF51822-CFAC-R_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -8754,7 +8799,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-CFAC-R"
+		(property "Value" "NRF51822-CFAC-R_Obsolete"
 			(at 5.08 -30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8788,7 +8833,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 62UFBGA"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 62UFBGA. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8884,7 +8929,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8907,7 +8964,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-CFAC-R_0_1"
+		(symbol "NRF51822-CFAC-R_Obsolete_0_1"
 			(rectangle
 				(start -10.16 17.78)
 				(end 17.78 -78.74)
@@ -8920,7 +8977,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-CFAC-R_1_1"
+		(symbol "NRF51822-CFAC-R_Obsolete_1_1"
 			(pin power_in line
 				(at 2.54 20.32 270)
 				(length 2.54)
@@ -10050,7 +10107,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAA-R7"
+	(symbol "NRF51822-QFAA-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10069,7 +10126,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAA-R7"
+		(property "Value" "NRF51822-QFAA-R7_NRND"
 			(at 24.13 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10103,7 +10160,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10199,7 +10256,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10222,7 +10291,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-R7_0_1"
+		(symbol "NRF51822-QFAA-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -10235,7 +10304,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-R7_1_1"
+		(symbol "NRF51822-QFAA-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -11121,7 +11190,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAA-T"
+	(symbol "NRF51822-QFAA-T_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -11140,7 +11209,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAA-T"
+		(property "Value" "NRF51822-QFAA-T_NRND"
 			(at 22.86 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11174,7 +11243,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11270,7 +11339,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11293,7 +11374,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-T_0_1"
+		(symbol "NRF51822-QFAA-T_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -11306,7 +11387,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAA-T_1_1"
+		(symbol "NRF51822-QFAA-T_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -12192,7 +12273,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAB-R7"
+	(symbol "NRF51822-QFAB-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -12211,7 +12292,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAB-R7"
+		(property "Value" "NRF51822-QFAB-R7_NRND"
 			(at 20.32 -62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12245,7 +12326,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12341,7 +12422,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12364,7 +12457,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAB-R7_0_1"
+		(symbol "NRF51822-QFAB-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -12377,7 +12470,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAB-R7_1_1"
+		(symbol "NRF51822-QFAB-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -13263,7 +13356,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAC-R"
+	(symbol "NRF51822-QFAC-R_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -13282,7 +13375,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAC-R"
+		(property "Value" "NRF51822-QFAC-R_NRND"
 			(at 21.59 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13316,7 +13409,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13412,7 +13505,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13435,7 +13540,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R_0_1"
+		(symbol "NRF51822-QFAC-R_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -13448,7 +13553,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R_1_1"
+		(symbol "NRF51822-QFAC-R_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -14334,7 +14439,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NRF51822-QFAC-R7"
+	(symbol "NRF51822-QFAC-R7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -14353,7 +14458,7 @@
 				)
 			)
 		)
-		(property "Value" "NRF51822-QFAC-R7"
+		(property "Value" "NRF51822-QFAC-R7_NRND"
 			(at 22.86 -60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14387,7 +14492,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14483,7 +14588,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14506,7 +14623,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R7_0_1"
+		(symbol "NRF51822-QFAC-R7_NRND_0_1"
 			(rectangle
 				(start -20.32 43.18)
 				(end 10.16 -53.34)
@@ -14519,7 +14636,7 @@
 				)
 			)
 		)
-		(symbol "NRF51822-QFAC-R7_1_1"
+		(symbol "NRF51822-QFAC-R7_NRND_1_1"
 			(pin power_in line
 				(at -5.08 48.26 270)
 				(length 5.08)
@@ -15566,7 +15683,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "1490-1052-1-ND"
+		(property "Replaces" "NRF51422-QFAC-R, NRF51822-CFAC-R, NRF51822-QFAA-R7, NRF51822-QFAA-T, NRF51822-QFAB-R7, NRF51822-QFAC-R7, NRF51822-QFAC-R"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "1490-1052-1-ND NRF51422-QFAC-R NRF51822-CFAC-R NRF51822-QFAA-R7 NRF51822-QFAA-T NRF51822-QFAB-R7 NRF51822-QFAC-R7 NRF51822-QFAC-R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

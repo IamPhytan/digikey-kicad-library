@@ -1,0 +1,682 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "GSB443T33HRCT-ND"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at -6.35 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "GSB443T33HRCT-ND"
+			(at -10.16 -12.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "digikey-footprints:USB_Micro_A_3.1_Female_GSB443T33HR"
+			(at 10.16 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GSB443T33HRCT-ND_0_1"
+			(polyline
+				(pts
+					(xy -5.715 -24.384) (xy 1.143 -24.384) (xy 2.159 -23.876) (xy 2.413 -23.114) (xy 2.413 21.59) (xy 2.032 22.86)
+					(xy 1.143 23.876) (xy 0.127 24.257) (xy -1.143 24.511) (xy -2.286 24.384) (xy -3.429 23.876) (xy -7.239 20.193)
+					(xy -7.239 -0.762) (xy -2.667 -5.334) (xy -2.667 -5.715) (xy -2.794 -5.842) (xy -3.048 -5.969)
+					(xy -3.937 -5.969) (xy -5.969 -5.969) (xy -7.239 -6.985) (xy -7.239 -23.114) (xy -6.731 -24.13)
+					(xy -5.715 -24.384)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -25.4) (xy -5.08 -24.384)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.048 -23.495) (xy 0.762 -23.495) (xy 1.1938 -23.2664) (xy 1.397 -22.86) (xy 1.397 21.59)
+					(xy 1.1938 22.2504) (xy 0.762 22.86) (xy -0.127 23.3172) (xy -1.143 23.495) (xy -2.1082 23.368)
+					(xy -3.048 22.86) (xy -6.223 19.685) (xy -6.223 15.875) (xy -6.223 1.905) (xy -6.223 -0.381) (xy -1.778 -4.826)
+					(xy -1.397 -5.461) (xy -1.397 -5.842) (xy -1.524 -6.477) (xy -1.778 -6.858) (xy -2.159 -6.985)
+					(xy -2.54 -6.985) (xy -3.048 -6.985) (xy -3.683 -6.985) (xy -5.588 -6.985) (xy -5.969 -7.239) (xy -6.223 -7.62)
+					(xy -6.223 -22.86) (xy -6.0706 -23.2664) (xy -5.588 -23.495) (xy -3.048 -23.495)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -2.413 9.525)
+				(end -1.778 10.795)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.413 6.985)
+				(end -1.778 8.255)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.413 4.445)
+				(end -1.778 5.715)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.413 -15.875)
+				(end -1.778 -14.605)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.413 -18.415)
+				(end -1.778 -17.145)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.413 -20.955)
+				(end -1.778 -19.685)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 16.002) (xy -2.667 16.002) (xy -2.921 16.256) (xy -2.921 17.018) (xy -2.667 17.018)
+					(xy -1.778 17.018) (xy -1.778 16.002)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.778 14.605)
+				(end -2.413 15.875)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 13.462) (xy -2.667 13.462) (xy -2.921 13.716) (xy -2.921 14.224) (xy -2.667 14.478)
+					(xy -1.778 14.478) (xy -1.778 13.462)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.778 12.065)
+				(end -2.413 13.335)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 10.922) (xy -2.667 10.922) (xy -2.921 11.176) (xy -2.921 11.684) (xy -2.667 11.938)
+					(xy -1.778 11.938) (xy -1.778 10.922)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 8.382) (xy -2.667 8.382) (xy -2.921 8.636) (xy -2.921 9.144) (xy -2.667 9.398) (xy -1.778 9.398)
+					(xy -1.778 8.382)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 5.842) (xy -2.667 5.842) (xy -2.921 6.096) (xy -2.921 6.604) (xy -2.667 6.858) (xy -1.778 6.858)
+					(xy -1.778 5.842)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 3.302) (xy -2.667 3.302) (xy -2.921 3.302) (xy -2.921 4.064) (xy -2.667 4.318) (xy -1.778 4.318)
+					(xy -1.778 3.302)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -9.398) (xy -2.667 -9.398) (xy -2.921 -9.144) (xy -2.921 -8.763) (xy -2.667 -8.763)
+					(xy -1.778 -8.763) (xy -1.778 -9.398)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.778 -10.795)
+				(end -2.413 -9.525)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -11.938) (xy -2.667 -11.938) (xy -2.921 -11.684) (xy -2.921 -11.176) (xy -2.667 -10.922)
+					(xy -1.778 -10.922) (xy -1.778 -11.938)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.778 -13.335)
+				(end -2.413 -12.065)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -14.478) (xy -2.667 -14.478) (xy -2.921 -14.224) (xy -2.921 -13.716) (xy -2.667 -13.462)
+					(xy -1.778 -13.462) (xy -1.778 -14.478)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -17.018) (xy -2.667 -17.018) (xy -2.921 -16.764) (xy -2.921 -16.256) (xy -2.667 -16.002)
+					(xy -1.778 -16.002) (xy -1.778 -17.018)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -19.558) (xy -2.667 -19.558) (xy -2.921 -19.304) (xy -2.921 -18.796) (xy -2.667 -18.542)
+					(xy -1.778 -18.542) (xy -1.778 -19.558)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -21.717) (xy -2.667 -21.717) (xy -2.921 -21.717) (xy -2.921 -21.336) (xy -2.667 -21.082)
+					(xy -1.778 -21.082) (xy -1.778 -21.717)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 17.018) (xy -1.651 3.302) (xy -0.381 3.302) (xy 0.127 3.81) (xy 0.127 16.51) (xy -0.381 17.018)
+					(xy -1.651 17.018)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 3.81) (xy 0.127 3.81)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 -8.89) (xy -1.651 -21.717) (xy -0.381 -21.717) (xy 0.127 -21.082) (xy 0.127 -9.271)
+					(xy -0.381 -8.763) (xy -1.651 -8.763)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.651 -21.082) (xy 0.127 -21.082)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.381 17.018) (xy -0.381 3.302)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.381 -8.763) (xy -0.381 -21.717)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.127 16.51) (xy -1.651 16.51)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.127 -9.398) (xy -0.381 -9.398) (xy -1.651 -9.398)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GSB443T33HRCT-ND_1_1"
+			(pin passive line
+				(at 5.08 15.24 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 12.7 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 10.16 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 7.62 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 5.08 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -10.16 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -12.7 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -15.24 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -17.78 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -20.32 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -5.08 -27.94 90)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "SH"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

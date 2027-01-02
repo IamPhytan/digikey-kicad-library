@@ -494,24 +494,6 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 5.08 20.32 270)
-				(length 2.54)
-				(name "VPP"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "18"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin no_connect line
 				(at 12.7 -5.08 180)
 				(length 2.54)
@@ -2065,7 +2047,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FT2232D-REEL"
+	(symbol "FT2232D-REEL_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2084,7 +2066,7 @@
 				)
 			)
 		)
-		(property "Value" "FT2232D-REEL"
+		(property "Value" "FT2232D-REEL_Obsolete"
 			(at -5.08 -35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2215,7 +2197,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2238,7 +2220,7 @@
 				)
 			)
 		)
-		(symbol "FT2232D-REEL_0_1"
+		(symbol "FT2232D-REEL_Obsolete_0_1"
 			(rectangle
 				(start -17.78 15.24)
 				(end 7.62 -71.12)
@@ -2251,7 +2233,7 @@
 				)
 			)
 		)
-		(symbol "FT2232D-REEL_1_1"
+		(symbol "FT2232D-REEL_Obsolete_1_1"
 			(pin output line
 				(at 10.16 -5.08 180)
 				(length 2.54)
@@ -4988,7 +4970,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOIC-16_W3.90mm"
+		(property "Footprint" "digikey-footprints:SSOP-16_W3.90mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6464,7 +6446,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FT232RL-REEL"
+	(symbol "FT232RL-REEL_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -6483,13 +6465,13 @@
 				)
 			)
 		)
-		(property "Value" "FT232RL-REEL"
+		(property "Value" "FT232RL-REEL_Obsolete"
 			(at -2.54 -20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
@@ -6614,7 +6596,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6637,7 +6619,7 @@
 				)
 			)
 		)
-		(symbol "FT232RL-REEL_0_1"
+		(symbol "FT232RL-REEL_Obsolete_0_1"
 			(rectangle
 				(start -15.24 10.16)
 				(end 7.62 -27.94)
@@ -6650,7 +6632,7 @@
 				)
 			)
 		)
-		(symbol "FT232RL-REEL_1_1"
+		(symbol "FT232RL-REEL_Obsolete_1_1"
 			(pin output line
 				(at 10.16 -2.54 180)
 				(length 2.54)
@@ -7158,7 +7140,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FT232RQ-REEL"
+	(symbol "FT232RQ-REEL_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -7178,13 +7160,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FT232RQ-REEL"
-			(at -5.08 -33.02 90)
+		(property "Value" "FT232RQ-REEL_Obsolete"
+			(at -5.08 -34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
+					(size 1.27 1.27)
 				)
 				(justify left)
 			)
@@ -7309,7 +7291,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7332,7 +7314,7 @@
 				)
 			)
 		)
-		(symbol "FT232RQ-REEL_0_1"
+		(symbol "FT232RQ-REEL_Obsolete_0_1"
 			(rectangle
 				(start -15.24 0)
 				(end 5.08 -40.64)
@@ -7345,7 +7327,7 @@
 				)
 			)
 		)
-		(symbol "FT232RQ-REEL_1_1"
+		(symbol "FT232RQ-REEL_Obsolete_1_1"
 			(pin power_in line
 				(at -5.08 2.54 270)
 				(length 2.54)
@@ -10769,7 +10751,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "WIZ820IO"
+	(symbol "WIZ820IO_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10788,7 +10770,7 @@
 				)
 			)
 		)
-		(property "Value" "WIZ820IO"
+		(property "Value" "WIZ820IO_NRND"
 			(at 7.62 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10919,7 +10901,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10942,7 +10924,7 @@
 				)
 			)
 		)
-		(symbol "WIZ820IO_0_1"
+		(symbol "WIZ820IO_NRND_0_1"
 			(rectangle
 				(start -10.16 5.08)
 				(end 7.62 -10.16)
@@ -10955,7 +10937,7 @@
 				)
 			)
 		)
-		(symbol "WIZ820IO_1_1"
+		(symbol "WIZ820IO_NRND_1_1"
 			(pin power_in line
 				(at 0 -12.7 90)
 				(length 2.54)

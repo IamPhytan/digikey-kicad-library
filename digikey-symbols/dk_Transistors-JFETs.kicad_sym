@@ -611,7 +611,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "J175-D26Z"
+	(symbol "J175-D26Z_Obsolete"
 		(pin_names
 			(offset 0)
 		)
@@ -630,7 +630,7 @@
 				)
 			)
 		)
-		(property "Value" "J175-D26Z"
+		(property "Value" "J175-D26Z_Obsolete"
 			(at 0 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -761,7 +761,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -784,7 +784,7 @@
 				)
 			)
 		)
-		(symbol "J175-D26Z_0_1"
+		(symbol "J175-D26Z_Obsolete_0_1"
 			(polyline
 				(pts
 					(xy -0.635 1.905) (xy 2.54 1.905) (xy 2.54 3.81)
@@ -834,7 +834,7 @@
 				)
 			)
 		)
-		(symbol "J175-D26Z_1_1"
+		(symbol "J175-D26Z_Obsolete_1_1"
 			(polyline
 				(pts
 					(xy -1.905 0.635) (xy -1.905 -0.635) (xy -0.635 0) (xy -1.905 0.635)

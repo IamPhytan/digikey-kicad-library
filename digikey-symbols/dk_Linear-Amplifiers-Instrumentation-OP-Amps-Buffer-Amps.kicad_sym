@@ -1369,6 +1369,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "AD8605ARTZREEL7CT-ND DigiTrim®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "AD8605ARTZ-REEL7_1_0"
 			(polyline
 				(pts
@@ -2007,6 +2018,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "LF356N/NOPB-ND BI-FET™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "LF356N_NOPB_0_0"
@@ -3034,6 +3056,18 @@
 				(justify left)
 			)
 		)
+		(property "Replaces" "LM324N (onsemi)"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
 		(property "ki_locked" ""
 			(at 0 0 0)
 			(show_name no)
@@ -3044,7 +3078,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "296-9542-5-ND"
+		(property "ki_keywords" "296-9542-5-ND LM324N"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,7 +4937,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC OPAMP GP 4 CIRCUIT 14DIP"
+		(property "Description" "IC OPAMP GP 4 CIRCUIT 14DIP. Replaced by LM324AN: same footprint and pins. From TI. Use it at up to 30 V instead of 32 V"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,6 +5034,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "LM324AN (same footprint and pins). From TI. Use it at up to 30 V instead of 32 V"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6863,7 +6909,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC OPAMP GP 2 CIRCUIT 8DIP"
+		(property "Description" "IC OPAMP GP 2 CIRCUIT 8DIP. Replaced by LM358P: same footprint and pins. From TI. Use it at up to 30 V instead of 32 V"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6960,6 +7006,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "LM358P (same footprint and pins). From TI. Use it at up to 30 V instead of 32 V"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7410,6 +7468,18 @@
 				(justify left)
 			)
 		)
+		(property "Replaces" "LM358N"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
 		(property "ki_locked" ""
 			(at 0 0 0)
 			(show_name no)
@@ -7420,7 +7490,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "296-1395-5-ND"
+		(property "ki_keywords" "296-1395-5-ND LM358N"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9587,7 +9657,7 @@
 						)
 					)
 				)
-				(number "4"
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9605,7 +9675,7 @@
 						)
 					)
 				)
-				(number "8"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9635,7 +9705,7 @@
 						)
 					)
 				)
-				(number "4"
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9707,7 +9777,7 @@
 						)
 					)
 				)
-				(number "8"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10966,6 +11036,17 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "OPA2134PA-ND SoundPlus™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

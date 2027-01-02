@@ -66,13 +66,13 @@ K 1N4148XTPMSCT-ND
 F https://www.mccsemi.com/pdf/Products/1N4148X(SOD-523).PDF
 $ENDCMP
 #
-$CMP 1N5817
+$CMP 1N5817_Obsolete
 D DIODE SCHOTTKY 20V 1A DO41
 K 1N5817FSCT-ND 
 F https://www.onsemi.com/pub/Collateral/1N5817-D.PDF
 $ENDCMP
 #
-$CMP 1N5819
+$CMP 1N5819_Obsolete
 D DIODE SCHOTTKY 40V 1A DO41
 K 1N5819FSCT-ND 
 F https://www.onsemi.com/pub/Collateral/1N5817-D.PDF

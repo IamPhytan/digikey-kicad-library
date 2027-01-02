@@ -1,11 +1,11 @@
 EESchema-LIBRARY Version 2.3
 #encoding utf-8
 #
-# PESD1CAN-UX
+# PESD1CAN-UX_NRND
 #
-DEF PESD1CAN-UX D 0 0 Y Y 1 F N
+DEF PESD1CAN-UX_NRND D 0 0 Y Y 1 F N
 F0 "D" -205 235 60 H V L C N N
-F1 "PESD1CAN-UX" 50 -250 60 H V C C N N
+F1 "PESD1CAN-UX_NRND" 50 -250 60 H V C C N N
 F2 "digikey-footprints:SOT-323" 200 200 60 H I L C N N
 F3 "https://assets.nexperia.com/documents/data-sheet/PESD1CAN-U.pdf" 200 300 60 H I L C N N
 F4 "1727-1306-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -16,7 +16,7 @@ F8 "https://assets.nexperia.com/documents/data-sheet/PESD1CAN-U.pdf" 200 800 60 
 F9 "/product-detail/en/nexperia-usa-inc/PESD1CAN-UX/1727-1306-1-ND/4386316" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "TVS DIODE 24V 50V SOT323-3" 200 1000 60 H I L CNN "Description"
 F11 "Nexperia USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 C 155 0 7 0 1 0 F
 S -200 200 215 -200 0 1 0 f
@@ -118,11 +118,11 @@ X I/O_4 6 500 100 200 L 50 50 1 1 P
 ENDDRAW
 ENDDEF
 #
-# PESD1CAN_215
+# PESD1CAN_215_NRND
 #
-DEF PESD1CAN_215 D 0 0 Y Y 1 F N
+DEF PESD1CAN_215_NRND D 0 0 Y Y 1 F N
 F0 "D" -200 240 60 H V L C N N
-F1 "PESD1CAN_215" 0 -250 60 H V C C N N
+F1 "PESD1CAN_215_NRND" 0 -250 60 H V C C N N
 F2 "digikey-footprints:SOT-23-3" 200 200 60 H I L C N N
 F3 "https://assets.nexperia.com/documents/data-sheet/PESD1CAN.pdf" 200 300 60 H I L C N N
 F4 "1727-3817-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -133,7 +133,7 @@ F8 "https://assets.nexperia.com/documents/data-sheet/PESD1CAN.pdf" 200 800 60 H 
 F9 "/product-detail/en/nexperia-usa-inc/PESD1CAN,215/1727-3817-1-ND/1530822" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "TVS DIODE 24V 70V SOT23" 200 1000 60 H I L CNN "Description"
 F11 "Nexperia USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 C 150 0 7 0 1 0 F
 S -200 200 200 -200 0 1 0 f
@@ -218,11 +218,11 @@ X VCC 4 500 200 200 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# PESD2CAN_215
+# PESD2CAN_215_NRND
 #
-DEF PESD2CAN_215 D 0 0 Y Y 1 F N
+DEF PESD2CAN_215_NRND D 0 0 Y Y 1 F N
 F0 "D" -210 240 60 H V L C N N
-F1 "PESD2CAN_215" 0 -250 60 H V C C N N
+F1 "PESD2CAN_215_NRND" 0 -250 60 H V C C N N
 F2 "digikey-footprints:SOT-23-3" 200 200 60 H I L C N N
 F3 "https://assets.nexperia.com/documents/data-sheet/PESD2CAN.pdf" 200 300 60 H I L C N N
 F4 "1727-3891-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -233,7 +233,7 @@ F8 "https://assets.nexperia.com/documents/data-sheet/PESD2CAN.pdf" 200 800 60 H 
 F9 "/product-detail/en/nexperia-usa-inc/PESD2CAN,215/1727-3891-1-ND/1589996" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "TVS DIODE 24V 41V SOT23" 200 1000 60 H I L CNN "Description"
 F11 "Nexperia USA Inc." 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
 DRAW
 C 140 0 7 0 1 0 F
 S -200 200 190 -200 0 1 0 f
@@ -669,7 +669,7 @@ ENDDEF
 DEF PGB1010603MR D 0 40 Y Y 1 F N
 F0 "D" -216 108 60 H V L C N N
 F1 "PGB1010603MR" 4 -130 60 H V C C N N
-F2 "digikey-footprints:0603" 200 200 60 H I L C N N
+F2 "digikey-footprints:ESD_0603_PGB1010603MR" 200 200 60 H I L C N N
 F3 "https://www.littelfuse.com/data/en/data_sheets/littelfuse_pulseguard-esd_pgb1.pdf" 200 300 60 H I L C N N
 F4 "F2594CT-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "PGB1010603MR" 200 500 60 H I L CNN "MPN"

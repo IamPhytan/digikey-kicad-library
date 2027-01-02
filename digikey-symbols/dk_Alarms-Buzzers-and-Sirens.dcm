@@ -6,7 +6,7 @@ K 445-2525-1-ND PS
 F https://product.tdk.com/info/en/catalog/datasheets/piezoelectronic_buzzer_ps_en.pdf
 $ENDCMP
 #
-$CMP PKMCS0909E4000-R1
+$CMP PKMCS0909E4000-R1_LTB
 D AUDIO PIEZO TRANSDUCER 12.5V SMD
 K 490-9647-1-ND PK
 F https://www.murata.com/~/media/webrenewal/products/sound/sounder/vppt-buzj083-d.ashx

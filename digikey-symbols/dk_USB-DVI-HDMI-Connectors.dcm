@@ -8,7 +8,7 @@ $ENDCMP
 #
 $CMP UJ2-MBH-1-SMT-TR
 D CONN RCPT USB2.0 MINI B SMD R/A
-K 102-4003-1-ND UJ2
+K 102-4003-1-ND UJ2 UX60-MB-5ST
 F https://www.cui.com/product/resource/digikeypdf/uj2-mbh-smt.pdf
 $ENDCMP
 #
@@ -126,7 +126,7 @@ K A120537TR-ND
 F https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2129320&DocType=Customer+Drawing&DocLang=English
 $ENDCMP
 #
-$CMP 2040210-1_NonStock
+$CMP 2040210-1_Obsolete
 D CONN RCP 1.1A DISPLAYPORT 20P RA
 K A99344-ND 
 F https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=2040210&DocType=Customer+Drawing&DocLang=Japanese
@@ -150,8 +150,8 @@ K H125292CT-ND CX70M
 F https://www.hirose.com/product/document?clcode=CL0480-0304-0-00&productname=CX70M-24P1&series=CX&documenttype=2DDrawing&lang=en&documentid=D141189_en
 $ENDCMP
 #
-$CMP UX60-MB-5ST
-D CONN RCPT USB2.0 MINI B SMD R/A
+$CMP UX60-MB-5ST_Obsolete
+D CONN RCPT USB2.0 MINI B SMD R/A. Replaced by UJ2-MBH-1-SMT-TR: same pins, different footprint. Works down to -20 C instead of -30 C. Other pads and holes
 K H2959CT-ND UX
 F https://media.digikey.com/pdf/Data%20Sheets/Hirose%20PDFs/UX%20Series.pdf
 $ENDCMP

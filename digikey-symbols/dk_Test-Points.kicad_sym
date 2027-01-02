@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test-Point-Pin_Drill2.79mm"
+		(property "Footprint" "digikey-footprints:Test-Point-Pin_SMD_D2.79mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -458,7 +458,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test_Point_D1.02mm"
+		(property "Footprint" "digikey-footprints:Test_Point_D1.02mm_Black"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -671,7 +671,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test_Point_D1.02mm"
+		(property "Footprint" "digikey-footprints:Test_Point_D1.02mm_White"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -884,7 +884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test_Point_D1.02mm"
+		(property "Footprint" "digikey-footprints:Test_Point_D1.6mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

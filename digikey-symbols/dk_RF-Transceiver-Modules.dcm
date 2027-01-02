@@ -12,7 +12,7 @@ K 1446-1017-1-ND
 F https://www.silabs.com/documents/login/data-sheets/BLE112-DataSheet.pdf
 $ENDCMP
 #
-$CMP BLE113-A-V1
+$CMP BLE113-A-V1_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1446-1028-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113.pdf
@@ -24,13 +24,13 @@ K 1446-1032-ND
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/WF111.pdf
 $ENDCMP
 #
-$CMP WF121-A-V2
+$CMP WF121-A-V2_Obsolete
 D RF TXRX MODULE WIFI CHIP ANT
 K 1446-1033-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/WF121_Datasheet.pdf
 $ENDCMP
 #
-$CMP BLE113-A-M256K
+$CMP BLE113-A-M256K_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1446-1035-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueGiga%20PDFs/BLE113_DS_V1.45.pdf
@@ -72,13 +72,13 @@ K 1479-1002-1-ND
 F https://www.decawave.com/wp-content/uploads/2018/09/dwm1000-datasheet-1.pdf
 $ENDCMP
 #
-$CMP BC127-1103383
+$CMP BC127-1103383_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1495-1000-1-ND 
 F 
 $ENDCMP
 #
-$CMP BC118_1103394
+$CMP BC118_1103394_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 1495-1003-1-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/BlueCreation%20PDFs/BC118_DS.pdf
@@ -102,7 +102,7 @@ K 1562-1034-ND Simblee™
 F https://www.simblee.com/Simblee%20RFD77101%20Datasheet%20v2.2.pdf
 $ENDCMP
 #
-$CMP WRL-13678
+$CMP WRL-13678_Obsolete
 D TXRX ESP8266 MOD WIFI TRACE ANT
 K 1568-1235-ND 
 F https://nurdspace.nl/images/e/e0/ESP8266_Specifications_English.pdf
@@ -120,13 +120,13 @@ K 1604-1006-1-ND BMD-300
 F http://go.rigado.com/BMD-300-Data-Sheet
 $ENDCMP
 #
-$CMP ESP32-WROOM-32
+$CMP ESP32-WROOM-32_NRND
 D SMD MODULE, ESP32-D0WDQ6, 32MBIT
 K 1904-1010-1-ND *
 F https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf
 $ENDCMP
 #
-$CMP CYBLE-022001-00
+$CMP CYBLE-022001-00_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K 428-3408-1-ND EZ-BLE™ PRoC™
 F http://www.cypress.com/file/140791/download
@@ -150,7 +150,7 @@ K 497-14636-ND
 F http://www.st.com/content/ccc/resource/technical/document/datasheet/ba/8c/b2/64/02/bc/4e/05/DM00102124.pdf/files/DM00102124.pdf/jcr:content/translations/en.DM00102124.pdf
 $ENDCMP
 #
-$CMP XB24CZ7UIS-004
+$CMP XB24CZ7UIS-004_NRND
 D RF TXRX MODULE 802.15.4 U.FL ANT
 K 602-1192-ND XBee® ZigBee®
 F https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf
@@ -198,43 +198,43 @@ K 602-1349-ND XBee-Pro® 900HP
 F https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf
 $ENDCMP
 #
-$CMP XB2B-WFWT-001
+$CMP XB2B-WFWT-001_NRND
 D RF TXRX MODULE WIFI WIRE ANT
 K 602-1377-ND XBee® Wi-Fi
 F https://www.digi.com/pdf/ds_xbeewifis6b.pdf
 $ENDCMP
 #
-$CMP XB2B-WFST-001
+$CMP XB2B-WFST-001_NRND
 D RF TXRX MODULE WIFI RP-SMA ANT
 K 602-1380-ND XBee® Wi-Fi
 F https://www.digi.com/pdf/ds_xbeewifis6b.pdf
 $ENDCMP
 #
-$CMP XB24CZ7PIT-004
+$CMP XB24CZ7PIT-004_NRND
 D RF TXRX MOD 802.15.4 TRACE ANT
 K 602-1557-ND XBee® ZigBee®
 F https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf
 $ENDCMP
 #
-$CMP XB24CZ7WIT-004
+$CMP XB24CZ7WIT-004_NRND
 D RF TXRX MODULE 802.15.4 WIRE ANT
 K 602-1560-ND XBee® ZigBee®
 F https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf
 $ENDCMP
 #
-$CMP XBP24CZ7SIT-004
+$CMP XBP24CZ7SIT-004_NRND
 D RF TXRX MODULE 802.15.4 RP-SMA
 K 602-1562-ND XBee-Pro® ZigBee®
 F https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf
 $ENDCMP
 #
-$CMP XB24CAWIT-001
+$CMP XB24CAWIT-001_NRND
 D RF TXRX MOD 802.15.4  WIRE ANT
 K 602-1891-ND XBee® 802.15.4
 F https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf
 $ENDCMP
 #
-$CMP RN42-I_RM
+$CMP RN42-I_RM_NRND
 D RF TXRX MOD BLUETOOTH TRACE ANT
 K 740-1038-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993
@@ -248,17 +248,17 @@ $ENDCMP
 #
 $CMP ATWINC1500-MR210PB
 D RF TXRX MODULE WIFI TRACE ANT
-K ATWINC1500-MR210PB-ND 
+K ATWINC1500-MR210PB-ND  MRF24WG0MA-I/RM
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en594386
 $ENDCMP
 #
-$CMP BL600-SA
+$CMP BL600-SA_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K BL600-SA-ND BL600
 F https://assets.lairdtech.com/home/brandworld/files/Product%20Brief%20-%20Bx600%20Breakout%20Boards%20and%20DVK-BL600.pdf
 $ENDCMP
 #
-$CMP BM77SPPS3MC2-0007AA
+$CMP BM77SPPS3MC2-0007AA_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K BM77SPPS3MC2-0007AA-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572189
@@ -276,8 +276,8 @@ K MRF24J40MD-I/RM-ND
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en568918
 $ENDCMP
 #
-$CMP MRF24WG0MA-I_RM
-D RF TXRX MODULE WIFI TRACE ANT
+$CMP MRF24WG0MA-I_RM_Obsolete
+D RF TXRX MODULE WIFI TRACE ANT. Replaced by ATWINC1500-MR210PB: different design. New pins and software
 K MRF24WG0MA-I/RM-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342
 $ENDCMP
@@ -312,19 +312,19 @@ K RN4020-V/RM123-ND
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en570043
 $ENDCMP
 #
-$CMP RN42HID-I_RM
+$CMP RN42HID-I_RM_NRND
 D RF TXRX MOD BLUETOOTH TRACE ANT
 K RN42HID-I/RM-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en572993
 $ENDCMP
 #
-$CMP RN4677-V_RM100
+$CMP RN4677-V_RM100_Obsolete
 D RF TXRX MOD BLUETOOTH CHIP ANT
 K RN4677-V/RM100-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en574083
 $ENDCMP
 #
-$CMP RN52-I_RM
+$CMP RN52-I_RM_Obsolete
 D RF TXRX MOD BLUETOOTH TRACE ANT
 K RN52-I/RM-ND 
 F http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en560775

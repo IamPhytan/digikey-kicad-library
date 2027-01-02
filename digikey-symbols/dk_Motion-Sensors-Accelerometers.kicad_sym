@@ -530,7 +530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LFQFN-16-1EP_3x3mm"
+		(property "Footprint" "digikey-footprints:LFQFN-16-1EP_4x4mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -662,7 +662,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "ADXL335BCPZ-RL7CT-ND"
+		(property "Replaces" "ADXL337BCPZ-RL7"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "ADXL335BCPZ-RL7CT-ND ADXL337BCPZ-RL7"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -996,7 +1008,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ADXL337BCPZ-RL7"
+	(symbol "ADXL337BCPZ-RL7_NRND"
 		(pin_names
 			(offset 1.016)
 		)
@@ -1015,7 +1027,7 @@
 				)
 			)
 		)
-		(property "Value" "ADXL337BCPZ-RL7"
+		(property "Value" "ADXL337BCPZ-RL7_NRND"
 			(at 20.32 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1049,7 +1061,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "ACCELEROMETER 3G ANALOG 16LFCSP"
+		(property "Description" "ACCELEROMETER 3G ANALOG 16LFCSP. Replaced by ADXL335BCPZ-RL7: different pins. Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1145,7 +1157,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "ADXL335BCPZ-RL7 (different pins). Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1168,7 +1192,7 @@
 				)
 			)
 		)
-		(symbol "ADXL337BCPZ-RL7_0_1"
+		(symbol "ADXL337BCPZ-RL7_NRND_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -12.7)
@@ -1181,7 +1205,7 @@
 				)
 			)
 		)
-		(symbol "ADXL337BCPZ-RL7_1_1"
+		(symbol "ADXL337BCPZ-RL7_NRND_1_1"
 			(pin input line
 				(at -2.54 -17.78 90)
 				(length 5.08)
@@ -3732,7 +3756,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ADXL377BCPZ-RL7"
+	(symbol "ADXL377BCPZ-RL7_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -3751,7 +3775,7 @@
 				)
 			)
 		)
-		(property "Value" "ADXL377BCPZ-RL7"
+		(property "Value" "ADXL377BCPZ-RL7_Obsolete"
 			(at 20.32 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +3905,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3904,7 +3928,7 @@
 				)
 			)
 		)
-		(symbol "ADXL377BCPZ-RL7_0_1"
+		(symbol "ADXL377BCPZ-RL7_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -12.7)
@@ -3917,7 +3941,7 @@
 				)
 			)
 		)
-		(symbol "ADXL377BCPZ-RL7_1_1"
+		(symbol "ADXL377BCPZ-RL7_Obsolete_1_1"
 			(pin input line
 				(at -12.7 10.16 0)
 				(length 5.08)
@@ -5711,7 +5735,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "497-15069-1-ND"
+		(property "Replaces" "LIS3DSHTR"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "497-15069-1-ND LIS3DSHTR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6909,7 +6945,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "LIS3DSHTR"
+	(symbol "LIS3DSHTR_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -6928,7 +6964,7 @@
 				)
 			)
 		)
-		(property "Value" "LIS3DSHTR"
+		(property "Value" "LIS3DSHTR_Obsolete"
 			(at 17.78 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6962,7 +6998,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "ACCEL 2-16G I2C/SPI 16LGA"
+		(property "Description" "ACCEL 2-16G I2C/SPI 16LGA. Replaced by LIS2HH12TR: different design. 8 g at most instead of 16 g. Smaller package, other pins and software"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,7 +7094,19 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "LIS2HH12TR (different design). 8 g at most instead of 16 g. Smaller package, other pins and software"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7081,7 +7129,7 @@
 				)
 			)
 		)
-		(symbol "LIS3DSHTR_0_1"
+		(symbol "LIS3DSHTR_Obsolete_0_1"
 			(rectangle
 				(start -10.16 12.7)
 				(end 7.62 -10.16)
@@ -7094,7 +7142,7 @@
 				)
 			)
 		)
-		(symbol "LIS3DSHTR_1_1"
+		(symbol "LIS3DSHTR_Obsolete_1_1"
 			(pin power_in line
 				(at -2.54 17.78 270)
 				(length 5.08)
@@ -7755,7 +7803,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MMA8451QR1"
+	(symbol "MMA8451QR1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -7774,7 +7822,7 @@
 				)
 			)
 		)
-		(property "Value" "MMA8451QR1"
+		(property "Value" "MMA8451QR1_Obsolete"
 			(at 17.78 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7904,7 +7952,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7927,7 +7975,7 @@
 				)
 			)
 		)
-		(symbol "MMA8451QR1_0_1"
+		(symbol "MMA8451QR1_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -12.7)
@@ -7940,7 +7988,7 @@
 				)
 			)
 		)
-		(symbol "MMA8451QR1_1_1"
+		(symbol "MMA8451QR1_Obsolete_1_1"
 			(pin power_in line
 				(at 2.54 17.78 270)
 				(length 5.08)
@@ -8232,7 +8280,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MMA8451QT"
+	(symbol "MMA8451QT_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -8251,7 +8299,7 @@
 				)
 			)
 		)
-		(property "Value" "MMA8451QT"
+		(property "Value" "MMA8451QT_Obsolete"
 			(at 17.78 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8381,7 +8429,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8404,7 +8452,7 @@
 				)
 			)
 		)
-		(symbol "MMA8451QT_0_1"
+		(symbol "MMA8451QT_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -12.7)
@@ -8417,7 +8465,7 @@
 				)
 			)
 		)
-		(symbol "MMA8451QT_1_1"
+		(symbol "MMA8451QT_Obsolete_1_1"
 			(pin power_in line
 				(at 2.54 17.78 270)
 				(length 5.08)
@@ -8709,7 +8757,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MMA8452QR1"
+	(symbol "MMA8452QR1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -8728,7 +8776,7 @@
 				)
 			)
 		)
-		(property "Value" "MMA8452QR1"
+		(property "Value" "MMA8452QR1_Obsolete"
 			(at 20.32 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8858,7 +8906,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +8929,7 @@
 				)
 			)
 		)
-		(symbol "MMA8452QR1_0_1"
+		(symbol "MMA8452QR1_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -12.7)
@@ -8894,7 +8942,7 @@
 				)
 			)
 		)
-		(symbol "MMA8452QR1_1_1"
+		(symbol "MMA8452QR1_Obsolete_1_1"
 			(pin power_in line
 				(at 2.54 17.78 270)
 				(length 5.08)
@@ -9186,7 +9234,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MMA8452QT"
+	(symbol "MMA8452QT_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -9205,7 +9253,7 @@
 				)
 			)
 		)
-		(property "Value" "MMA8452QT"
+		(property "Value" "MMA8452QT_Obsolete"
 			(at 17.78 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9335,7 +9383,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9406,7 @@
 				)
 			)
 		)
-		(symbol "MMA8452QT_0_1"
+		(symbol "MMA8452QT_Obsolete_0_1"
 			(rectangle
 				(start -7.62 12.7)
 				(end 7.62 -12.7)
@@ -9371,7 +9419,7 @@
 				)
 			)
 		)
-		(symbol "MMA8452QT_1_1"
+		(symbol "MMA8452QT_Obsolete_1_1"
 			(pin power_in line
 				(at 2.54 17.78 270)
 				(length 5.08)
@@ -9663,7 +9711,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MMA8652FCR1"
+	(symbol "MMA8652FCR1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -9682,7 +9730,7 @@
 				)
 			)
 		)
-		(property "Value" "MMA8652FCR1"
+		(property "Value" "MMA8652FCR1_Obsolete"
 			(at 17.78 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9812,7 +9860,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9835,7 +9883,7 @@
 				)
 			)
 		)
-		(symbol "MMA8652FCR1_0_1"
+		(symbol "MMA8652FCR1_Obsolete_0_1"
 			(rectangle
 				(start -7.62 7.62)
 				(end 10.16 -7.62)
@@ -9848,7 +9896,7 @@
 				)
 			)
 		)
-		(symbol "MMA8652FCR1_1_1"
+		(symbol "MMA8652FCR1_Obsolete_1_1"
 			(pin input line
 				(at 0 10.16 270)
 				(length 2.54)
@@ -10032,7 +10080,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MMA8653FCR1"
+	(symbol "MMA8653FCR1_Obsolete"
 		(pin_names
 			(offset 1.016)
 		)
@@ -10051,7 +10099,7 @@
 				)
 			)
 		)
-		(property "Value" "MMA8653FCR1"
+		(property "Value" "MMA8653FCR1_Obsolete"
 			(at 17.78 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10181,7 +10229,7 @@
 				(justify left)
 			)
 		)
-		(property "Status" "Active"
+		(property "Status" "Obsolete"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10204,7 +10252,7 @@
 				)
 			)
 		)
-		(symbol "MMA8653FCR1_0_1"
+		(symbol "MMA8653FCR1_Obsolete_0_1"
 			(rectangle
 				(start -7.62 7.62)
 				(end 10.16 -7.62)
@@ -10217,7 +10265,7 @@
 				)
 			)
 		)
-		(symbol "MMA8653FCR1_1_1"
+		(symbol "MMA8653FCR1_Obsolete_1_1"
 			(pin power_in line
 				(at 0 12.7 270)
 				(length 5.08)

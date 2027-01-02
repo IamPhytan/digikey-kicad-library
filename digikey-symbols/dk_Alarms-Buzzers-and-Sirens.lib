@@ -27,11 +27,11 @@ X ~ 2 -100 0 100 R 50 50 1 1 I
 ENDDRAW
 ENDDEF
 #
-# PKMCS0909E4000-R1
+# PKMCS0909E4000-R1_LTB
 #
-DEF PKMCS0909E4000-R1 BZ 0 1 Y Y 1 F N
+DEF PKMCS0909E4000-R1_LTB BZ 0 1 Y Y 1 F N
 F0 "BZ" 0 200 60 H V L C N N
-F1 "PKMCS0909E4000-R1" -100 -100 60 H V L C N N
+F1 "PKMCS0909E4000-R1_LTB" -100 -100 60 H V L C N N
 F2 "digikey-footprints:Piezo_9x9mm_PKMCS0909E4000-R1" 200 200 60 H I L C N N
 F3 "https://www.murata.com/~/media/webrenewal/products/sound/sounder/vppt-buzj083-d.ashx" 200 300 60 H I L C N N
 F4 "490-9647-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -42,7 +42,7 @@ F8 "https://www.murata.com/~/media/webrenewal/products/sound/sounder/vppt-buzj08
 F9 "/product-detail/en/murata-electronics-north-america/PKMCS0909E4000-R1/490-9647-1-ND/4878401" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "AUDIO PIEZO TRANSDUCER 12.5V SMD" 200 1000 60 H I L CNN "Description"
 F11 "Murata Electronics North America" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Last Time Buy" 200 1200 60 H I L CNN "Status"
 DRAW
 A 200 50 71 450 -450 0 1 0 N 250 100 250 0
 A 200 50 112 634 -634 0 1 0 N 250 150 250 -50

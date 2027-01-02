@@ -1,6 +1,6 @@
 EESchema-DOCLIB  Version 2.0
 #
-$CMP WIZ820IO
+$CMP WIZ820IO_NRND
 D IC MODULE W5200+MAG JACK
 K 1278-1015-ND 
 F https://www.wiznet.io/wp-content/uploads/wiznethome/Network%20Module/WIZ820io/Document/WIZ820io_User_Manual_V1.0.pdf
@@ -30,19 +30,19 @@ K 428-3631-1-ND
 F http://www.cypress.com/?docID=49680
 $ENDCMP
 #
-$CMP FT232RL-REEL
+$CMP FT232RL-REEL_Obsolete
 D IC USB FS SERIAL UART 28-SSOP
 K 768-1007-1-ND USBmadeEZ-UART
 F https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf
 $ENDCMP
 #
-$CMP FT232RQ-REEL
+$CMP FT232RQ-REEL_Obsolete
 D IC USB FS SERIAL UART 32-QFN
 K 768-1008-1-ND USBmadeEZ-UART
 F https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf
 $ENDCMP
 #
-$CMP FT2232D-REEL
+$CMP FT2232D-REEL_Obsolete
 D IC USB FS DUAL UART/FIFO 48-LQFP
 K 768-1010-1-ND USBmadeEZ-FIFO, FT-X, X-Chip
 F http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232D.pdf

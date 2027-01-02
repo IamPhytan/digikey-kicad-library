@@ -54,7 +54,7 @@ K 568-5931-1-ND Automotive, AEC-Q100
 F https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf
 $ENDCMP
 #
-$CMP PCA9685PW_112
+$CMP PCA9685PW_112_Obsolete
 D IC LED DRVR LIN DIM 25MA 28TSSOP
 K 568-8366-5-ND 
 F https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf

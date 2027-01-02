@@ -123,11 +123,11 @@ X OUT_1 16 600 300 100 L 50 50 1 1 O
 ENDDRAW
 ENDDEF
 #
-# ULN2803ADWR
+# ULN2803ADWR_Obsolete
 #
-DEF ULN2803ADWR Q 0 1 Y Y 1 F N
+DEF ULN2803ADWR_Obsolete Q 0 1 Y Y 1 F N
 F0 "Q" -750 940 60 H V C C N N
-F1 "ULN2803ADWR" -280 -250 60 H V L C N N
+F1 "ULN2803ADWR_Obsolete" -280 -250 60 H V L C N N
 F2 "digikey-footprints:SOIC-18_W7.5mm" 200 200 60 H I L C N N
 F3 "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fuln2803a" 200 300 60 H I L C N N
 F4 "296-15777-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
@@ -138,7 +138,7 @@ F8 "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A
 F9 "/product-detail/en/texas-instruments/ULN2803ADWR/296-15777-1-ND/598088" 200 900 60 H I L CNN "DK_Detail_Page"
 F10 "TRANS 8NPN DARL 50V 0.5A 18SO" 200 1000 60 H I L CNN "Description"
 F11 "Texas Instruments" 200 1100 60 H I L CNN "Manufacturer"
-F12 "Active" 200 1200 60 H I L CNN "Status"
+F12 "Obsolete" 200 1200 60 H I L CNN "Status"
 DRAW
 C -440 200 10 0 1 0 N
 C -440 400 10 0 1 0 N
