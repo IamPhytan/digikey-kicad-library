@@ -8,18 +8,10 @@ A KiCad 10 library of 1,073 parts. Each symbol is linked to one footprint and ha
 
 **[Download the latest version](https://github.com/Handmade-Electronics/digikey-kicad-library/releases/latest)** · **[See what changed](CHANGELOG.md)** · **[What the words mean](DEFINITIONS.md)**
 
-## What we corrected
-
-We compared the footprints with the manufacturers' datasheets and drawings, and fixed the ones that were wrong. The [change log](CHANGELOG.md) lists every part we changed, why, and which document we used. Where the pads changed, a picture shows the old pads in red and the new pads in green.
-
-We also added missing vias, and areas to keep free of copper.
-
-Many connectors and radio modules also show where the edge of your board goes. Radio modules with a built-in antenna show where to keep copper away, if the manufacturer gives that information.
-
 ## What the version name means
 
 ```
-v2.2.0-HE.1
+v2.2.1-HE.1
  │ │ │  │ └─ Release: goes up if we have to fix this same version
  │ │ │  └─── HE: Handmade Electronics
  │ │ └────── Small fix: a few small corrections
@@ -27,9 +19,17 @@ v2.2.0-HE.1
  └────────── Major: a large change, such as needing a newer KiCad
 ```
 
-So v2.2.0-HE.1 is the second update to version 2, and our first release of it.
+So v2.2.1-HE.1 is the first small fix to the second update of version 2, and our first release of it.
 
 Read the [change log](CHANGELOG.md) before you update, whichever number went up.
+
+## What we corrected
+
+We compared the footprints with the manufacturers' datasheets and drawings, and fixed the ones that were wrong. The [change log](CHANGELOG.md) lists every part we changed, why, and which document we used. Where the pads changed, a picture shows the old pads in red and the new pads in green.
+
+We also added missing vias, and areas to keep free of copper.
+
+Many connectors and radio modules also show where the edge of your board goes. Radio modules with a built-in antenna show where to keep copper away, if the manufacturer gives that information.
 
 ## Who does the work
 

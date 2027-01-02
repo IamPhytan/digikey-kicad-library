@@ -2,7 +2,7 @@
 
 This fork is maintained by Handmade Electronics. It is not an official DigiKey release.
 
-New to our version names, such as v2.2.0-HE.1? See [what the version name means](README.md#what-the-version-name-means).
+New to our version names, such as v2.2.1-HE.1? See [what the version name means](README.md#what-the-version-name-means).
 
 Not sure what a word means, such as "via" or "courtyard"? See the [definitions](DEFINITIONS.md).
 
@@ -10,12 +10,10 @@ Each section shows only what changed since the version before it. If you're movi
 
 **Contents**
 
-- [v2.2.0-HE.1](#v220-he1)
-  - [🔴 Could ruin a board](#-could-ruin-a-board)
+- [v2.2.1-HE.1](#v221-he1)
   - [🟠 May not fit or solder well](#-may-not-fit-or-solder-well)
-  - [🟡 Minor](#-minor)
-  - [⚪ Not checked](#-not-checked)
   - [Added](#added)
+- [v2.2.0-HE.1](#v220-he1)
 - [v2.1.0-HE.1](#v210-he1)
 - [v2.0.0-HE.1](#v200-he1)
 
@@ -34,6 +32,46 @@ Changes are listed with the most serious first:
 Compare your board with the entry below. To bring in the correction, use
 *Tools → Update Symbols from Library* in the schematic editor, then
 *Update PCB from Schematic* and *Tools → Update Footprints from Library* in the board editor.
+
+---
+
+## v2.2.1-HE.1
+
+Compared with v2.2.0-HE.1.
+
+This version fixes five parts whose pads were too close together to separate two voltages. Nothing else has changed in the symbols and footprints.
+
+**Check your board if you used an ACS712, ISO1540DR or ILD207T.** If it separates a high voltage, measure the gap between the two rows of pads before you use the board. To bring in the fix, update the symbol first, because it points to a new footprint.
+
+### 🟠 May not fit or solder well
+
+#### Pads too close together to separate two voltages
+
+These parts keep a high voltage apart from a low one. They shared a footprint with ordinary chips, which leaves less space than the manufacturer asks for. They now have their own footprints. Top copper is not allowed between the two rows of pads, which is our choice. Keep copper on the two sides apart on the other layers too.
+
+Click a part number for a picture: red is v2.2.0-HE.1, green is the layout now.
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [ACS712ELCTR-05B-T](pad-changes/v2.2.1/SOIC-8_W3.9mm_Gap4.2mm.png) | SOIC-8_W3.9mm_Gap4.2mm | Rows of pads 2.9 mm apart | 4.2 mm apart | Allegro ACS712 datasheet, revision 22, page 15, shows 3.85 mm. We use the pads Allegro gives for the newer ACS724 (ACS724-DS, revision 25, page 24) |
+| [ACS712ELCTR-20A-T](pad-changes/v2.2.1/SOIC-8_W3.9mm_Gap4.2mm.png) | SOIC-8_W3.9mm_Gap4.2mm | Rows of pads 2.9 mm apart | 4.2 mm apart | Allegro ACS712 datasheet, revision 22, page 15, shows 3.85 mm. We use the pads Allegro gives for the newer ACS724 (ACS724-DS, revision 25, page 24) |
+| [ACS712ELCTR-30A-T](pad-changes/v2.2.1/SOIC-8_W3.9mm_Gap4.2mm.png) | SOIC-8_W3.9mm_Gap4.2mm | Rows of pads 2.9 mm apart | 4.2 mm apart | Allegro ACS712 datasheet, revision 22, page 15, shows 3.85 mm. We use the pads Allegro gives for the newer ACS724 (ACS724-DS, revision 25, page 24) |
+| [ILD207T](pad-changes/v2.2.1/SOIC-8_5.84x3.91mm_Gap4.32mm.png) | SOIC-8_5.84x3.91mm_Gap4.32mm | Rows of pads 2.9 mm apart, and the body outline was 4.9 mm long instead of 5.84 mm | 4.32 mm apart, longer outline | Vishay 83647, revision 2.3, page 6 |
+| [ISO1540DR](pad-changes/v2.2.1/SOIC-8_W3.9mm_Gap4.2mm.png) | SOIC-8_W3.9mm_Gap4.2mm | Rows of pads 2.9 mm apart | 4.2 mm apart | TI ISO1540 datasheet, pages 8 and 34. TI's example shows 3.85 mm, but its text asks for more than 4 mm |
+
+### Added
+
+#### New footprints
+
+Both have a 3D model. We drew the one for the ILD207T from Vishay's drawing. It is simplified.
+
+| Part | Footprint |
+|---|---|
+| ACS712ELCTR-05B-T | SOIC-8_W3.9mm_Gap4.2mm |
+| ACS712ELCTR-20A-T | SOIC-8_W3.9mm_Gap4.2mm |
+| ACS712ELCTR-30A-T | SOIC-8_W3.9mm_Gap4.2mm |
+| ILD207T | SOIC-8_5.84x3.91mm_Gap4.32mm |
+| ISO1540DR | SOIC-8_W3.9mm_Gap4.2mm |
 
 ---
 

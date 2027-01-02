@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOIC-8_W3.9mm"
+		(property "Footprint" "digikey-footprints:SOIC-8_W3.9mm_Gap4.2mm"
 			(at 7.62 10.16 0)
 			(show_name no)
 			(do_not_autoplace no)
