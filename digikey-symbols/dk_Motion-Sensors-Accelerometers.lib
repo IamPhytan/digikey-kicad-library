@@ -88,9 +88,10 @@ F6 "Sensors, Transducers" 200 600 60 H I L CNN "Category"
 F7 "Motion Sensors - Accelerometers" 200 700 60 H I L CNN "Family"
 F8 "http://www.st.com/content/ccc/resource/technical/document/datasheet/23/c3/ea/bf/8f/d9/41/df/DM00040962.pdf/files/DM00040962.pdf/jcr:content/translations/en.DM00040962.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/stmicroelectronics/LIS3DSHTR/497-13244-1-ND/3635108" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "ACCEL 2-16G I2C/SPI 16LGA" 200 1000 60 H I L CNN "Description"
+F10 "ACCEL 2-16G I2C/SPI 16LGA. Replaced by LIS2HH12TR: different design. 8 g at most instead of 16 g. Smaller package, other pins and software" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "LIS2HH12TR (different design). 8 g at most instead of 16 g. Smaller package, other pins and software" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -400 500 300 -400 0 1 0 f
 X VDD_IO 1 -100 700 200 D 50 50 1 1 W
@@ -233,6 +234,7 @@ F9 "/product-detail/en/stmicroelectronics/LIS2HH12TR/497-15069-1-ND/5043075" 200
 F10 "ACCELEROMETER 2-8G I2C/SPI 12LGA" 200 1000 60 H I L CNN "Description"
 F11 "STMicroelectronics" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "LIS3DSHTR" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -400 300 300 -400 0 1 0 f
 X SCL/SPC 1 -600 100 200 R 50 50 1 1 I
@@ -304,6 +306,7 @@ F9 "/product-detail/en/analog-devices-inc/ADXL335BCPZ-RL7/ADXL335BCPZ-RL7CT-ND/1
 F10 "ACCELEROMETER 3G ANALOG 16LFCSP" 200 1000 60 H I L CNN "Description"
 F11 "Analog Devices Inc." 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "ADXL337BCPZ-RL7" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -300 400 300 -500 0 1 0 f
 X NC 1 -500 -200 200 R 50 50 1 1 N
@@ -339,9 +342,10 @@ F6 "Sensors, Transducers" 200 600 60 H I L CNN "Category"
 F7 "Motion Sensors - Accelerometers" 200 700 60 H I L CNN "Family"
 F8 "https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL337.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/analog-devices-inc/ADXL337BCPZ-RL7/ADXL337BCPZ-RL7CT-ND/3042473" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "ACCELEROMETER 3G ANALOG 16LFCSP" 200 1000 60 H I L CNN "Description"
+F10 "ACCELEROMETER 3G ANALOG 16LFCSP. Replaced by ADXL335BCPZ-RL7: different pins. Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm" 200 1000 60 H I L CNN "Description"
 F11 "Analog Devices Inc." 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "ADXL335BCPZ-RL7 (different pins). Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -300 500 300 -500 0 1 0 f
 X RES 1 -100 -700 200 U 50 50 1 1 I

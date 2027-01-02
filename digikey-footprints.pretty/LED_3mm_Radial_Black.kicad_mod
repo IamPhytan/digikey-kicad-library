@@ -75,8 +75,8 @@
 		(uuid "6b871f3b-bde2-475c-a09d-88ae83783615")
 	)
 	(fp_arc
-		(start -3.12 -1)
-		(mid -2.757027 -1.487027)
+		(start -3.0305 -1.1503)
+		(mid -2.6939 -1.5476)
 		(end -2.27 -1.85)
 		(stroke
 			(width 0.1)
@@ -87,14 +87,14 @@
 	)
 	(fp_arc
 		(start -2.27 1.85)
-		(mid -2.757027 1.487027)
-		(end -3.12 1)
+		(mid -2.6939 1.5476)
+		(end -3.0305 1.1503)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3f4d8493-6eaf-4240-b2d8-d940de7f1138")
+		(uuid "b2932c23-9388-576f-b9ee-f54da74de0d8")
 	)
 	(fp_arc
 		(start -0.274533 -1.841615)

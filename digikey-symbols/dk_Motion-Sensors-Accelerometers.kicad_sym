@@ -662,7 +662,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "ADXL335BCPZ-RL7CT-ND"
+		(property "Replaces" "ADXL337BCPZ-RL7"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "ADXL335BCPZ-RL7CT-ND ADXL337BCPZ-RL7"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1049,7 +1061,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "ACCELEROMETER 3G ANALOG 16LFCSP"
+		(property "Description" "ACCELEROMETER 3G ANALOG 16LFCSP. Replaced by ADXL335BCPZ-RL7: different pins. Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1146,6 +1158,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "ADXL335BCPZ-RL7 (different pins). Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,7 +5735,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "497-15069-1-ND"
+		(property "Replaces" "LIS3DSHTR"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "497-15069-1-ND LIS3DSHTR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6962,7 +6998,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "ACCEL 2-16G I2C/SPI 16LGA"
+		(property "Description" "ACCEL 2-16G I2C/SPI 16LGA. Replaced by LIS2HH12TR: different design. 8 g at most instead of 16 g. Smaller package, other pins and software"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7059,6 +7095,18 @@
 			)
 		)
 		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "LIS2HH12TR (different design). 8 g at most instead of 16 g. Smaller package, other pins and software"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)

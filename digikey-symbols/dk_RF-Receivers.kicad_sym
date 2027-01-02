@@ -164,6 +164,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "1530-1011-1-ND SiRFstarIV™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "A2235-H_Obsolete_0_1"
 			(rectangle
 				(start -10.16 10.16)

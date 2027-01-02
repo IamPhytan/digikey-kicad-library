@@ -13,7 +13,7 @@ F http://www.st.com/content/ccc/resource/technical/document/datasheet/3c/ae/50/8
 $ENDCMP
 #
 $CMP LIS3DSHTR_Obsolete
-D ACCEL 2-16G I2C/SPI 16LGA
+D ACCEL 2-16G I2C/SPI 16LGA. Replaced by LIS2HH12TR: different design. 8 g at most instead of 16 g. Smaller package, other pins and software
 K 497-13244-1-ND 
 F http://www.st.com/content/ccc/resource/technical/document/datasheet/23/c3/ea/bf/8f/d9/41/df/DM00040962.pdf/files/DM00040962.pdf/jcr:content/translations/en.DM00040962.pdf
 $ENDCMP
@@ -38,7 +38,7 @@ $ENDCMP
 #
 $CMP LIS2HH12TR
 D ACCELEROMETER 2-8G I2C/SPI 12LGA
-K 497-15069-1-ND 
+K 497-15069-1-ND  LIS3DSHTR
 F http://www.st.com/content/ccc/resource/technical/document/datasheet/c9/16/f2/79/ca/31/47/89/DM00096789.pdf/files/DM00096789.pdf/jcr:content/translations/en.DM00096789.pdf
 $ENDCMP
 #
@@ -50,12 +50,12 @@ $ENDCMP
 #
 $CMP ADXL335BCPZ-RL7
 D ACCELEROMETER 3G ANALOG 16LFCSP
-K ADXL335BCPZ-RL7CT-ND 
+K ADXL335BCPZ-RL7CT-ND  ADXL337BCPZ-RL7
 F https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf
 $ENDCMP
 #
 $CMP ADXL337BCPZ-RL7_NRND
-D ACCELEROMETER 3G ANALOG 16LFCSP
+D ACCELEROMETER 3G ANALOG 16LFCSP. Replaced by ADXL335BCPZ-RL7: different pins. Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm
 K ADXL337BCPZ-RL7CT-ND 
 F https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL337.pdf
 $ENDCMP

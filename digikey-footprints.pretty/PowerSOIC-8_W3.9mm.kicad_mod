@@ -303,8 +303,20 @@
 	(pad "9" smd rect
 		(at 0 0)
 		(size 3.1 2.4)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "bee7fa66-aef3-4784-9817-00c6a83ef0bb")
+	)
+	(pad "" smd rect
+		(at -0.65 0)
+		(size 0.96 2.21)
+		(layers "F.Paste")
+		(uuid "1074ba62-9fea-58d4-ac77-6b603224437a")
+	)
+	(pad "" smd rect
+		(at 0.65 0)
+		(size 0.96 2.21)
+		(layers "F.Paste")
+		(uuid "e03b91e1-7bae-546e-a9fa-9503913fe6b3")
 	)
 	(pad "9" smd rect
 		(at 0 0)

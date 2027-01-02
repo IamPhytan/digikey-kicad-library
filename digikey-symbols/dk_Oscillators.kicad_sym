@@ -1062,6 +1062,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "631-1156-1-ND XPRESSO™ FXO-HC53"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XLH536025_000000I_0_1"
 			(rectangle
 				(start 5.08 2.54)
@@ -1350,6 +1361,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "631-1277-ND XPRESSO™ FXO-HC73"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XLH736022_579200I_0_1"
 			(rectangle
 				(start 5.08 5.08)
@@ -1636,6 +1658,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "631-1362-ND XPRESSO™ FXO-LC73"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XLL736200_000000I_0_1"

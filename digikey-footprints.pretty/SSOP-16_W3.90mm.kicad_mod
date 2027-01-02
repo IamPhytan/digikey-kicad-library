@@ -54,96 +54,6 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.1 2.5)
-		(end -2.1 2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "bff688e9-1a87-415e-8790-304d02fe9141")
-	)
-	(fp_line
-		(start -2.1 2.6)
-		(end -1.65 2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "1e5b400e-00a8-4187-ad33-e894b7722980")
-	)
-	(fp_line
-		(start -1.55 -2.5)
-		(end -1.95 -2.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "fb252444-5acf-45a1-843b-622f67ff3ba4")
-	)
-	(fp_line
-		(start -1.45 -2.6)
-		(end -1.55 -2.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "7a356c13-003c-48a5-836d-d7b49280afef")
-	)
-	(fp_line
-		(start -1.05 -2.6)
-		(end -1.45 -2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "14788ea0-6b54-48d1-806a-b13096021c5b")
-	)
-	(fp_line
-		(start 2.1 -2.6)
-		(end 1.75 -2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "3d28fe06-7f58-4472-9568-8eb8710a9a25")
-	)
-	(fp_line
-		(start 2.1 -2.5)
-		(end 2.1 -2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "80f862de-fac9-4a0f-8cb3-3ab40e289014")
-	)
-	(fp_line
-		(start 2.1 2.5)
-		(end 2.1 2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "c87b0d2a-6aab-4991-9b70-18456d8f687c")
-	)
-	(fp_line
-		(start 2.1 2.6)
-		(end 1.7 2.6)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "611caa4a-03f5-4958-bded-42f7f3ebb665")
-	)
-	(fp_line
 		(start -4 -2.75)
 		(end -4 2.75)
 		(stroke
@@ -243,6 +153,36 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_line
+		(start -2.11 -2.68)
+		(end 2.11 -2.68)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a791ac8a-f385-54a0-9d24-a71014d2a8bf")
+	)
+	(fp_line
+		(start 2.11 2.68)
+		(end -2.11 2.68)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "272c942b-fa54-5238-b391-2643103b9edb")
+	)
+	(fp_line
+		(start -2.11 -2.68)
+		(end -3.6 -2.68)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b83b643-ba18-5996-8619-2e71b9bbbca3")
 	)
 	(pad "1" smd rect
 		(at -2.4638 -2.2225)

@@ -126,9 +126,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAA-T/1490-1024-ND/4626388" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -250,9 +251,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAA-R7/1490-1031-1-ND/4626399" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -320,9 +322,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAB-R7/1490-1032-1-ND/4626400" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -432,9 +435,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "https://www.nordicsemi.com/-/media/DocLib/Other/Product_Spec/nRF51422PSv32.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51422-QFAC-R/1490-1040-1-ND/5044280" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -502,9 +506,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-CFAC-R/1490-1041-1-ND/5044281" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 62UFBGA" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 62UFBGA. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -400 700 700 -3100 0 1 0 f
 X AVDD A1 100 800 100 D 50 50 1 1 W
@@ -585,9 +590,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R/1490-1042-1-ND/5044282" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -655,9 +661,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver ICs" 200 700 60 H I L CNN "Family"
 F8 "http://infocenter.nordicsemi.com/pdf/nRF51822_PB_v2.5.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/nordic-semiconductor-asa/NRF51822-QFAC-R7/1490-1049-1-ND/5125206" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
+F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Not For New Designs" 200 1200 60 H I L CNN "Status"
+F13 "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -800 1700 400 -2100 0 1 0 f
 X VDD 1 -200 1900 200 D 50 50 1 1 W
@@ -728,6 +735,7 @@ F9 "/product-detail/en/nordic-semiconductor-asa/NRF52832-QFAA-R/1490-1052-1-ND/5
 F10 "IC RF TXRX+MCU BLUETOOTH 48VFQFN" 200 1000 60 H I L CNN "Description"
 F11 "Nordic Semiconductor ASA" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "NRF51422-QFAC-R, NRF51822-CFAC-R, NRF51822-QFAA-R7, NRF51822-QFAA-T, NRF51822-QFAB-R7, NRF51822-QFAC-R7, NRF51822-QFAC-R" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -700 1900 600 -1900 0 1 0 f
 X DEC1 1 -100 2100 200 D 50 50 1 1 W

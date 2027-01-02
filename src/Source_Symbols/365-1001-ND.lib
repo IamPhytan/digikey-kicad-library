@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF 365-1001-ND Q 0 40 Y Y 1 F N
 F0 "Q" -325 175 60 H V C CNN
 F1 "365-1001-ND" 175 -175 60 H V C CNN
-F2 "digikey-footprints:TO-92-3" 435 160 60 H I L CNN
+F2 "digikey-footprints:TO-92Flat-3_OH090U" 435 160 60 H I L CNN
 F3 "" 800 1100 60 H I L CNN
 DRAW
 S 1 51 101 -49 0 1 0 N

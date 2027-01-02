@@ -47756,7 +47756,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "102-4003-1-ND UJ2"
+		(property "Replaces" "UX60-MB-5ST"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "102-4003-1-ND UJ2 UX60-MB-5ST"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49024,7 +49036,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "CONN RCPT USB2.0 MINI B SMD R/A"
+		(property "Description" "CONN RCPT USB2.0 MINI B SMD R/A. Replaced by UJ2-MBH-1-SMT-TR: same pins, different footprint. Works down to -20 C instead of -30 C. Other pads and holes"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49121,6 +49133,18 @@
 			)
 		)
 		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "UJ2-MBH-1-SMT-TR (same pins, different footprint). Works down to -20 C instead of -30 C. Other pads and holes"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -55,56 +55,6 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start 0.2032 1.1938)
-		(end 0.2032 3.302)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "902f5478-50ce-4966-b523-035b91dabb8e")
-	)
-	(fp_line
-		(start 0.2032 1.2004)
-		(end -0.0468 1.2004)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "cf868068-984e-4e91-aa84-af6cd39a94df")
-	)
-	(fp_line
-		(start 1.2 -1.0414)
-		(end 5.8674 -1.0414)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "0abd4ddd-f5c4-46ca-a33d-a4461943cf20")
-	)
-	(fp_line
-		(start 5.8928 5.5626)
-		(end 0.6 5.5528)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "2e9bd64a-86b8-4f70-9186-bf516e6818cd")
-	)
-	(fp_line
-		(start 6.3092 1.2048)
-		(end 6.3092 3.3)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "b28dcf6c-ba1d-40d6-93a5-41bf30e704a2")
-	)
-	(fp_line
 		(start -1.35 -1.35)
 		(end -1.35 5.85)
 		(stroke
@@ -145,8 +95,8 @@
 		(uuid "40ed6150-4540-4817-a29e-f9efd7354f4c")
 	)
 	(fp_line
-		(start 0.25 -1)
-		(end 0.25 5.5)
+		(start 0.25 -0.75)
+		(end 0.25 5.25)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -155,8 +105,8 @@
 		(uuid "142e36b5-5a3c-4153-8119-a11e704f71fd")
 	)
 	(fp_line
-		(start 0.25 -1)
-		(end 6.25 -1)
+		(start 0.25 -0.75)
+		(end 6.25 -0.75)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -165,8 +115,8 @@
 		(uuid "3b525554-7530-4f56-bb36-aeba5014f83a")
 	)
 	(fp_line
-		(start 6.25 -1)
-		(end 6.25 5.5)
+		(start 6.25 -0.75)
+		(end 6.25 5.25)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -175,8 +125,8 @@
 		(uuid "3d8924a1-ea5c-400b-a844-9fb0cb06991b")
 	)
 	(fp_line
-		(start 6.25 5.5)
-		(end 0.25 5.5)
+		(start 6.25 5.25)
+		(end 0.25 5.25)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -194,6 +144,46 @@
 				(thickness 0.15)
 			)
 		)
+	)
+	(fp_line
+		(start 1.26 -0.86)
+		(end 5.575 -0.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b61d813b-364e-527f-8aaf-240ce3ff0080")
+	)
+	(fp_line
+		(start 6.36 1.255)
+		(end 6.36 3.245)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "718284af-b8ab-5752-8123-37bb858bf411")
+	)
+	(fp_line
+		(start 5.575 5.36)
+		(end 0.925 5.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "570fb732-33f8-5dac-934d-557e6160f161")
+	)
+	(fp_line
+		(start 0.14 3.245)
+		(end 0.14 1.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3df52b18-2e43-5af5-86db-3caae1f4ec02")
 	)
 	(pad "1" thru_hole rect
 		(at 0 0)

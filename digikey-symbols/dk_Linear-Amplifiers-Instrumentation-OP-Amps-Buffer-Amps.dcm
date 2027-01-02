@@ -26,7 +26,7 @@ $ENDCMP
 #
 $CMP LM358P
 D IC OPAMP GP 2 CIRCUIT 8DIP
-K 296-1395-5-ND 
+K 296-1395-5-ND  LM358N
 F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Flm358
 $ENDCMP
 #
@@ -86,7 +86,7 @@ $ENDCMP
 #
 $CMP LM324AN
 D IC OPAMP GP 4 CIRCUIT 14DIP
-K 296-9542-5-ND 
+K 296-9542-5-ND  LM324N
 F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Flm224
 $ENDCMP
 #
@@ -139,7 +139,7 @@ F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2
 $ENDCMP
 #
 $CMP LM324N488_Obsolete
-D IC OPAMP GP 4 CIRCUIT 14DIP
+D IC OPAMP GP 4 CIRCUIT 14DIP. Replaced by LM324AN: same footprint and pins. From TI. Use it at up to 30 V instead of 32 V
 K LM324NFS-ND 
 F https://www.onsemi.com/pub/Collateral/LM2902A-D.pdf
 $ENDCMP
@@ -151,7 +151,7 @@ F https://www.onsemi.com/pub/Collateral/LM358A-D.pdf
 $ENDCMP
 #
 $CMP LM358N_Obsolete
-D IC OPAMP GP 2 CIRCUIT 8DIP
+D IC OPAMP GP 2 CIRCUIT 8DIP. Replaced by LM358P: same footprint and pins. From TI. Use it at up to 30 V instead of 32 V
 K LM358NFS-ND 
 F https://www.onsemi.com/pub/Collateral/LM358A-D.pdf
 $ENDCMP

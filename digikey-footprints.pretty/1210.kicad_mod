@@ -55,24 +55,24 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -0.34 -1.38)
-		(end 0.31 -1.38)
+		(start -0.235 -1.38)
+		(end 0.235 -1.38)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "cd149ffc-4664-4b9b-8bbd-916e19843007")
+		(uuid "81a79d30-8552-50c7-8b6a-b598ed4285f6")
 	)
 	(fp_line
-		(start -0.34 1.36)
-		(end 0.3 1.36)
+		(start -0.235 1.36)
+		(end 0.235 1.36)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8b1a96a9-4701-4d4b-8fb4-2d17aa474425")
+		(uuid "ec61500e-dc16-58fe-b6bc-060154c92ff7")
 	)
 	(fp_line
 		(start -2.16 -1.78)

@@ -56,7 +56,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC THERMOCOUPLE A W/COMP 14CDIP"
+		(property "Description" "IC THERMOCOUPLE A W/COMP 14CDIP. Replaced by AD8495ARMZ: different design. Gives 5 mV per degree C instead of 10 mV, so the circuit or software must change"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -153,6 +153,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "AD8495ARMZ (different design). Gives 5 mV per degree C instead of 10 mV, so the circuit or software must change"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)

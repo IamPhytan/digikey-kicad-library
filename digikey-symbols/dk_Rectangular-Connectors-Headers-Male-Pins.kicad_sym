@@ -2665,6 +2665,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "609-3695-1-ND Minitek127® 1.27mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "20021121-00010C4LF_1_1"
 			(rectangle
 				(start -2.54 6.35)
@@ -5131,6 +5142,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "609-3219-ND BERGSTIK® II"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "67996-412HLF_0_1"
 			(rectangle
 				(start -2.54 6.35)
@@ -5523,6 +5545,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "609-3355-ND BERGSTIK® II"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "68021-412HLF_0_1"

@@ -880,6 +880,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "475-2709-1-ND SMARTLED® 0603"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "LG_L29K-G2J1-24-Z_Obsolete_0_1"
 			(polyline
 				(pts

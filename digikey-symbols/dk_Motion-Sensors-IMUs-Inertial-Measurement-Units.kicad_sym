@@ -3419,6 +3419,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "1428-1019-1-ND MotionTracking™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "MPU-9250_Obsolete_0_1"
 			(rectangle
 				(start -17.78 10.16)

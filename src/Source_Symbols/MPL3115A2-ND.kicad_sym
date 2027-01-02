@@ -192,7 +192,7 @@
 			(pin bidirectional line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "SDL"
+				(name "SDA"
 					(effects
 						(font
 							(size 1.27 1.27)

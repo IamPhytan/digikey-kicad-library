@@ -800,6 +800,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "LTC4412ES6#TRMPBFCT-ND PowerPath™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "LTC4412ES6_TRMPBF_0_1"
 			(rectangle
 				(start -7.62 -5.08)

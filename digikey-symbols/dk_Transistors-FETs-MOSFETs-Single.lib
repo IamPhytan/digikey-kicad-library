@@ -297,6 +297,7 @@ F9 "/product-detail/en/alpha-omega-semiconductor-inc/AO3401A/785-1001-1-ND/18559
 F10 "MOSFET P-CH 30V 4A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "Alpha & Omega Semiconductor Inc." 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "IRLML6401TRPBF, IRLML6402TRPBF" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1028,9 +1029,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - FETs, MOSFETs - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.infineon.com/dgdl/irlml2402pbf.pdf?fileId=5546d462533600a401535664e5ef25fa" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/infineon-technologies/IRLML2402TRPBF/IRLML2402PBFCT-ND/812508" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "MOSFET N-CH 20V 1.2A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "MOSFET N-CH 20V 1.2A SOT-23. Replaced by IRLML6344TRPBF: same footprint and pins. Higher ratings: 30 V, 5 A" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "IRLML6344TRPBF (same footprint and pins). Higher ratings: 30 V, 5 A" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1068,9 +1070,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - FETs, MOSFETs - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.infineon.com/dgdl/irlml2502pbf.pdf?fileId=5546d462533600a401535668048e2606" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/infineon-technologies/IRLML2502TRPBF/IRLML2502TRPBFCT-ND/812502" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "MOSFET N-CH 20V 4.2A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "MOSFET N-CH 20V 4.2A SOT-23. Replaced by IRLML6344TRPBF: same footprint and pins. Higher ratings: 30 V, 5 A" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "IRLML6344TRPBF (same footprint and pins). Higher ratings: 30 V, 5 A" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1111,6 +1114,7 @@ F9 "/product-detail/en/infineon-technologies/IRLML6344TRPBF/IRLML6344TRPBFCT-ND/
 F10 "MOSFET N-CH 30V 5A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "IRLML2402TRPBF, IRLML2502TRPBF" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1148,9 +1152,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - FETs, MOSFETs - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.infineon.com/dgdl/irlml6401pbf.pdf?fileId=5546d462533600a401535668b96d2634" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/infineon-technologies/IRLML6401TRPBF/IRLML6401PBFCT-ND/812509" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "MOSFET P-CH 12V 4.3A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "MOSFET P-CH 12V 4.3A SOT-23. Replaced by AO3401A: same footprint and pins. Needs 2.5 V at the gate; the old part also works at 1.8 V" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "AO3401A (same footprint and pins). Needs 2.5 V at the gate; the old part also works at 1.8 V" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N
@@ -1188,9 +1193,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - FETs, MOSFETs - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.infineon.com/dgdl/irlml6402pbf.pdf?fileId=5546d462533600a401535668d5c2263c" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/infineon-technologies/IRLML6402TRPBF/IRLML6402PBFCT-ND/812500" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "MOSFET P-CH 20V 3.7A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "MOSFET P-CH 20V 3.7A SOT-23. Replaced by AO3401A: same footprint and pins. Higher ratings: 30 V, 4 A" 200 1000 60 H I L CNN "Description"
 F11 "Infineon Technologies" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "AO3401A (same footprint and pins). Higher ratings: 30 V, 4 A" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C -50 0 130 0 1 0 f
 C 0 -75 5 0 1 0 N

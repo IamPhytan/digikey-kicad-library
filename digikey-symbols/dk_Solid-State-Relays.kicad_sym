@@ -163,6 +163,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "CLA230CT-ND CPC, OptoMOS®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "CPC1002NTR_Obsolete_0_1"
 			(polyline
 				(pts
@@ -592,6 +603,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "CLA233CT-ND CPC, OptoMOS®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "CPC1017NTR_Obsolete_0_1"

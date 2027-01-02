@@ -468,9 +468,45 @@
 	(pad "29" smd rect
 		(at 0 0)
 		(size 6.17 2.4)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(solder_mask_margin 0.0001)
 		(uuid "6c11eeba-8681-4ad4-8197-167b783f63a8")
+	)
+	(pad "" smd rect
+		(at -2.09 -0.68)
+		(size 1.89 0.92)
+		(layers "F.Paste")
+		(uuid "6ab546a6-02d5-59f1-93ca-261f439faa3a")
+	)
+	(pad "" smd rect
+		(at 0 -0.68)
+		(size 1.89 0.92)
+		(layers "F.Paste")
+		(uuid "a337fdc2-fe65-5c7a-86f8-1650228cadd6")
+	)
+	(pad "" smd rect
+		(at 2.09 -0.68)
+		(size 1.89 0.92)
+		(layers "F.Paste")
+		(uuid "70d93969-7a2a-5331-998b-f68c1f7bd2a4")
+	)
+	(pad "" smd rect
+		(at -2.09 0.68)
+		(size 1.89 0.92)
+		(layers "F.Paste")
+		(uuid "1fa25119-674b-5d54-8ece-73b052f8ab21")
+	)
+	(pad "" smd rect
+		(at 0 0.68)
+		(size 1.89 0.92)
+		(layers "F.Paste")
+		(uuid "b906391f-b551-5d56-9018-e3a8af0fe84d")
+	)
+	(pad "" smd rect
+		(at 2.09 0.68)
+		(size 1.89 0.92)
+		(layers "F.Paste")
+		(uuid "4fad89dc-c08c-5293-b445-9a0d144caa2a")
 	)
 	(pad "29" smd rect
 		(at 0 1.45)

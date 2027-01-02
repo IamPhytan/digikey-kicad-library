@@ -22570,7 +22570,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT2222ALT1GOSCT-ND Automotive, AEC-Q101"
+		(property "Replaces" "MMBT2222A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT2222ALT1GOSCT-ND Automotive, AEC-Q101 MMBT2222A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23094,7 +23106,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 40V 1A SOT-23"
+		(property "Description" "TRANS NPN 40V 1A SOT-23. Replaced by MMBT2222ALT1G: same footprint and pins. 0.6 A continuous instead of 1 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23191,6 +23203,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT2222ALT1G (same footprint and pins). 0.6 A continuous instead of 1 A"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24463,7 +24487,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT2907ALT1GOSCT-ND"
+		(property "Replaces" "MMBT2907A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT2907ALT1GOSCT-ND MMBT2907A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24670,7 +24706,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS PNP 60V 0.8A SOT-23"
+		(property "Description" "TRANS PNP 60V 0.8A SOT-23. Replaced by MMBT2907ALT1G: same footprint and pins. 0.6 A continuous instead of 0.8 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24767,6 +24803,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT2907ALT1G (same footprint and pins). 0.6 A continuous instead of 0.8 A"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25726,7 +25774,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT3904LT1GOSCT-ND"
+		(property "Replaces" "MMBT3904"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT3904LT1GOSCT-ND MMBT3904"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26882,7 +26942,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 40V 0.2A SOT-23"
+		(property "Description" "TRANS NPN 40V 0.2A SOT-23. Replaced by MMBT3904LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26979,6 +27039,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT3904LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27935,7 +28007,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT3906LT1GOSCT-ND"
+		(property "Replaces" "MMBT3906"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT3906LT1GOSCT-ND MMBT3906"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28142,7 +28226,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS PNP 40V 0.2A SOT-23"
+		(property "Description" "TRANS PNP 40V 0.2A SOT-23. Replaced by MMBT3906LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28239,6 +28323,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT3906LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28882,7 +28978,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT4401LT1GOSCT-ND"
+		(property "Replaces" "MMBT4401"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT4401LT1GOSCT-ND MMBT4401"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29090,7 +29198,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 40V 0.6A SOT-23"
+		(property "Description" "TRANS NPN 40V 0.6A SOT-23. Replaced by MMBT4401LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29187,6 +29295,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT4401LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29513,7 +29633,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBT4403LT1GOSCT-ND"
+		(property "Replaces" "MMBT4403"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBT4403LT1GOSCT-ND MMBT4403"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29720,7 +29852,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS PNP 40V 0.6A SOT-23"
+		(property "Description" "TRANS PNP 40V 0.6A SOT-23. Replaced by MMBT4403LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29817,6 +29949,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBT4403LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30460,7 +30604,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "MMBTA06LT1GOSCT-ND"
+		(property "Replaces" "MMBTA06"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "MMBTA06LT1GOSCT-ND MMBTA06"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30668,7 +30824,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN 80V 0.5A SOT-23"
+		(property "Description" "TRANS NPN 80V 0.5A SOT-23. Replaced by MMBTA06LT1G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30765,6 +30921,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "MMBTA06LT1G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36983,7 +37151,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "TRANS NPN DARL 60V 5A TO-220"
+		(property "Description" "TRANS NPN DARL 60V 5A TO-220. Replaced by TIP120G: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37080,6 +37248,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "TIP120G (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37407,7 +37587,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "TIP120GOS-ND"
+		(property "Replaces" "TIP120 (onsemi)"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "TIP120GOS-ND TIP120"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

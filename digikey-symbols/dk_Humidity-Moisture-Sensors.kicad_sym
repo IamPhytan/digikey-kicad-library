@@ -754,6 +754,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "480-3651-1-ND HumidIcon™, HIH-6100"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "HIH6130-021-001_Obsolete_0_1"
 			(rectangle
 				(start -7.62 7.62)

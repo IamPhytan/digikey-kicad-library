@@ -2452,6 +2452,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "VEML6070CT-ND Filtron™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "VEML6070_Obsolete_0_1"
 			(rectangle
 				(start -7.62 5.08)
@@ -2734,6 +2745,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "497-14702-1-ND FlightSense™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "VL6180XV0NR_1_Obsolete_0_1"

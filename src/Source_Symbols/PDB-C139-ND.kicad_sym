@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Photodiode_5mm_Radial"
+		(property "Footprint" "digikey-footprints:Photodiode_5mm_FlatTop_PDB-C139"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

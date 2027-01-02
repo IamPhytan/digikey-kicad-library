@@ -161,6 +161,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "1046-1011-1-ND UltraCMOS®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "4259-63_0_1"
 			(rectangle
 				(start -7.62 2.54)
@@ -446,6 +457,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1046-1103-1-ND UltraCMOS®, HaRP™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PE42423MLBA-Z_0_1"

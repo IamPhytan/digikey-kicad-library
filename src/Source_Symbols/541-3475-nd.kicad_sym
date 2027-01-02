@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OLED_128x32_Folded"
+		(property "Footprint" "digikey-footprints:OLED_128x32_Folded"
 			(at 20.955 18.415 0)
 			(show_name no)
 			(do_not_autoplace no)

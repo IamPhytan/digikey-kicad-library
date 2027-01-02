@@ -175,6 +175,17 @@
 				)
 			)
 		)
+		(property "ki_keywords" "ATMEGA2560-16AU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATMEGA2560-16AU_1_1"
 			(rectangle
 				(start 1.27 0)
@@ -2165,6 +2176,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATMEGA328-AU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATMEGA328-AU_0_1"
 			(rectangle
 				(start -10.16 12.7)
@@ -2920,6 +2942,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATMEGA328-PU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATMEGA328-PU_0_1"
 			(rectangle
 				(start -10.16 27.94)
@@ -3601,6 +3634,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATMEGA328P-AU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ATMEGA328P-AU_0_1"
@@ -4359,6 +4403,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATMEGA328P-AURCT-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATMEGA328P-AUR_0_1"
 			(rectangle
 				(start -10.16 22.86)
@@ -5114,6 +5169,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATMEGA328P-PU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATMEGA328P-PU_0_1"
 			(rectangle
 				(start -8.89 30.48)
@@ -5795,6 +5861,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATMEGA328PB-AU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ATMEGA328PB-AU_0_1"
@@ -6550,6 +6627,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATMEGA32U4-AU-ND AVR® ATmega"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ATMEGA32U4-AU_0_1"
@@ -8578,6 +8666,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATTINY45-20PU-ND AVR® ATtiny"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATTINY45-20PU_0_1"
 			(rectangle
 				(start -5.08 5.08)
@@ -8900,6 +8999,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATTINY84A-PU-ND AVR® ATtiny"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ATTINY84A-PU_0_1"
@@ -9334,6 +9444,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATTINY85-20PU-ND AVR® ATtiny"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATTINY85-20PU_0_1"
 			(rectangle
 				(start -2.54 7.62)
@@ -9656,6 +9777,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATTINY85-20SU-ND AVR® ATtiny"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "ATTINY85-20SU_0_1"
@@ -10531,6 +10663,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "PIC12F675-I/P-ND PIC® 12F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "PIC12F675-I_P_0_1"
 			(rectangle
 				(start -5.08 10.16)
@@ -10852,6 +10995,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "PIC12F683-I/P-ND PIC® 12F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PIC12F683-I_P_0_1"
@@ -11176,6 +11330,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "PIC16F628A-I/P-ND PIC® 16F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PIC16F628A-I_P_0_1"
@@ -11679,6 +11844,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "PIC16F690-I/P-ND PIC® 16F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PIC16F690-I_P_0_1"
@@ -12218,6 +12394,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "PIC16F877A-I/P-ND PIC® 16F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PIC16F877A-I_P_0_1"
@@ -13118,6 +13305,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "PIC18F4550-I/PT-ND PIC® 18F"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "PIC18F4550-I_PT_0_1"
@@ -14095,6 +14293,17 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "PIC32MX795F512L-80I/PT-ND PIC® 32MX"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

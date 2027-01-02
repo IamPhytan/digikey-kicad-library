@@ -303,8 +303,56 @@
 	(pad "9" smd rect
 		(at 0 0)
 		(size 3.3 2.41)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "a0ecb2cf-c299-49c3-94ae-8e09819a647a")
+	)
+	(pad "" smd rect
+		(at -0.825 -1.022)
+		(size 1.45 0.24)
+		(layers "F.Paste")
+		(uuid "54bb644a-70f1-5629-8960-c4540ffe7890")
+	)
+	(pad "" smd rect
+		(at 0.825 -1.022)
+		(size 1.45 0.24)
+		(layers "F.Paste")
+		(uuid "66436ee2-e6c4-529f-b55f-6b508196e3b3")
+	)
+	(pad "" smd rect
+		(at -0.825 -0.35)
+		(size 1.45 0.3)
+		(layers "F.Paste")
+		(uuid "a8d17ac4-f09c-5b2c-bc46-8f8d8be1db7f")
+	)
+	(pad "" smd rect
+		(at 0.825 -0.35)
+		(size 1.45 0.3)
+		(layers "F.Paste")
+		(uuid "fc0638aa-a91c-5d48-9cd6-cbcdf59ffb95")
+	)
+	(pad "" smd rect
+		(at -0.825 0.35)
+		(size 1.45 0.3)
+		(layers "F.Paste")
+		(uuid "5a9a5302-50ff-53ea-b991-743bc7fc8e78")
+	)
+	(pad "" smd rect
+		(at 0.825 0.35)
+		(size 1.45 0.3)
+		(layers "F.Paste")
+		(uuid "d1c0c169-50d9-57be-93f8-5ce2a314aade")
+	)
+	(pad "" smd rect
+		(at -0.825 1.022)
+		(size 1.45 0.24)
+		(layers "F.Paste")
+		(uuid "499ea6f9-c6d5-5aaf-8ddd-879d6e89a3c3")
+	)
+	(pad "" smd rect
+		(at 0.825 1.022)
+		(size 1.45 0.24)
+		(layers "F.Paste")
+		(uuid "f93208cb-dbbe-5aee-a355-282ecdb3eca6")
 	)
 	(pad "9" thru_hole circle
 		(at -1.4 -0.7)

@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "6-PLCC_3.5x3.5mm"
+		(property "Footprint" "digikey-footprints:6-PLCC_3.5x3.5mm"
 			(at 12.7 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

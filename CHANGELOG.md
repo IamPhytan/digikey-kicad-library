@@ -10,9 +10,11 @@ Each section shows only what changed since the version before it. If you're movi
 
 **Contents**
 
-- [v2.2.1-HE.1](#v221-he1)
+- [v2.3.0-HE.1](#v230-he1)
   - [🟠 May not fit or solder well](#-may-not-fit-or-solder-well)
+  - [🟡 Minor](#-minor)
   - [Added](#added)
+- [v2.2.1-HE.1](#v221-he1)
 - [v2.2.0-HE.1](#v220-he1)
 - [v2.1.0-HE.1](#v210-he1)
 - [v2.0.0-HE.1](#v200-he1)
@@ -32,6 +34,268 @@ Changes are listed with the most serious first:
 Compare your board with the entry below. To bring in the correction, use
 *Tools → Update Symbols from Library* in the schematic editor, then
 *Update PCB from Schematic* and *Tools → Update Footprints from Library* in the board editor.
+
+---
+
+## v2.3.0-HE.1
+
+Compared with v2.2.1-HE.1.
+
+This version keeps solder paste out of the via holes under chips, shows where the board must end for parts that hang below it, and names a newer part for 28 older ones. It has the same 1,073 parts as before.
+
+In the "Checked against" column, **General rule** means the manufacturer's datasheet gives no paste pattern for that part. We then split the paste into smaller openings. We aim for about 65% of the pad, which is our choice. TI's soldering guide for chips without leads (SLUA271C, page 11) says 50–70%. Where via holes leave little room, the share is lower.
+
+If a part number is a link, the pads or vias changed. The link opens a picture: red is v2.2.1-HE.1, green is the layout now, and dashed lines are holes.
+
+Check your board if you used one of these:
+
+- **OPT3001DNPT:** the vias in its center pad are gone. Connect the pad to ground with a trace.
+- **PE42423MLBA-Z:** it now has 5 vias in its center pad instead of 9.
+- **142-0701-801, SJ1-3523N, UP2-AH-1-TH, and the XBee PRO modules with an antenna connector:** check that your board stops before the part that hangs down. See "Board edge line missing".
+
+**Before you order a board:**
+
+- **Ask for tented vias.** Tented means covered with solder mask. At JLCPCB, choose "Tented" under "Via Covering". The footprints work on 2-layer and 4-layer boards, and you do not need filled vias.
+- **Vias inside a pad stay open on the chip side.** JLCPCB can only close these by filling them, which costs extra on 4-layer boards. We keep solder paste off these holes, but a little solder may still run into them.
+- **If a part will run hot,** ask your board manufacturer about filled vias. This matters most for the A6211GLJTR-T, A4988SETTR-T, ADL5380ACPZ-R7, IXDN609SI and TMC2208-LA-T, which have less paste than most.
+
+### 🟠 May not fit or solder well
+
+#### Too much solder paste under the chip
+
+One large paste opening covered the whole center pad, or all of its bare area. Too much paste can make a chip float or tilt, and paste on an open via hole can run down it. The paste now has smaller openings that stay off the via holes. Pads are unchanged, except for the two parts in the next table.
+
+| Part | Footprint | Paste now | Checked against |
+|---|---|---|---|
+| A4988SETTR-T | VFQFN-28-1EP_5x5mm_EP3.15x3.15mm | 4 openings, 48% of the pad | General rule |
+| A6211GLJTR-T | SOIC-8-1EP_W3.9mm | 8 openings, 39% of the pad | General rule |
+| ADL5380ACPZ-R7 | WQFN-24-1EP_4x4mm | 8 openings, 45% of the pad | General rule |
+| ADXL326BCPZ-RL7 | LFQFN-16-1EP_4x4mm | 4 openings, 64% of the pad | General rule |
+| ADXL335BCPZ-RL7 | LFQFN-16-1EP_4x4mm | 4 openings, 64% of the pad | General rule |
+| ADXL337BCPZ-RL7 | LFQFN-16-1EP_3x3mm | 1 opening, 64% of the pad | General rule |
+| ADXL377BCPZ-RL7 | LFQFN-16-1EP_3x3mm | 1 opening, 64% of the pad | General rule |
+| ATWINC1500-MR210PB | WIFI_Module_ATWINC1500-MR210PB | 8 openings, 56% of the pad | General rule |
+| CAP1188-1-CP-TR | TFQFN-24-1EP_4x4mm | 4 openings, 28% of the pad | SMSC CAP1188 datasheet, revision 1.32, page 87, option 1 |
+| CC1101RGPR | QFN-20-1EP_4x4mm_RevA | 4 openings, 59% of the pad | TI drawing RGP0020H, 4226714/A. Moved outward 0.05 mm |
+| CC1200RHBT | QFN-32-1EP_5x5mm | 4 openings, 71% of the pad | TI drawing 4223442/B. It shows 1.49 mm openings; ours are 1.45 mm |
+| CC2541F256RHAR | VFQFN-40-1EP_6x6mm | 9 openings, 61% of the pad | TI drawing 4219055/B. Openings 0.09 mm smaller, to clear the vias |
+| CC2650F128RGZT | QFN-48-1EP_7x7mm | 16 openings, 56% of the pad | TI drawing 4219044/D. Openings 0.10 mm smaller, to clear the vias |
+| CC3200R1M2RGCR | VFQFN-64-1EP_9x9mm | 28 openings, 62% of the pad | General rule |
+| CCS811B-JOPD500 | VOC_Sensor_LGA-10-1EP-2.7x4mm_CCS811B | 2 openings, 65% of the pad | General rule |
+| CP2102-GMR | VFQFN-28-1EP_5x5mm | 9 openings, 63% of the pad | Silicon Labs CP2102 datasheet, revision 1.8, page 14 |
+| CP2104-F03-GM | WQFN-24-1EP_4x4mm | 8 openings, 45% of the pad | Silicon Labs CP2104 datasheet, revision 1.2, page 11. It shows paste over the vias, so we split it |
+| CSR1010A05-IQQM-R | UFQFN-32-1EP_5x5mm | 4 openings, 64% of the pad | General rule |
+| DRV8825PWPR | TSSOP-28-1EP_W4.40mm | 6 openings, 70% of the pad | TI drawing 4223582/A. It shows paste over the vias, so we split it |
+| DRV8833PWPR | TSSOP-16-1EP_W4.40mm | 3 openings, 63% of the pad | TI drawing 4224559/B. It shows paste over the vias, so we split it |
+| DRV8837DSGR | WSON-8_2x2mm | 1 joined shape, 74% of the pad | TI drawing 4218900/E. It shows paste over the vias, so we split it |
+| DRV8871DDA | PowerSOIC-8_W3.9mm | 2 openings, 57% of the pad | TI drawing 4214849/B. It shows paste over the vias, so we split it |
+| DW1000-I-TR13 | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| FT230XQ-R | WQFN-16-1EP_4x4mm | 4 openings, 64% of the pad | General rule |
+| FT232RQ-REEL | QFN-32-1EP_5x5mm | 4 openings, 71% of the pad | General rule. Uses the pattern of the TRF7970ARHBR, which shares this footprint |
+| FT234XD-R | DFN-12-1EP_3x3mm | 2 openings, 65% of the pad | General rule |
+| HPP845E031R4 | DFN-6_3x3mm_EP1 | 2 openings, 65% of the pad | General rule |
+| HPP845E131R5 | 6-DFN_3x3mm | 2 openings, 65% of the pad | General rule |
+| IXDN609SI | SOIC-8-1EP_W3.9mm | 8 openings, 39% of the pad | General rule |
+| LP55231SQE/NOPB | WQFN-24-1EP_4x4mm | 8 openings, 45% of the pad | TI drawing 4222815/A. Our vias are in other places, so we split the paste to clear them |
+| LT3652EMSE#PBF | MSOP-12-1EP_W3mm | 4 openings, 59% of the pad | General rule |
+| LT3757EMSE#PBF | MSOP-10-1EP_W3mm | 1 joined shape, 64% of the pad | General rule |
+| LTC2943IDD#PBF | WFDFN-8-1EP_3x3mm | 2 openings, 65% of the pad | General rule |
+| LTC3588EMSE-1#PBF | MSOP-10-1EP_W3mm | 1 joined shape, 64% of the pad | General rule |
+| LTC4020EUHF#PBF | WFQFN-38-1EP_5x7mm | 12 openings, 59% of the pad | General rule |
+| MAX31865ATP+ | TQFN-20-1EP_5x5mm | 4 openings, 64% of the pad | General rule |
+| MAX44009EDT+T | UDFN-6-1EP_2x2mm | 1 opening, 65% of the pad | General rule |
+| MAX9744ETH+T | TQFN-44-1EP_7x7mm | 15 openings, 60% of the pad | General rule |
+| MAX9814ETD+T | WFDFN-14-1EP_3x3mm | 2 openings, 65% of the pad | General rule |
+| MAX98306ETD+T | WFDFN-14-1EP_3x3mm | 2 openings, 65% of the pad | General rule |
+| MCP73871-2CCI/ML | QFN-20-1EP_4x4mm | 8 openings, 52% of the pad | General rule |
+| MP4410GQ-Z | QFN-10-1EP_3x3mm | 2 openings, 65% of the pad | General rule |
+| NRF24L01P-R7 | QFN-20-1EP_4x4mm_RevA | 4 openings, 59% of the pad | General rule. Uses the pattern of the CC1101RGPR, which shares this footprint |
+| NRF24L01P-T | QFN-20-1EP_4x4mm_RevA | 4 openings, 59% of the pad | General rule. Uses the pattern of the CC1101RGPR, which shares this footprint |
+| NRF51422-QFAC-R | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF51822-QFAA-R7 | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF51822-QFAA-T | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF51822-QFAB-R7 | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF51822-QFAC-R | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF51822-QFAC-R7 | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF52832-QFAA-R | QFN-48-1EP_6x6mm | 9 openings, 53% of the pad | General rule |
+| NRF8001-R2Q32-T | QFN-32-1EP_5x5mm | 4 openings, 71% of the pad | General rule. Uses the pattern of the TRF7970ARHBR, which shares this footprint |
+| OPT3001DNPT | UDFN-6-1EP_2x2mm_USON | 1 opening, 88% of the pad | TI drawing 4221434/C |
+| PE42423MLBA-Z | VFQFN-16-1EP_3x3mm | 4 openings, 57% of the pad | General rule |
+| SI4703-C19-GM | QFN-20-1EP_3x3mm | 1 opening, 73% of the pad | Silicon Labs Si4702/03-C19 datasheet, revision 1.1, page 42 |
+| SX1272IMLTRT | VQFN-28-1EP_6x6mm | 15 openings, 61% of the pad | General rule |
+| SX1276IMLTRT | VQFN-28-1EP_6x6mm | 15 openings, 61% of the pad | General rule |
+| SX1509BIULTRT | UFQFN-28-1EP_4x4mm | 4 openings, 64% of the pad | General rule |
+| TFP401APZP | HTQFP-100_14x14mm | 8 openings, 68% of the pad | TI drawing 4209826-5/C. It shows paste over the vias, so we split it |
+| TLC5940PWPR | TSSOP-28-1EP_W4.40mm | 6 openings, 70% of the pad | General rule |
+| TLC59711PWPR | TSSOP-20-1EP_W4.4mm | 4 openings, 58% of the pad | TI drawing 4207609-10/W. It shows paste over the vias, so we split it |
+| TMC2208-LA-T | VFQFN-28-1EP_5x5mm_EP3.1x3.1mm | 12 openings, 42% of the pad | General rule |
+| TPA2005D1DGNRQ1 | MSOP-8-1EP_W3mm | 2 openings, 71% of the pad | TI drawing 4218837/B. It shows paste over the vias, so we split it |
+| TPA2016D2RTJR | WQFN-20-1EP_4x4mm | 4 openings, 73% of the pad | TI drawing 4219125/A. Openings 0.04 mm smaller and moved outward, to clear the vias |
+| TPS40210DGQR | MSOP-10-1EP_W3mm_EP3.1x2.2mm_Mask2.22x1.83mm | 2 openings, 73% of the pad | TI drawing 4226759/A. It shows paste over the vias, so we split it |
+| TPS51200DRCR | VSON-10-1EP_3x3mm | 4 openings, 61% of the pad | TI drawing 4218878/B. It shows paste over the vias, so we split it |
+| TPS61200DRCR | VSON-10-1EP_3x3mm | 4 openings, 61% of the pad | TI drawing 4218878/B. It shows paste over the vias, so we split it |
+| TRF7970ARHBR | QFN-32-1EP_5x5mm | 4 openings, 71% of the pad | TI drawing 4207808-2/V |
+| WF111-E-V1 | WIFI_Module_WF111-E-V1 | 12 openings, 66% of the pad | Bluegiga WF111 datasheet, page 32. It asks for openings as large as the pad; we split them to clear the vias |
+| WF121-A-V2 | WIFI_Module_WF121-A-V2 | 9 openings, 64% of the pad | Bluegiga WF121 datasheet, page 34. It asks for openings as large as the pad; we split them to clear the vias |
+
+#### Vias removed from the center pad
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| [OPT3001DNPT](pad-changes/v2.3.0/UDFN-6-1EP_2x2mm_USON.png) | UDFN-6-1EP_2x2mm_USON | 2 vias, with no room to keep paste off them | No vias | TI OPT3001 datasheet, page 33. It warns that vias can draw solder away |
+| [PE42423MLBA-Z](pad-changes/v2.3.0/VFQFN-16-1EP_3x3mm.png) | VFQFN-16-1EP_3x3mm | 9 vias so close together that only 21% of the pad could have paste | 5 vias | Our choice. pSemi's test board has 9 vias |
+
+#### Board edge line missing
+
+The front of these parts hangs below the top of your board. If your board runs under it, the part does not fit flat. A "PCB Edge" line now shows where to end the board. It is a guide on screen and is not printed. Silkscreen marks past the line were removed. Pads and holes are unchanged.
+
+Digi designed the XBee PRO modules to plug into sockets. A socket lifts the connector, so it may clear the board. Check the height of your socket.
+
+| Part | Footprint | What was wrong | Now | Checked against |
+|---|---|---|---|---|
+| 142-0701-801 | RF_SMA_BoardEdge_142-0701-801 | No line to show where the board must end | Line at the front of the pads | Johnson SMA end launch catalog pages. Position: our choice, from the shape of the part |
+| SJ1-3523N | Headphone_Jack_3.5mm_SJ1-3523N | No line to show where the board must end | Line at the front of the housing | Same Sky SJ1-352XN datasheet, 09/12/2024, page 2. Position: our choice |
+| UP2-AH-1-TH | USB_Male_A_UP2-AH-1-TH | No line to show where the board must end. The outline was 0.3 mm too far forward | Line 0.5 mm behind the point where the shell drops. Outline moved back 0.3 mm | Same Sky UP2-AH-TH datasheet, 04/24/2025, page 2. Position of the line: our choice |
+| XB2B-WFST-001 | XBEE_PRO-20_THT | No line to show where the board must end | Line 11.7 mm from the center of the footprint | Digi XBee/XBee-PRO S2C 802.15.4 user guide, page 34, and XBee 3 manual 90001543, revision S, page 22. Position: our choice |
+| XBP24-DMSIT-250 | XBEE_PRO-20_THT | No line to show where the board must end | Line 11.7 mm from the center of the footprint | Digi XBee/XBee-PRO S2C 802.15.4 user guide, page 34, and XBee 3 manual 90001543, revision S, page 22. Position: our choice |
+| XBP24CZ7SIT-004 | XBEE_PRO-20_THT | No line to show where the board must end | Line 11.7 mm from the center of the footprint | Digi XBee/XBee-PRO S2C 802.15.4 user guide, page 34, and XBee 3 manual 90001543, revision S, page 22. Position: our choice |
+| XBP9B-DMST-002 | XBEE_PRO-20_THT | No line to show where the board must end | Line 11.7 mm from the center of the footprint | Digi XBee/XBee-PRO S2C 802.15.4 user guide, page 34, and XBee 3 manual 90001543, revision S, page 22. Position: our choice |
+| XBP9B-DMSTB002 | XBEE_PRO-20_THT | No line to show where the board must end | Line 11.7 mm from the center of the footprint | Digi XBee/XBee-PRO S2C 802.15.4 user guide, page 34, and XBee 3 manual 90001543, revision S, page 22. Position: our choice |
+
+### 🟡 Minor
+
+#### Pads that did not match the manufacturer's drawing
+
+The old pads work. The new ones are longer, so they cover the whole foot of every lead.
+
+| Part | Footprint | Before | Now | Checked against |
+|---|---|---|---|---|
+| [IR2110STRPBF](pad-changes/v2.3.0/SOIC-16_W7.5mm.png) | SOIC-16_W7.5mm | 0.70 × 1.70 mm pads | 0.53 × 1.98 mm pads | Maxim land pattern 90-0107, revision D. The IR2110 datasheet gives no pads; its leads are the same size |
+
+#### Silkscreen lines on or too close to pads
+
+Pads are unchanged. Lines now stay about 0.1 mm or more from the pads and follow the edge of the part. Pin 1 and cathode marks are still there; some moved.
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| 0734120114 | Molex_734120114_UMC_RF_CONN_Vertical | Lines cut back from the pads | 3D model and part outline |
+| 10103594-0001LF | USB_Micro_B_Female_10103594-0001LF | Pin 1 mark moved from the pad to above it | 3D model and part outline |
+| 151033RS03000 | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| 1825910-6 | Switch_Tactile_THT_6x6mm | Body outline was 6.5 mm in one direction; now 6 mm | TE drawing C-1825910, revision D |
+| 1825910-7 | Switch_Tactile_THT_6x6mm | Body outline was 6.5 mm in one direction; now 6 mm | TE drawing C-1825910, revision D |
+| 1N4148W-7-F | SOD-123 | Cathode bar moved from the pad to just outside it, so you can see it after soldering | 3D model and part outline |
+| 1N4148W-TP | SOD-123 | Cathode bar moved from the pad to just outside it, so you can see it after soldering | 3D model and part outline |
+| 1N5819HW-7-F | SOD-123 | Cathode bar moved from the pad to just outside it, so you can see it after soldering | 3D model and part outline |
+| 2001-1-2-21-00-BK | HDMI_Mini_Female_2001-1-2-21-00-BK | Lines cut back from the pads | 3D model and part outline |
+| 82103C | 1210 | Lines cut back from the pads | 3D model and part outline |
+| 82473C | 1210 | Lines cut back from the pads | 3D model and part outline |
+| BS-7 | Battery_Holder_Coin_2032_BS-7 | Lines cut back from the pads | 3D model and part outline |
+| CC2541F256RHAR | VFQFN-40-1EP_6x6mm | Lines cut back from the pads. Pin 1 mark moved above pad 1 | 3D model and part outline |
+| CC2650F128RGZT | QFN-48-1EP_7x7mm | Outline moved off the pads. Pin 1 mark moved off pad 1 | 3D model and part outline |
+| E8124-015-01 | USB-C_Female_E8124-015-01 | Lines cut back from the pads | 3D model and part outline |
+| FT230XS-R | SSOP-16_W3.90mm | Lines moved clear of the pads. A longer line marks pin 1 | 3D model and part outline |
+| FT230XS-U | SSOP-16_W3.90mm | Lines moved clear of the pads. A longer line marks pin 1 | 3D model and part outline |
+| HIH6130-021-001 | Humidity_HIH61xx | Lines cut back from the pads. Pin 1 mark moved beside pad 1 | 3D model and part outline |
+| LTL1CHKFKNN | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| LTL1CHKYKNN | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| LTR-4206E | LED_3mm_Radial_Black | Curved lines cut back from the pads | 3D model and part outline |
+| MAG3110FCR1 | DFN-10_2x2mm | Lines cut back from the pads. Pin 1 mark moved beside pad 1 | 3D model and part outline |
+| MBR0520LT1G | SOD-123 | Cathode bar moved from the pad to just outside it, so you can see it after soldering | 3D model and part outline |
+| MBR0540T1G | SOD-123 | Cathode bar moved from the pad to just outside it, so you can see it after soldering | 3D model and part outline |
+| MMA8652FCR1 | DFN-10_2x2mm | Lines cut back from the pads. Pin 1 mark moved beside pad 1 | 3D model and part outline |
+| MMA8653FCR1 | DFN-10_2x2mm | Lines cut back from the pads. Pin 1 mark moved beside pad 1 | 3D model and part outline |
+| MMSZ5231B-7-F | SOD-123 | Cathode bar moved from the pad to just outside it, so you can see it after soldering | 3D model and part outline |
+| MP4410GQ-Z | QFN-10-1EP_3x3mm | Outline moved in to the real edge of the part. A cut corner marks pin 1 | 3D model and part outline |
+| MT7403A-UR-A | LED_3mm_Radial_Red | Curved lines cut back from the pads | 3D model and part outline |
+| QRE1113 | Reflective_Sensor_QRE1113 | Lines cut back from the pads. Pin 1 mark moved beside pad 1 | 3D model and part outline |
+| RN4677-V/RM100 | Bluetooth_Module_RN4677-VRM100 | Lines cut back from the pads | 3D model and part outline |
+| RN52-I/RM | Bluetooth_Module_RN52-IRM | Lines cut back from the pads | 3D model and part outline |
+| TSL235R-LF | Light_to_Freq_TSL235R-LF | Lines cut back from the pads | 3D model and part outline |
+| WP710A10CGCK | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| WP710A10QBC/D | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| WP710A10SRC/E | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| WP710A10SYCK | LED_3mm_Radial | Curved lines cut back from the pads | 3D model and part outline |
+| XLH736022.579200I | Oscillator_XLH736022.579200I | Lines cut back from the pads. Pin 1 mark moved beside pad 1 | 3D model and part outline |
+
+#### Vias not clearly marked as covered
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| TFP401APZP | HTQFP-100_14x14mm | The 81 vias had a solder mask opening set to zero. Now they have none, so they are covered outside the bare pad | Our choice |
+
+#### 3D models corrected
+
+Pads and holes are unchanged.
+
+| Part | Footprint | What changed | Checked against |
+|---|---|---|---|
+| AU-Y1006-3 | USB_A_Female_AU-Y1006-3 | The back of the shell no longer cuts into the board | Assmann ASS 5775 CO, rev 04 |
+| CX70M-24P1 | USB-C_Female_CX70M-24P1 | Side tabs narrower, and now resting on the board | Hirose CX Series catalog, page 5. Tab width estimated |
+| E8124-015-01 | USB-C_Female_E8124-015-01 | One plastic peg was too thick | Pulse CE8124-015-01, rev D |
+| RB1-125BAG1A | RJ45_Female_RB1-125BAG1A | Shield tabs moved 1.2 mm, to the middle of their holes | UDE drawing RB1-125BAG1A, rev XA, page 2 |
+| SJ1-3523N | Headphone_Jack_3.5mm_SJ1-3523N | Housing changed from gray to black | Same Sky SJ1-352XN datasheet, 09/12/2024, page 2 |
+| UP2-AH-1-TH | USB_Male_A_UP2-AH-1-TH | Shell moved back 0.3 mm | Same Sky UP2-AH-TH datasheet, 04/24/2025, page 2 |
+| XLH536025.000000I | Oscillator_XLH536025.000000I | The model is now 1.2 mm tall instead of 1.0 mm | Renesas XL datasheet, March 2, 2022, page 1 |
+
+#### Pin names misspelled
+
+Only the names changed. The connections were right.
+
+| Part | Pin | Before | Now | Checked against |
+|---|---|---|---|---|
+| MPL3115A2 | 7 | SDL | SDA | ST DS15212, revision 1. Its pin table also prints SDL; the rest of the sheet says SDA |
+| MPL3115A2R1 | 7 | SDL | SDA | ST DS15212, revision 1. Its pin table also prints SDL; the rest of the sheet says SDA |
+| RN4677-V/RM100 | 11 | PO4 (letter O) | P04 (zero) | Microchip DS50002519G, for the RN4678, which has the same pins |
+
+#### Search words missing
+
+107 older symbols had no search words in their KiCad 10 files, so KiCad could not find them by DigiKey part number. The words were lost when the files were converted. They are back.
+
+#### Second copies of the symbols
+
+71 symbol files in `src/Source_Symbols` were out of date. They now match the main symbols. KiCad does not use these files.
+
+### Added
+
+#### Replacements for older parts
+
+28 parts that are no longer made, or not recommended for new designs, now name a newer part. In KiCad you see it in two places:
+
+- **On the old part:** the description and a new "Replacement" field name the newer part.
+- **On the new part:** a new "Replaces" field names the old part. If you search for the old part number, both parts show up.
+
+**Compare the ratings in both datasheets before you swap a part.** A replacement with the same footprint and pins can still have different limits.
+
+| Old part | Replacement | Fit | What to know | Why we name it |
+|---|---|---|---|---|
+| AD595AQ | AD8495ARMZ | Different design | Gives 5 mV per degree C instead of 10 mV, so the circuit or software must change | The manufacturer names it |
+| ADXL337BCPZ-RL7 | ADXL335BCPZ-RL7 | Different pins | Same 3 g range, but a 4 x 4 mm package instead of 3 x 3 mm | The manufacturer names it |
+| IRLML2402TRPBF | IRLML6344TRPBF | Same footprint and pins | Higher ratings: 30 V, 5 A | Our choice. We compared the main ratings |
+| IRLML2502TRPBF | IRLML6344TRPBF | Same footprint and pins | Higher ratings: 30 V, 5 A | Our choice. We compared the main ratings |
+| IRLML6401TRPBF | AO3401A | Same footprint and pins | Needs 2.5 V at the gate; the old part also works at 1.8 V | Our choice. We compared the main ratings |
+| IRLML6402TRPBF | AO3401A | Same footprint and pins | Higher ratings: 30 V, 4 A | Our choice. We compared the main ratings |
+| LIS3DSHTR | LIS2HH12TR | Different design | 8 g at most instead of 16 g. Smaller package, other pins and software | The manufacturer names it |
+| LM317T (onsemi) | LM317TG | Same footprint and pins |  | The manufacturer's current version of the same part |
+| LM324N (onsemi) | LM324AN | Same footprint and pins | From TI. Use it at up to 30 V instead of 32 V | Our choice. We compared the main ratings |
+| LM339N (onsemi) | LM339AN | Same footprint and pins | From TI. Use it at up to 30 V instead of 36 V | Our choice. We compared the main ratings |
+| LM358N | LM358P | Same footprint and pins | From TI. Use it at up to 30 V instead of 32 V | Our choice. We compared the main ratings |
+| MMBT2222A | MMBT2222ALT1G | Same footprint and pins | 0.6 A continuous instead of 1 A | The manufacturer's current version of the same part |
+| MMBT2907A | MMBT2907ALT1G | Same footprint and pins | 0.6 A continuous instead of 0.8 A | The manufacturer's current version of the same part |
+| MMBT3904 | MMBT3904LT1G | Same footprint and pins |  | The manufacturer's current version of the same part |
+| MMBT3906 | MMBT3906LT1G | Same footprint and pins |  | The manufacturer's current version of the same part |
+| MMBT4401 | MMBT4401LT1G | Same footprint and pins |  | The manufacturer's current version of the same part |
+| MMBT4403 | MMBT4403LT1G | Same footprint and pins |  | The manufacturer's current version of the same part |
+| MMBTA06 | MMBTA06LT1G | Same footprint and pins |  | The manufacturer's current version of the same part |
+| MRF24WG0MA-I/RM | ATWINC1500-MR210PB | Different design | New pins and software | The manufacturer names it |
+| NRF51422-QFAC-R | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| NRF51822-CFAC-R | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| NRF51822-QFAA-R7 | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| NRF51822-QFAA-T | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| NRF51822-QFAB-R7 | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| NRF51822-QFAC-R | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| NRF51822-QFAC-R7 | NRF52832-QFAA-R | Different design | New design and new firmware. 512 KB flash | Our choice. We compared the main ratings |
+| TIP120 (onsemi) | TIP120G | Same footprint and pins |  | The manufacturer's current version of the same part |
+| UX60-MB-5ST | UJ2-MBH-1-SMT-TR | Same pins, different footprint | Works down to -20 C instead of -30 C. Other pads and holes | Our choice. We compared the main ratings |
 
 ---
 

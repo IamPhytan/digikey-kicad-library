@@ -3301,7 +3301,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC REG LIN POS ADJ 1.5A TO220AB"
+		(property "Description" "IC REG LIN POS ADJ 1.5A TO220AB. Replaced by LM317TG: same footprint and pins"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,6 +3398,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "LM317TG (same footprint and pins)"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3652,7 +3664,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "LM317TGOS-ND"
+		(property "Replaces" "LM317T (onsemi)"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "LM317TGOS-ND LM317T"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

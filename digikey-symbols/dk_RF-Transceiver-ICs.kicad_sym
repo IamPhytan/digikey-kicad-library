@@ -2440,6 +2440,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "296-39656-1-ND SimpleLink™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "CC2650F128RGZT_0_1"
 			(rectangle
 				(start -12.7 38.1)
@@ -3498,6 +3509,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "296-38902-1-ND SimpleLink™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "CC3200R1M2RGCR_0_1"
@@ -4846,6 +4868,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "CSR1010A05-IQQM-RCT-ND µEnergy®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "CSR1010A05-IQQM-R_0_1"
@@ -7717,7 +7750,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7814,6 +7847,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8788,7 +8833,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 62UFBGA"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 62UFBGA. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8885,6 +8930,18 @@
 			)
 		)
 		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10103,7 +10160,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10200,6 +10257,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11174,7 +11243,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11271,6 +11340,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12245,7 +12326,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12342,6 +12423,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13316,7 +13409,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13413,6 +13506,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14387,7 +14492,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN"
+		(property "Description" "IC RF TXRX+MCU BLUETOOTH 48VFQFN. Replaced by NRF52832-QFAA-R: different design. New design and new firmware. 512 KB flash"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14484,6 +14589,18 @@
 			)
 		)
 		(property "Status" "Not For New Designs"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "NRF52832-QFAA-R (different design). New design and new firmware. 512 KB flash"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15566,7 +15683,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "1490-1052-1-ND"
+		(property "Replaces" "NRF51422-QFAC-R, NRF51822-CFAC-R, NRF51822-QFAA-R7, NRF51822-QFAA-T, NRF51822-QFAB-R7, NRF51822-QFAC-R7, NRF51822-QFAC-R"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "1490-1052-1-ND NRF51422-QFAC-R NRF51822-CFAC-R NRF51822-QFAA-R7 NRF51822-QFAA-T NRF51822-QFAB-R7 NRF51822-QFAC-R7 NRF51822-QFAC-R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

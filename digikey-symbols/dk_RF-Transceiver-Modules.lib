@@ -2046,6 +2046,7 @@ F9 "/product-detail/en/microchip-technology/ATWINC1500-MR210PB/ATWINC1500-MR210P
 F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MRF24WG0MA-I/RM" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S 400 700 -600 -700 0 1 0 f
 X GPIO_6 1 500 -400 100 L 50 50 1 1 B
@@ -2278,9 +2279,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver Modules" 200 700 60 H I L CNN "Family"
 F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/microchip-technology/MRF24WG0MA-I-RM/MRF24WG0MA-I-RM-ND/3872301" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
+F10 "RF TXRX MODULE WIFI TRACE ANT. Replaced by ATWINC1500-MR210PB: different design. New pins and software" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "ATWINC1500-MR210PB (different design). New pins and software" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -600 700 600 -700 0 1 0 f
 X GND 1 -400 -800 100 U 50 50 1 1 W
@@ -2642,7 +2644,7 @@ X WAKEUP 9 -400 600 100 R 50 50 1 1 I
 X PMULDO_O 10 600 800 100 L 50 50 1 1 w
 X EAN 20 -400 300 100 R 50 50 1 1 I
 X LED1 30 600 -300 100 L 50 50 1 1 O
-X PO4 11 -400 0 100 R 50 50 1 1 O
+X P04 11 -400 0 100 R 50 50 1 1 O
 X ~RST_N 21 -400 200 100 R 50 50 1 1 I
 X GND 31 100 -700 100 U 50 50 1 1 O
 X P15 12 600 700 100 L 50 50 1 1 O

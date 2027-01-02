@@ -307,8 +307,26 @@
 	(pad "11" smd rect
 		(at 0 0)
 		(size 1.88 1.68)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "1429c99f-9202-4a1c-8542-2a422d70cfc2")
+	)
+	(pad "" smd rect
+		(at 0 0)
+		(size 0.86 1.55)
+		(layers "F.Paste")
+		(uuid "f15221ed-b1f2-52f2-baa4-ab51fcf654fe")
+	)
+	(pad "" smd rect
+		(at -0.65 0)
+		(size 0.46 0.74)
+		(layers "F.Paste")
+		(uuid "6b83b1bb-a939-525c-82eb-46f70c526039")
+	)
+	(pad "" smd rect
+		(at 0.65 0)
+		(size 0.46 0.74)
+		(layers "F.Paste")
+		(uuid "50bea62d-72d9-52f5-9e9a-392b0897c4ac")
 	)
 	(pad "11" thru_hole circle
 		(at -0.6 -0.54)

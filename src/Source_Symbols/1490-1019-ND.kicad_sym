@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Source_Footprints:QFN-20-1EP_4x4mm_RevA"
+		(property "Footprint" "digikey-footprints:QFN-20-1EP_4x4mm_RevA"
 			(at 17.78 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)

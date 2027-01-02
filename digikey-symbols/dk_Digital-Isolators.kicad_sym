@@ -165,6 +165,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ADM3251EARWZ-ND IsoPower®, iCoupler®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ADM3251EARWZ_0_1"
 			(rectangle
 				(start -11.43 13.97)

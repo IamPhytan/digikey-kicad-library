@@ -55,26 +55,6 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -2.22 -0.81)
-		(end -2.42 -0.81)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "07e3aec8-0da4-42df-805f-8d2688736c72")
-	)
-	(fp_line
-		(start -2.19 -0.95)
-		(end -2.22 -0.81)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "6c323b87-fc41-461f-9c5e-8776def03498")
-	)
-	(fp_line
 		(start -2.04 1.46)
 		(end -1.92 1.89)
 		(stroke
@@ -133,16 +113,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "e02d1f4f-2495-46ef-a8a5-c562fd5e62c3")
-	)
-	(fp_line
-		(start 2.19 -0.95)
-		(end 2.22 -0.78)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "8757e3e2-8374-4684-8027-da2589459454")
 	)
 	(fp_line
 		(start -3 -1.25)

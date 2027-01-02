@@ -44,7 +44,7 @@ $ENDCMP
 #
 $CMP AO3401A
 D MOSFET P-CH 30V 4A SOT23
-K 785-1001-1-ND 
+K 785-1001-1-ND  IRLML6401TRPBF IRLML6402TRPBF
 F http://aosmd.com/res/data_sheets/AO3401A.pdf
 $ENDCMP
 #
@@ -151,31 +151,31 @@ F https://www.infineon.com/dgdl/irlb8721pbf.pdf?fileId=5546d462533600a4015356605
 $ENDCMP
 #
 $CMP IRLML2402TRPBF_Obsolete
-D MOSFET N-CH 20V 1.2A SOT-23
+D MOSFET N-CH 20V 1.2A SOT-23. Replaced by IRLML6344TRPBF: same footprint and pins. Higher ratings: 30 V, 5 A
 K IRLML2402PBFCT-ND HEXFET®
 F https://www.infineon.com/dgdl/irlml2402pbf.pdf?fileId=5546d462533600a401535664e5ef25fa
 $ENDCMP
 #
 $CMP IRLML2502TRPBF_Obsolete
-D MOSFET N-CH 20V 4.2A SOT-23
+D MOSFET N-CH 20V 4.2A SOT-23. Replaced by IRLML6344TRPBF: same footprint and pins. Higher ratings: 30 V, 5 A
 K IRLML2502TRPBFCT-ND HEXFET®
 F https://www.infineon.com/dgdl/irlml2502pbf.pdf?fileId=5546d462533600a401535668048e2606
 $ENDCMP
 #
 $CMP IRLML6344TRPBF
 D MOSFET N-CH 30V 5A SOT23
-K IRLML6344TRPBFCT-ND HEXFET®
+K IRLML6344TRPBFCT-ND HEXFET® IRLML2402TRPBF IRLML2502TRPBF
 F https://www.infineon.com/dgdl/irlml6344pbf.pdf?fileId=5546d462533600a4015356689c44262c
 $ENDCMP
 #
 $CMP IRLML6401TRPBF_Obsolete
-D MOSFET P-CH 12V 4.3A SOT-23
+D MOSFET P-CH 12V 4.3A SOT-23. Replaced by AO3401A: same footprint and pins. Needs 2.5 V at the gate; the old part also works at 1.8 V
 K IRLML6401PBFCT-ND HEXFET®
 F https://www.infineon.com/dgdl/irlml6401pbf.pdf?fileId=5546d462533600a401535668b96d2634
 $ENDCMP
 #
 $CMP IRLML6402TRPBF_Obsolete
-D MOSFET P-CH 20V 3.7A SOT-23
+D MOSFET P-CH 20V 3.7A SOT-23. Replaced by AO3401A: same footprint and pins. Higher ratings: 30 V, 4 A
 K IRLML6402PBFCT-ND HEXFET®
 F https://www.infineon.com/dgdl/irlml6402pbf.pdf?fileId=5546d462533600a401535668d5c2263c
 $ENDCMP

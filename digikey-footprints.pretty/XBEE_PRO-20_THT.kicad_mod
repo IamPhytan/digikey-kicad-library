@@ -65,7 +65,7 @@
 	)
 	(fp_line
 		(start -12.4 -9.5)
-		(end -12 -9.9)
+		(end -10.7 -11.2)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -104,48 +104,8 @@
 		(uuid "db83d0af-e085-4050-8496-fa2ebdecbd62")
 	)
 	(fp_line
-		(start -4.8 -17.1)
-		(end -5.2 -16.7)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "cbc539d2-6a10-4052-9b7a-f10326dcac67")
-	)
-	(fp_line
-		(start -4.8 -17.1)
-		(end -4.3 -17.1)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "43891a3c-749f-498d-ba99-685a27689b0d")
-	)
-	(fp_line
-		(start 4.8 -17.1)
-		(end 4.3 -17.1)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "d2de4093-1fc2-4bc1-94b6-4d0fe3426c6f")
-	)
-	(fp_line
-		(start 4.8 -17.1)
-		(end 5.2 -16.7)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "213a2af1-412b-47f4-ab3b-c5f43b6be7a6")
-	)
-	(fp_line
 		(start 12.4 -9.5)
-		(end 12 -9.9)
+		(end 10.7 -11.2)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -297,6 +257,27 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(uuid "2d6718e7-f18d-444d-9792-ddf1a113460c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -10 -11.7)
+		(end 10 -11.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "6da1fc1b-5d5a-573d-96cf-fdbba249d576")
+	)
+	(fp_text user "PCB Edge"
+		(at 0 -10.799999999999999 0)
+		(layer "Dwgs.User")
+		(uuid "3035c89a-580d-575b-b539-c38881cc361c")
 		(effects
 			(font
 				(size 1 1)
