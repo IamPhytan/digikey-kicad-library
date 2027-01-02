@@ -77,22 +77,41 @@ Claude, an AI assistant, does most of the measuring, comparing and editing. The 
 
 ## Install
 
-There are two ways. Use only one of them, or every part shows up twice.
+Install the package or install by hand. Do not do both, or every part shows up twice.
+
+**Already using this library?** Keep installing it by hand. Your designs use the library names without `PCM_`.
 
 ### Install the package (easiest)
 
-1. Open the release for your KiCad from [the table above](#which-version-do-i-need). Under **Assets**, download the file that ends in `-package.zip`. Do not unzip it.
-2. In KiCad's main window, open the **Plugin and Content Manager**.
-3. Click **Install from File** and choose the file.
-4. Close KiCad and open it again. All the symbols and footprints are now in your library lists.
+Add our web address to KiCad once. KiCad then finds the right version and offers updates itself.
+
+1. In KiCad's main window, open the **Plugin and Content Manager** and click **Manage**.
+2. Click the **+** button, paste this address and save:
+
+   ```
+   https://raw.githubusercontent.com/Handmade-Electronics/digikey-kicad-library/kicad-packages/repository.json
+   ```
+
+3. Choose **Handmade Electronics** in the list at the top, then open the **Libraries** tab.
+4. Click **Install**, then **Apply Pending Changes**.
+5. Close KiCad and open it again. All the symbols and footprints are now in your library lists.
 
 KiCad puts `PCM_` in front of the library names. Keep it, because the symbols use that name to find their footprints.
 
-**To update:** download the new package and install it the same way. KiCad asks whether to update. Choose **Yes**. KiCad does not tell you when a new version is out, so check this page.
+**To update:** when a new version is out, KiCad shows a number on the **Plugin and Content Manager** button. Open it, click **Update**, then **Apply Pending Changes**.
 
-**To remove:** open the **Plugin and Content Manager**, find the library on the **Installed** tab and uninstall it.
+**To remove:** find the library on the **Installed** tab and uninstall it.
 
-**Already using this library?** Keep installing it by hand. Your designs use the library names without `PCM_`.
+**Version numbers:** KiCad cannot show names such as v3.0.0-rc1, so it shows that test version as 2.99.1.
+
+#### Install the package from a file
+
+Use this if the computer with KiCad has no internet connection.
+
+1. Open the release for your KiCad from [the table above](#which-version-do-i-need). Under **Assets**, download the file that ends in `-package.zip`. Do not unzip it.
+2. In the **Plugin and Content Manager**, click **Install from File** and choose the file. Then restart KiCad.
+
+**Did you install from a file in KiCad 10 and want updates?** Uninstall it, restart KiCad, then install it from the web address. Your designs keep working, because the library names stay the same.
 
 ### Install by hand
 
