@@ -88,6 +88,10 @@ There are two ways. Use only one of them, or every part shows up twice.
 
 KiCad puts `PCM_` in front of the library names. Keep it, because the symbols use that name to find their footprints.
 
+**To update:** download the new package and install it the same way. KiCad asks whether to update. Choose **Yes**. KiCad does not tell you when a new version is out, so check this page.
+
+**To remove:** open the **Plugin and Content Manager**, find the library on the **Installed** tab and uninstall it.
+
 **Already using this library?** Keep installing it by hand. Your designs use the library names without `PCM_`.
 
 ### Install by hand
