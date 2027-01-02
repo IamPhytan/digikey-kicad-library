@@ -77,6 +77,21 @@ Claude, an AI assistant, does most of the measuring, comparing and editing. The 
 
 ## Install
 
+There are two ways. Use only one of them, or every part shows up twice.
+
+### Install the package (easiest)
+
+1. Open the release for your KiCad from [the table above](#which-version-do-i-need). Under **Assets**, download the file that ends in `-package.zip`. Do not unzip it.
+2. In KiCad's main window, open the **Plugin and Content Manager**.
+3. Click **Install from File** and choose the file.
+4. Close KiCad and open it again. All the symbols and footprints are now in your library lists.
+
+KiCad puts `PCM_` in front of the library names. Keep it, because the symbols use that name to find their footprints.
+
+**Already using this library?** Keep installing it by hand. Your designs use the library names without `PCM_`.
+
+### Install by hand
+
 The steps are the same for both versions.
 
 1. Download **Source code (zip)** for your KiCad from [the table above](#which-version-do-i-need). Unzip it somewhere permanent, because KiCad reads the files from there. If you use both versions, give each its own folder.
