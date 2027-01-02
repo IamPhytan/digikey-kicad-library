@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF MT7403A-UR-A D 0 40 Y Y 1 F N
 F0 "D" -150 150 60 H V C C N N
 F1 "MT7403A-UR-A" 0 -100 60 H V C C N N
-F2 "digikey-footprints:LED_3mm_Radial" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_3mm_Radial_Red" 200 200 60 H I L C N N
 F3 "http://marktechopto.com/pdf/products/datasheet/MT7403A-UR-A.pdf" 200 300 60 H I L C N N
 F4 "1125-1181-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "MT7403A-UR-A" 200 500 60 H I L CNN "MPN"
@@ -178,7 +178,7 @@ ENDDEF
 DEF LTST-C171KGKT D 0 0 Y Y 1 F N
 F0 "D" -150 150 60 H V C C N N
 F1 "LTST-C171KGKT" -50 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0805" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0805_H0.8mm" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS22-2000-118/LTST-C171KGKT.pdf" 200 300 60 H I L C N N
 F4 "160-1426-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C171KGKT" 200 500 60 H I L CNN "MPN"
@@ -206,7 +206,7 @@ ENDDEF
 DEF LTST-C171KRKT D 0 0 Y Y 1 F N
 F0 "D" -150 100 60 H V C C N N
 F1 "LTST-C171KRKT" -50 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0805" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0805_H0.8mm" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS22-2000-109/LTST-C171KRKT.pdf" 200 300 60 H I L C N N
 F4 "160-1427-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C171KRKT" 200 500 60 H I L CNN "MPN"
@@ -234,7 +234,7 @@ ENDDEF
 DEF LTST-C171KSKT D 0 0 Y Y 1 F N
 F0 "D" -150 150 60 H V C C N N
 F1 "LTST-C171KSKT" -50 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0805" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0805_H0.8mm" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS22-2000-110/LTST-C171KSKT.pdf" 200 300 60 H I L C N N
 F4 "160-1428-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C171KSKT" 200 500 60 H I L CNN "MPN"
@@ -350,7 +350,7 @@ ENDDEF
 DEF LTST-C191KFKT D 0 0 Y Y 1 F N
 F0 "D" -150 150 60 H V C C N N
 F1 "LTST-C191KFKT" 0 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0603" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0603_H0.55mm" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS22-2000-222/LTST-C191KFKT.pdf" 200 300 60 H I L C N N
 F4 "160-1445-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C191KFKT" 200 500 60 H I L CNN "MPN"
@@ -378,7 +378,7 @@ ENDDEF
 DEF ~LTST-C191KRKT U 0 0 Y Y 1 F N
 F0 "D" -250 150 50 H V L C N N
 F1 "LTST-C191KRKT" 0 -150 60 H I C C N N
-F2 "digikey-footprints:LED_0603" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0603_H0.55mm" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS22-2000-223/LTST-C191KRKT.PDF" 200 300 60 H I L C N N
 F4 "160-1447-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C191KRKT" 200 500 60 H I L CNN "MPN"
@@ -466,7 +466,7 @@ ENDDEF
 DEF LTST-C191TBKT D 0 0 Y Y 1 F N
 F0 "D" -150 100 60 H V C C N N
 F1 "LTST-C191TBKT" 0 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0603" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0603_H0.55mm" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS22-2000-230/LTST-C191TBKT.pdf" 200 300 60 H I L C N N
 F4 "160-1647-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C191TBKT" 200 500 60 H I L CNN "MPN"
@@ -662,7 +662,7 @@ ENDDEF
 DEF LTST-C193TBKT-5A D 0 0 Y Y 1 F N
 F0 "D" -150 100 60 H V C C N N
 F1 "LTST-C193TBKT-5A" 0 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0603" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0603_H0.35mm" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTST-C193TBKT-5A.pdf" 200 300 60 H I L C N N
 F4 "160-1827-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTST-C193TBKT-5A" 200 500 60 H I L CNN "MPN"
@@ -827,7 +827,7 @@ ENDDEF
 DEF LG_R971-KN-1 D 0 0 Y Y 1 F N
 F0 "D" -200 150 60 H V C C N N
 F1 "LG_R971-KN-1" -50 -150 60 H V C C N N
-F2 "digikey-footprints:LED_0805" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_0805_H0.8mm" 200 200 60 H I L C N N
 F3 "https://dammedia.osram.info/media/resource/hires/osram-dam-2493936/LG%20R971.pdf" 200 300 60 H I L C N N
 F4 "475-1410-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LG R971-KN-1" 200 500 60 H I L CNN "MPN"

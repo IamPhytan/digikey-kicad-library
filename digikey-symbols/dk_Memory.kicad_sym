@@ -833,6 +833,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "W25Q32JVSSIQCT-ND SpiFlash®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "W25Q32JVSSIQ_TR_0_1"
 			(rectangle
 				(start -7.62 7.62)

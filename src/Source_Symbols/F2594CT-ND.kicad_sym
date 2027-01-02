@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:ESD_0603_PGB1010603MR"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

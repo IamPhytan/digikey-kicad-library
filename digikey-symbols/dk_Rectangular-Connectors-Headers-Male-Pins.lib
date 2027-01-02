@@ -524,7 +524,7 @@ ENDDEF
 DEF 640456-3 U 0 40 Y Y 1 F N
 F0 "J" -100 50 50 H V R C N N
 F1 "640456-3" 100 -150 50 H V C C N N
-F2 "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:PinHeader_1x3_P2.54mm_640456-3" 200 200 60 H I L C N N
 F3 "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=640456&DocType=Customer+Drawing&DocLang=English" 200 300 60 H I L C N N
 F4 "A19470-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "640456-3" 200 500 60 H I L CNN "MPN"

@@ -163,6 +163,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "TC33X-103ETR-ND Trimpot® TC33 - Open Frame"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "TC33X-2-103E_0_1"
 			(polyline
 				(pts

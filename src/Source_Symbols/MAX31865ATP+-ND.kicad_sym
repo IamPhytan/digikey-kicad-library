@@ -73,7 +73,7 @@
 				(end 7.62 -25.4)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type background)
@@ -120,7 +120,7 @@
 			(pin input line
 				(at -12.7 0 0)
 				(length 2.54)
-				(name "REFIM-"
+				(name "REFIN-"
 					(effects
 						(font
 							(size 1.27 1.27)

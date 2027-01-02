@@ -265,7 +265,7 @@
 			(pin output line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "PO4"
+				(name "P04"
 					(effects
 						(font
 							(size 1.27 1.27)

@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_5mm_Radial"
+		(property "Footprint" "digikey-footprints:LED_5mm_Radial_Black"
 			(at 6.35 4.445 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1787,7 +1787,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "ATWINC1500-MR210PB-ND"
+		(property "Replaces" "MRF24WG0MA-I/RM"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "ATWINC1500-MR210PB-ND MRF24WG0MA-I/RM"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10960,6 +10972,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "428-3408-1-ND EZ-BLE™ PRoC™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "CYBLE-022001-00_Obsolete_0_1"
 			(rectangle
 				(start -10.16 7.62)
@@ -13742,7 +13765,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "RF TXRX MODULE WIFI TRACE ANT"
+		(property "Description" "RF TXRX MODULE WIFI TRACE ANT. Replaced by ATWINC1500-MR210PB: different design. New pins and software"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13839,6 +13862,18 @@
 			)
 		)
 		(property "Status" "Obsolete"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "ATWINC1500-MR210PB (different design). New pins and software"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15109,6 +15144,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "1477-1002-ND Skywire™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "NL-SW-EVDO-V_Obsolete_0_1"
 			(rectangle
 				(start -10.16 15.24)
@@ -15645,6 +15691,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1477-1048-ND Skywire™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "NL-SW-LTE-GELS3-C_Discontinued_0_1"
@@ -16185,6 +16242,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1477-1011-ND Skywire™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "NL-SW-LTE-TSVG_Obsolete_1_1"
@@ -17255,6 +17323,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "1562-1034-ND Simblee™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RFD77101_Obsolete_1_0"
@@ -24025,7 +24104,7 @@
 			(pin output line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "PO4"
+				(name "P04"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -31063,6 +31142,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1273-ND XBee® 802.15.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XB24-API-001_Obsolete_0_1"
 			(rectangle
 				(start -20.32 17.78)
@@ -31471,7 +31561,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31601,6 +31691,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1891-ND XBee® 802.15.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XB24CAWIT-001_NRND_0_1"
@@ -32144,6 +32245,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1557-ND XBee® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XB24CZ7PIT-004_NRND_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -32682,6 +32794,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1192-ND XBee® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XB24CZ7UIS-004_NRND_0_1"
@@ -33407,7 +33530,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33537,6 +33660,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1560-ND XBee® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XB24CZ7WIT-004_NRND_0_1"
@@ -33948,7 +34082,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34078,6 +34212,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1380-ND XBee® Wi-Fi"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XB2B-WFST-001_NRND_0_1"
@@ -34488,7 +34633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34618,6 +34763,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1377-ND XBee® Wi-Fi"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XB2B-WFWT-001_NRND_0_1"
@@ -35161,6 +35317,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1281-ND XBee-Pro® DigiMesh® 2.4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XBP24-DMSIT-250_Obsolete_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -35699,6 +35866,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1562-ND XBee-Pro® ZigBee®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP24CZ7SIT-004_NRND_0_1"
@@ -36241,6 +36419,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1299-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XBP9B-DMST-002_0_1"
 			(rectangle
 				(start -17.78 15.24)
@@ -36781,6 +36970,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "602-1346-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "XBP9B-DMSTB002_0_1"
 			(rectangle
 				(start -17.78 17.78)
@@ -37188,7 +37388,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_UFL"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37318,6 +37518,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1300-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DMUT-002_0_1"
@@ -37728,7 +37939,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_Whip"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37858,6 +38069,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1301-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DMWT-002_0_1"
@@ -38269,7 +38491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38399,6 +38621,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "602-1349-ND XBee-Pro® 900HP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "XBP9B-DPST-001_0_1"

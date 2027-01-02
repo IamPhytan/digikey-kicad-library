@@ -3826,6 +3826,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "F2594CT-ND PulseGuard® PGB"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "PGB1010603MR_0_1"
 			(polyline
 				(pts
@@ -4656,6 +4667,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "RCLAMP0504SCT-ND RailClamp®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RCLAMP0504S_TCT_0_1"
@@ -5505,6 +5527,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "RCLAMP0524PACT-ND RailClamp®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RCLAMP0524PATCT_0_1"
@@ -6476,6 +6509,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "RCLAMP0524PCT-ND RailClamp®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "RCLAMP0524P_TCT_NRND_0_1"
@@ -7993,6 +8037,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "F2715CT-ND SP05, SPA®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "SP0503BAHTG_0_1"
 			(polyline
 				(pts
@@ -8408,6 +8463,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "SRV05-4CT-ND RailClamp®, SR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "SRV05-4_TCT_0_1"

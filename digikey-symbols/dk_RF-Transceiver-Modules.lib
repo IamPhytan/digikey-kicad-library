@@ -1500,7 +1500,7 @@ ENDDEF
 DEF XBP9B-DMUT-002 MOD 0 40 Y Y 1 F N
 F0 "MOD" -500 400 60 H V C C N N
 F1 "XBP9B-DMUT-002" 33 -854 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_UFL" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf" 200 300 60 H I L C N N
 F4 "602-1300-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XBP9B-DMUT-002" 200 500 60 H I L CNN "MPN"
@@ -1541,7 +1541,7 @@ ENDDEF
 DEF XBP9B-DMWT-002 MOD 0 40 Y Y 1 F N
 F0 "MOD" -500 1148 60 H V L C N N
 F1 "XBP9B-DMWT-002" 36 -150 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf" 200 300 60 H I L C N N
 F4 "602-1301-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XBP9B-DMWT-002" 200 500 60 H I L CNN "MPN"
@@ -1623,7 +1623,7 @@ ENDDEF
 DEF XBP9B-DPST-001 MOD 0 40 Y Y 1 F N
 F0 "MOD" -709 646 60 H V L C N N
 F1 "XBP9B-DPST-001" 38 -549 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90002173.pdf" 200 300 60 H I L C N N
 F4 "602-1349-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XBP9B-DPST-001" 200 500 60 H I L CNN "MPN"
@@ -1664,7 +1664,7 @@ ENDDEF
 DEF XB2B-WFWT-001_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -609 646 60 H V L C N N
 F1 "XB2B-WFWT-001_NRND" -83 -448 60 H V L C N N
-F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/pdf/ds_xbeewifis6b.pdf" 200 300 60 H I L C N N
 F4 "602-1377-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB2B-WFWT-001" 200 500 60 H I L CNN "MPN"
@@ -1705,7 +1705,7 @@ ENDDEF
 DEF XB2B-WFST-001_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -704 746 60 H V L C N N
 F1 "XB2B-WFST-001_NRND" 32 -446 60 H V L C N N
-F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE_PRO-20_THT" 200 200 60 H I L C N N
 F3 "https://www.digi.com/pdf/ds_xbeewifis6b.pdf" 200 300 60 H I L C N N
 F4 "602-1380-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB2B-WFST-001" 200 500 60 H I L CNN "MPN"
@@ -1787,7 +1787,7 @@ ENDDEF
 DEF XB24CZ7WIT-004_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -608 540 60 H V L C N N
 F1 "XB24CZ7WIT-004_NRND" 17 -550 60 H V L C N N
-F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 H I L C N N
 F4 "602-1560-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB24CZ7WIT-004" 200 500 60 H I L CNN "MPN"
@@ -1869,7 +1869,7 @@ ENDDEF
 DEF XB24CAWIT-001_NRND MOD 0 40 Y Y 1 F N
 F0 "MOD" -607 544 60 H V L C N N
 F1 "XB24CAWIT-001_NRND" -65 -553 60 H V L C N N
-F2 "digikey-footprints:XBEE-20_THT" 200 200 60 H I L C N N
+F2 "digikey-footprints:XBEE-20_THT_Whip" 200 200 60 H I L C N N
 F3 "https://www.digi.com/resources/documentation/digidocs/pdfs/90001500.pdf" 200 300 60 H I L C N N
 F4 "602-1891-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "XB24CAWIT-001" 200 500 60 H I L CNN "MPN"
@@ -2046,6 +2046,7 @@ F9 "/product-detail/en/microchip-technology/ATWINC1500-MR210PB/ATWINC1500-MR210P
 F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MRF24WG0MA-I/RM" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S 400 700 -600 -700 0 1 0 f
 X GPIO_6 1 500 -400 100 L 50 50 1 1 B
@@ -2278,9 +2279,10 @@ F6 "RF/IF and RFID" 200 600 60 H I L CNN "Category"
 F7 "RF Transceiver Modules" 200 700 60 H I L CNN "Family"
 F8 "http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en559342" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/microchip-technology/MRF24WG0MA-I-RM/MRF24WG0MA-I-RM-ND/3872301" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "RF TXRX MODULE WIFI TRACE ANT" 200 1000 60 H I L CNN "Description"
+F10 "RF TXRX MODULE WIFI TRACE ANT. Replaced by ATWINC1500-MR210PB: different design. New pins and software" 200 1000 60 H I L CNN "Description"
 F11 "Microchip Technology" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "ATWINC1500-MR210PB (different design). New pins and software" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -600 700 600 -700 0 1 0 f
 X GND 1 -400 -800 100 U 50 50 1 1 W
@@ -2642,7 +2644,7 @@ X WAKEUP 9 -400 600 100 R 50 50 1 1 I
 X PMULDO_O 10 600 800 100 L 50 50 1 1 w
 X EAN 20 -400 300 100 R 50 50 1 1 I
 X LED1 30 600 -300 100 L 50 50 1 1 O
-X PO4 11 -400 0 100 R 50 50 1 1 O
+X P04 11 -400 0 100 R 50 50 1 1 O
 X ~RST_N 21 -400 200 100 R 50 50 1 1 I
 X GND 31 100 -700 100 U 50 50 1 1 O
 X P15 12 600 700 100 L 50 50 1 1 O

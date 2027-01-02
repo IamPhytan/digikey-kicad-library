@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92Flat-3_OH090U"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -357,7 +357,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92Flat-3_US5881"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

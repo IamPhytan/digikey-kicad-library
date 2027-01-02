@@ -165,6 +165,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "785-1277-1-ND EZBuck™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "AOZ1280CI_0_1"
 			(rectangle
 				(start -5.08 2.54)

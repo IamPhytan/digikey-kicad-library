@@ -841,7 +841,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:SOIC-8_W3.9mm"
+		(property "Footprint" "digikey-footprints:SOIC-8_5.84x3.91mm_Gap4.32mm"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

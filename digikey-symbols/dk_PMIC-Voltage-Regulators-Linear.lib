@@ -400,9 +400,10 @@ F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
 F7 "PMIC - Voltage Regulators - Linear" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/Fairchild%20PDFs/KA317,LM317.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/LM317T/LM317TFS-ND/458678" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC REG LIN POS ADJ 1.5A TO220AB" 200 1000 60 H I L CNN "Description"
+F10 "IC REG LIN POS ADJ 1.5A TO220AB. Replaced by LM317TG: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "LM317TG (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -200 100 200 -200 0 1 0 f
 X ADJ 1 0 -300 100 U 50 50 1 1 I
@@ -427,6 +428,7 @@ F9 "/product-detail/en/on-semiconductor/LM317TG/LM317TGOS-ND/918508" 200 900 60 
 F10 "IC REG LIN POS ADJ 1.5A TO220AB" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "LM317T (onsemi)" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -200 100 200 -200 0 1 0 f
 X ADJ 1 0 -300 100 U 50 50 1 1 I

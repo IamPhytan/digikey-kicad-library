@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92-3_E-Line_ZTX450"
 			(at 6.7564 9.6012 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -161,6 +161,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "ATSHA204A-STUCZ-TCT-ND CryptoAuthentication™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ATSHA204A-STUCZ-T_1_1"
 			(rectangle
 				(start -5.08 5.08)

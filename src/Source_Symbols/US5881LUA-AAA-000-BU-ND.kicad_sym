@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3"
+		(property "Footprint" "digikey-footprints:TO-92Flat-3_US5881"
 			(at 11.43 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)

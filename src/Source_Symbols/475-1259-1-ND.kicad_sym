@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "4-SMD_2.35x2.95mm"
+		(property "Footprint" "digikey-footprints:4-SMD_2.35x2.95mm"
 			(at 10.033 8.382 0)
 			(show_name no)
 			(do_not_autoplace no)

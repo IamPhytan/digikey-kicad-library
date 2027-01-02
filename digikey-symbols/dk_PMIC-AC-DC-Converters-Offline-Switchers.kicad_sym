@@ -160,6 +160,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "596-1237-1-ND LinkSwitch®-TN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "LNK304DG-TL_NRND_0_1"
 			(rectangle
 				(start -2.54 3.81)
@@ -459,6 +470,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "596-1239-1-ND LinkSwitch®-TN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "LNK306DG-TL_NRND_0_1"

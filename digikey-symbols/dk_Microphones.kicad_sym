@@ -539,6 +539,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "423-1405-1-ND SiSonic™ SPH"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "SPH0645LM4H-B_0_1"
 			(rectangle
 				(start -7.874 7.62)

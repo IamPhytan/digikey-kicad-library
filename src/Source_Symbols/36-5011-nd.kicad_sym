@@ -37,7 +37,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test_Point_D1.02mm"
+		(property "Footprint" "digikey-footprints:Test_Point_D1.6mm"
 			(at 7.62 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1086,7 +1086,7 @@ ENDDEF
 DEF 2SA1837_F_M__Obsolete Q 0 0 Y Y 1 F N
 F0 "Q" -94 154 60 H V C C N N
 F1 "2SA1837_F_M__Obsolete" 200 0 60 V V C C N N
-F2 "digikey-footprints:TO-220-3" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-220-3_Isolated" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SA1837.pdf" 200 300 60 H I L C N N
 F4 "2SA1837FM-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2SA1837(F,M)" 200 500 60 H I L CNN "MPN"
@@ -1116,7 +1116,7 @@ ENDDEF
 DEF 2SA1943-O_Q_ Q 0 0 Y Y 1 F N
 F0 "Q" -94 154 60 H V C C N N
 F1 "2SA1943-O_Q_" 200 0 60 V V C C N N
-F2 "digikey-footprints:TO-3P-5" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-3P-5_2-21F1A" 200 200 60 H I L C N N
 F3 "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SA1943.pdf" 200 300 60 H I L C N N
 F4 "2SA1943-OQ-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2SA1943-O(Q)" 200 500 60 H I L CNN "MPN"
@@ -1206,7 +1206,7 @@ ENDDEF
 DEF 2SC5200-O_Q__NonStock Q 0 0 Y Y 1 F N
 F0 "Q" -126 166 60 H V L C N N
 F1 "2SC5200-O_Q__NonStock" 206 0 60 V V C C N N
-F2 "digikey-footprints:TO-3P-5" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-3P-5_2-21F1A" 200 200 60 H I L C N N
 F3 "http://toshiba.semicon-storage.com/info/docget.jsp?did=20668&prodName=2SC5200" 200 300 60 H I L C N N
 F4 "2SC5200-OQ-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "2SC5200-O(Q)" 200 500 60 H I L CNN "MPN"
@@ -2324,9 +2324,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/Fairchild%20PDFs/MMBT2222A.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBT2222A/MMBT2222AFSCT-ND/458969" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS NPN 40V 1A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS NPN 40V 1A SOT-23. Replaced by MMBT2222ALT1G: same footprint and pins. 0.6 A continuous instead of 1 A" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBT2222ALT1G (same footprint and pins). 0.6 A continuous instead of 1 A" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2357,6 +2358,7 @@ F9 "/product-detail/en/on-semiconductor/MMBT2222ALT1G/MMBT2222ALT1GOSCT-ND/11398
 F10 "TRANS NPN 40V 0.6A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBT2222A" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2534,9 +2536,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/PN2907A,MMBT2907A,PZT2907A.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBT2907A/MMBT2907AFSCT-ND/458970" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS PNP 60V 0.8A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS PNP 60V 0.8A SOT-23. Replaced by MMBT2907ALT1G: same footprint and pins. 0.6 A continuous instead of 0.8 A" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBT2907ALT1G (same footprint and pins). 0.6 A continuous instead of 0.8 A" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 118 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2567,6 +2570,7 @@ F9 "/product-detail/en/on-semiconductor/MMBT2907ALT1G/MMBT2907ALT1GOSCT-ND/11398
 F10 "TRANS PNP 60V 0.6A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBT2907A" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 118 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2624,9 +2628,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.onsemi.com/pub/Collateral/PZT3904-D.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBT3904/MMBT3904FSCT-ND/458971" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS NPN 40V 0.2A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS NPN 40V 0.2A SOT-23. Replaced by MMBT3904LT1G: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBT3904LT1G (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2657,6 +2662,7 @@ F9 "/product-detail/en/on-semiconductor/MMBT3904LT1G/MMBT3904LT1GOSCT-ND/1139813
 F10 "TRANS NPN 40V 0.2A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBT3904" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2834,9 +2840,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.onsemi.com/pub/Collateral/2N3906-D.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBT3906/MMBT3906FSCT-ND/458972" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS PNP 40V 0.2A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS PNP 40V 0.2A SOT-23. Replaced by MMBT3906LT1G: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBT3906LT1G (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 118 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2867,6 +2874,7 @@ F9 "/product-detail/en/on-semiconductor/MMBT3906LT1G/MMBT3906LT1GOSCT-ND/1139817
 F10 "TRANS PNP 40V 0.2A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBT3906" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 118 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2924,9 +2932,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/2N4401_MMBT4401.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBT4401/MMBT4401FSCT-ND/458974" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS NPN 40V 0.6A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS NPN 40V 0.6A SOT-23. Replaced by MMBT4401LT1G: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBT4401LT1G (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2957,6 +2966,7 @@ F9 "/product-detail/en/on-semiconductor/MMBT4401LT1G/MMBT4401LT1GOSCT-ND/1139819
 F10 "TRANS NPN 40V 0.6A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBT4401" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -2984,9 +2994,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/Fairchild%20PDFs/MMBT4403.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBT4403/MMBT4403FSCT-ND/458975" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS PNP 40V 0.6A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS PNP 40V 0.6A SOT-23. Replaced by MMBT4403LT1G: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBT4403LT1G (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 118 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -3017,6 +3028,7 @@ F9 "/product-detail/en/on-semiconductor/MMBT4403LT1G/MMBT4403LT1GOSCT-ND/1139820
 F10 "TRANS PNP 40V 0.6A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBT4403" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 118 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -3074,9 +3086,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/ON%20Semiconductor%20PDFs/MPSA06,MMBTA06,PZTA06.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/MMBTA06/MMBTA06FSCT-ND/458981" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS NPN 80V 0.5A SOT-23" 200 1000 60 H I L CNN "Description"
+F10 "TRANS NPN 80V 0.5A SOT-23. Replaced by MMBTA06LT1G: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "MMBTA06LT1G (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -3107,6 +3120,7 @@ F9 "/product-detail/en/on-semiconductor/MMBTA06LT1G/MMBTA06LT1GOSCT-ND/1139832" 
 F10 "TRANS NPN 80V 0.5A SOT23" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "MMBTA06" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -3584,9 +3598,10 @@ F6 "Discrete Semiconductor Products" 200 600 60 H I L CNN "Category"
 F7 "Transistors - Bipolar (BJT) - Single" 200 700 60 H I L CNN "Family"
 F8 "https://www.onsemi.com/pub/Collateral/TIP122-D.PDF" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/TIP120/TIP120-ND/1052441" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "TRANS NPN DARL 60V 5A TO-220" 200 1000 60 H I L CNN "Description"
+F10 "TRANS NPN DARL 60V 5A TO-220. Replaced by TIP120G: same footprint and pins" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "TIP120G (same footprint and pins)" 200 1300 60 H I L CNN "Replacement"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -3617,6 +3632,7 @@ F9 "/product-detail/en/on-semiconductor/TIP120G/TIP120GOS-ND/920325" 200 900 60 
 F10 "TRANS NPN DARL 60V 5A TO220AB" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "TIP120 (onsemi)" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C 0 0 128 0 1 0 f
 P 2 0 1 0 -150 0 -100 0 N
@@ -3756,7 +3772,7 @@ ENDDEF
 DEF ZTX450 Q 0 0 Y Y 1 F N
 F0 "Q" -126 166 60 H V L C N N
 F1 "ZTX450" 206 0 60 V V C C N N
-F2 "digikey-footprints:TO-92-3" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-92-3_E-Line_ZTX450" 200 200 60 H I L C N N
 F3 "https://www.diodes.com/assets/Datasheets/ZTX450.pdf" 200 300 60 H I L C N N
 F4 "ZTX450-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ZTX450" 200 500 60 H I L CNN "MPN"

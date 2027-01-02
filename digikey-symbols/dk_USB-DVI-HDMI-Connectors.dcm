@@ -8,7 +8,7 @@ $ENDCMP
 #
 $CMP UJ2-MBH-1-SMT-TR
 D CONN RCPT USB2.0 MINI B SMD R/A
-K 102-4003-1-ND UJ2
+K 102-4003-1-ND UJ2 UX60-MB-5ST
 F https://www.cui.com/product/resource/digikeypdf/uj2-mbh-smt.pdf
 $ENDCMP
 #
@@ -151,7 +151,7 @@ F https://www.hirose.com/product/document?clcode=CL0480-0304-0-00&productname=CX
 $ENDCMP
 #
 $CMP UX60-MB-5ST_Obsolete
-D CONN RCPT USB2.0 MINI B SMD R/A
+D CONN RCPT USB2.0 MINI B SMD R/A. Replaced by UJ2-MBH-1-SMT-TR: same pins, different footprint. Works down to -20 C instead of -30 C. Other pads and holes
 K H2959CT-ND UX
 F https://media.digikey.com/pdf/Data%20Sheets/Hirose%20PDFs/UX%20Series.pdf
 $ENDCMP

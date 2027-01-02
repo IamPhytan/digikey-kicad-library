@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT"
+		(property "Footprint" "digikey-footprints:XBEE_PRO-20_THT_PCB_Antenna"
 			(at 20.447 14.7066 0)
 			(show_name no)
 			(do_not_autoplace no)

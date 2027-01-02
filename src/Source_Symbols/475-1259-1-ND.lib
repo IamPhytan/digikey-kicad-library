@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF 475-1259-1-ND U 0 0 Y Y 1 F N
 F0 "U" -225 185 50 H V L CNN
 F1 "475-1259-1-ND" 165 -180 50 H V L CNN
-F2 "4-SMD_2.35x2.95mm" 395 330 50 H I L CNN
+F2 "digikey-footprints:4-SMD_2.35x2.95mm" 395 330 50 H I L CNN
 F3 "" 0 0 50 H I C CNN
 DRAW
 T 0 -45 0 50 0 0 0 log Normal 0 C C

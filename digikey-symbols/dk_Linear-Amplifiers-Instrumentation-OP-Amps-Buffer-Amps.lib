@@ -168,6 +168,7 @@ F9 "/product-detail/en/texas-instruments/LM358P/296-1395-5-ND/277042" 200 900 60
 F10 "IC OPAMP GP 2 CIRCUIT 8DIP" 200 1000 60 H I L CNN "Description"
 F11 "Texas Instruments" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "LM358N" 200 1300 60 H I L CNN "Replaces"
 DRAW
 T 0 0 0 60 0 1 0 A Normal 0 C C
 T 0 0 0 60 0 2 0 B Normal 0 C C
@@ -558,6 +559,7 @@ F9 "/product-detail/en/texas-instruments/LM324AN/296-9542-5-ND/412056" 200 900 6
 F10 "IC OPAMP GP 4 CIRCUIT 14DIP" 200 1000 60 H I L CNN "Description"
 F11 "Texas Instruments" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "LM324N (onsemi)" 200 1300 60 H I L CNN "Replaces"
 DRAW
 P 2 0 0 0 -150 -100 -100 -100 N
 P 2 0 0 0 -150 100 -100 100 N
@@ -892,9 +894,10 @@ F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
 F7 "Linear - Amplifiers - Instrumentation, OP Amps, Buffer Amps" 200 700 60 H I L CNN "Family"
 F8 "https://www.onsemi.com/pub/Collateral/LM2902A-D.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/LM324N/LM324NFS-ND/458682" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC OPAMP GP 4 CIRCUIT 14DIP" 200 1000 60 H I L CNN "Description"
+F10 "IC OPAMP GP 4 CIRCUIT 14DIP. Replaced by LM324AN: same footprint and pins. From TI. Use it at up to 30 V instead of 32 V" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "LM324AN (same footprint and pins). From TI. Use it at up to 30 V instead of 32 V" 200 1300 60 H I L CNN "Replacement"
 DRAW
 P 2 0 0 0 -150 -100 -100 -100 N
 P 2 0 0 0 -150 100 -100 100 N
@@ -976,9 +979,10 @@ F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
 F7 "Linear - Amplifiers - Instrumentation, OP Amps, Buffer Amps" 200 700 60 H I L CNN "Family"
 F8 "https://www.onsemi.com/pub/Collateral/LM358A-D.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/LM358N/LM358NFS-ND/458692" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC OPAMP GP 2 CIRCUIT 8DIP" 200 1000 60 H I L CNN "Description"
+F10 "IC OPAMP GP 2 CIRCUIT 8DIP. Replaced by LM358P: same footprint and pins. From TI. Use it at up to 30 V instead of 32 V" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "LM358P (same footprint and pins). From TI. Use it at up to 30 V instead of 32 V" 200 1300 60 H I L CNN "Replacement"
 DRAW
 T 0 0 0 60 0 1 0 A Normal 0 C C
 T 0 0 0 60 0 2 0 B Normal 0 C C

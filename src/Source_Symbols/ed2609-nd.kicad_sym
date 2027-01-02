@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Source_Footprints:Term_Block_1x2_P5.08MM"
+		(property "Footprint" "digikey-footprints:Term_Block_1x2_P5.08MM"
 			(at 12.7 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)

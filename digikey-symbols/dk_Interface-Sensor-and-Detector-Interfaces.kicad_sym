@@ -165,7 +165,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "AD8495ARMZ-ND"
+		(property "Replaces" "AD595AQ"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "AD8495ARMZ-ND AD595AQ"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

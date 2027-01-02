@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Source_Footprints:AS-MLV-P2_9.1x9.1mm"
+		(property "Footprint" "digikey-footprints:AS-MLV-P2_9.1x9.1mm"
 			(at 15.24 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)

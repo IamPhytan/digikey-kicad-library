@@ -589,6 +589,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "LTC4020EUHF#PBF-ND PowerPath™"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "LTC4020EUHF_PBF_0_1"
 			(rectangle
 				(start -10.16 22.86)

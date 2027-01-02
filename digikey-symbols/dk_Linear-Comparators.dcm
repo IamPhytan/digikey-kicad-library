@@ -44,7 +44,7 @@ $ENDCMP
 #
 $CMP LM339AN
 D IC QUAD DIFF COMPARATOR 14-DIP
-K 296-6605-5-ND 
+K 296-6605-5-ND  LM339N
 F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Flm139a
 $ENDCMP
 #
@@ -67,7 +67,7 @@ F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2
 $ENDCMP
 #
 $CMP LM339N488_Obsolete
-D IC COMPARATOR QUAD 14-DIP
+D IC COMPARATOR QUAD 14-DIP. Replaced by LM339AN: same footprint and pins. From TI. Use it at up to 30 V instead of 36 V
 K LM339NFS-ND 
 F https://www.onsemi.com/pub/Collateral/LM339A-D.pdf
 $ENDCMP

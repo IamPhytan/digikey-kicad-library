@@ -279,6 +279,7 @@ F9 "/product-detail/en/texas-instruments/LM339AN/296-6605-5-ND/372806" 200 900 6
 F10 "IC QUAD DIFF COMPARATOR 14-DIP" 200 1000 60 H I L CNN "Description"
 F11 "Texas Instruments" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "LM339N (onsemi)" 200 1300 60 H I L CNN "Replaces"
 DRAW
 C -225 100 25 0 1 0 f
 P 2 0 1 0 -150 -100 -100 -100 N
@@ -432,9 +433,10 @@ F6 "Integrated Circuits (ICs)" 200 600 60 H I L CNN "Category"
 F7 "Linear - Comparators" 200 700 60 H I L CNN "Family"
 F8 "https://www.onsemi.com/pub/Collateral/LM339A-D.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/on-semiconductor/LM339N/LM339NFS-ND/458686" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "IC COMPARATOR QUAD 14-DIP" 200 1000 60 H I L CNN "Description"
+F10 "IC COMPARATOR QUAD 14-DIP. Replaced by LM339AN: same footprint and pins. From TI. Use it at up to 30 V instead of 36 V" 200 1000 60 H I L CNN "Description"
 F11 "ON Semiconductor" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete NonStock" 200 1200 60 H I L CNN "Status"
+F13 "LM339AN (same footprint and pins). From TI. Use it at up to 30 V instead of 36 V" 200 1300 60 H I L CNN "Replacement"
 DRAW
 P 2 0 1 0 -150 -100 -100 -100 N
 P 2 0 1 0 -150 100 -100 100 N

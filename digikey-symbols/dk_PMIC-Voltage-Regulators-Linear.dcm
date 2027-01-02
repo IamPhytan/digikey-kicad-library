@@ -91,14 +91,14 @@ F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2
 $ENDCMP
 #
 $CMP LM317T488_Obsolete
-D IC REG LIN POS ADJ 1.5A TO220AB
+D IC REG LIN POS ADJ 1.5A TO220AB. Replaced by LM317TG: same footprint and pins
 K LM317TFS-ND 
 F https://media.digikey.com/pdf/Data%20Sheets/Fairchild%20PDFs/KA317,LM317.pdf
 $ENDCMP
 #
 $CMP LM317TG
 D IC REG LIN POS ADJ 1.5A TO220AB
-K LM317TGOS-ND 
+K LM317TGOS-ND  LM317T
 F http://www.onsemi.com/pub/Collateral/LM317-D.PDF
 $ENDCMP
 #

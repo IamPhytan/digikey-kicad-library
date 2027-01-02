@@ -37,7 +37,7 @@ ENDDEF
 DEF LTR-4206E Q 0 40 Y N 1 F N
 F0 "Q" -100 200 60 H V C C N N
 F1 "LTR-4206E" 200 0 60 V V C C N N
-F2 "digikey-footprints:LED_3mm_Radial" 200 200 60 H I L C N N
+F2 "digikey-footprints:LED_3mm_Radial_Black" 200 200 60 H I L C N N
 F3 "http://optoelectronics.liteon.com/upload/download/DS-50-92-0073/R4206E.pdf" 200 300 60 H I L C N N
 F4 "160-1030-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "LTR-4206E" 200 500 60 H I L CNN "MPN"

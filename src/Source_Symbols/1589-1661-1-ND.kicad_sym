@@ -33,7 +33,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Source_Footprints:QFN-10-1EP_3x3mm"
+		(property "Footprint" "digikey-footprints:QFN-10-1EP_3x3mm"
 			(at 11.43 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)

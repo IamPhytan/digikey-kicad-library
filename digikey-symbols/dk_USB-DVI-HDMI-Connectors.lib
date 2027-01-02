@@ -49,6 +49,7 @@ F9 "/product-detail/en/cui-inc/UJ2-MBH-1-SMT-TR/102-4003-1-ND/6187925" 200 900 6
 F10 "CONN RCPT USB2.0 MINI B SMD R/A" 200 1000 60 H I L CNN "Description"
 F11 "CUI Inc." 200 1100 60 H I L CNN "Manufacturer"
 F12 "Active" 200 1200 60 H I L CNN "Status"
+F13 "UX60-MB-5ST" 200 1300 60 H I L CNN "Replaces"
 DRAW
 S -15 -225 -105 -175 0 1 0 F
 S -15 -125 -105 -75 0 1 0 F
@@ -3286,9 +3287,10 @@ F6 "Connectors, Interconnects" 200 600 60 H I L CNN "Category"
 F7 "USB, DVI, HDMI Connectors" 200 700 60 H I L CNN "Family"
 F8 "https://media.digikey.com/pdf/Data%20Sheets/Hirose%20PDFs/UX%20Series.pdf" 200 800 60 H I L CNN "DK_Datasheet_Link"
 F9 "/product-detail/en/hirose-electric-co-ltd/UX60-MB-5ST/H2959CT-ND/597538" 200 900 60 H I L CNN "DK_Detail_Page"
-F10 "CONN RCPT USB2.0 MINI B SMD R/A" 200 1000 60 H I L CNN "Description"
+F10 "CONN RCPT USB2.0 MINI B SMD R/A. Replaced by UJ2-MBH-1-SMT-TR: same pins, different footprint. Works down to -20 C instead of -30 C. Other pads and holes" 200 1000 60 H I L CNN "Description"
 F11 "Hirose Electric Co Ltd" 200 1100 60 H I L CNN "Manufacturer"
 F12 "Obsolete" 200 1200 60 H I L CNN "Status"
+F13 "UJ2-MBH-1-SMT-TR (same pins, different footprint). Works down to -20 C instead of -30 C. Other pads and holes" 200 1300 60 H I L CNN "Replacement"
 DRAW
 S -15 -225 -105 -175 0 1 0 F
 S -15 -125 -105 -75 0 1 0 F

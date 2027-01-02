@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:0603"
+		(property "Footprint" "digikey-footprints:LED_0603_H0.55mm"
 			(at 2.54 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73,7 +73,7 @@
 				)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type outline)
@@ -85,7 +85,7 @@
 				)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type none)
@@ -97,7 +97,7 @@
 				)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type none)
@@ -109,7 +109,7 @@
 				)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type none)
@@ -121,7 +121,7 @@
 				)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type none)
@@ -133,7 +133,7 @@
 				)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
 				)
 				(fill
 					(type none)
@@ -144,14 +144,14 @@
 			(pin passive line
 				(at -5.08 0 0)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -162,14 +162,14 @@
 			(pin passive line
 				(at 2.54 0 180)
 				(length 2.54)
-				(name "~"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)

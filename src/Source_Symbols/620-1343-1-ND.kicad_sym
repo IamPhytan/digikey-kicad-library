@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:VFQFN-28-1EP_5x5mm"
+		(property "Footprint" "digikey-footprints:VFQFN-28-1EP_5x5mm_EP3.15x3.15mm"
 			(at 10.16 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)

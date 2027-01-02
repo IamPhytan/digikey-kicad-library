@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF 1125-1181-ND D 0 40 Y Y 1 F N
 F0 "D" -150 150 60 H V C CNN
 F1 "1125-1181-ND" 0 -100 60 H V C CNN
-F2 "digikey-footprints:LED_3mm_Radial" 175 175 60 H I L CNN
+F2 "digikey-footprints:LED_3mm_Radial_Red" 175 175 60 H I L CNN
 F3 "" 200 300 60 H I L CNN
 DRAW
 P 2 0 1 0 -25 150 -75 100 N

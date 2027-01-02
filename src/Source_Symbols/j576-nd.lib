@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.4
 DEF J576-ND U 0 40 N N 1 F N
 F0 "U" -50 50 50 H V R CNN
 F1 "J576-ND" 50 -100 50 H V L CNN
-F2 "digikey-footprints:Test_Jack_Horiz" 500 300 60 H I L CNN
+F2 "digikey-footprints:Test_Jack_Horiz_Red" 500 300 60 H I L CNN
 F3 "" 0 0 60 H I C CNN
 DRAW
 C 0 0 50 0 1 0 N

@@ -165,6 +165,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "811-2196-5-ND Okami™ OKI-78SR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "OKI-78SR-5_1_5-W36-C_0_1"
 			(rectangle
 				(start 5.08 5.08)

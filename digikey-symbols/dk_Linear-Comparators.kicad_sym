@@ -2151,6 +2151,18 @@
 				(justify left)
 			)
 		)
+		(property "Replaces" "LM339N (onsemi)"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
 		(property "ki_locked" ""
 			(at 0 0 0)
 			(show_name no)
@@ -2161,7 +2173,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "296-6605-5-ND"
+		(property "ki_keywords" "296-6605-5-ND LM339N"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3874,7 +3886,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "IC COMPARATOR QUAD 14-DIP"
+		(property "Description" "IC COMPARATOR QUAD 14-DIP. Replaced by LM339AN: same footprint and pins. From TI. Use it at up to 30 V instead of 36 V"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,6 +3983,18 @@
 			)
 		)
 		(property "Status" "Obsolete NonStock"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Replacement" "LM339AN (same footprint and pins). From TI. Use it at up to 30 V instead of 36 V"
 			(at 5.08 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,6 +5875,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "LT1716CS5#TRMPBFCT-ND Over-The-Top®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "LT1716CS5_TRMPBF_0_1"

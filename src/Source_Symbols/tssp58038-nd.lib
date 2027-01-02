@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.4
 DEF TSSP58038-ND U 0 40 Y Y 1 F N
 F0 "U" -100 250 50 H V L CNN
 F1 "TSSP58038-ND" 0 -250 50 H V C CNN
-F2 "digikey-footprints:TO-92-3_Formed_Leads" 500 300 60 H I L CNN
+F2 "digikey-footprints:TO-92-3_Formed_Leads_TSSP58038" 500 300 60 H I L CNN
 F3 "" -100 0 60 H I C CNN
 DRAW
 A 100 0 100 -899 899 0 1 0 f 100 -100 100 100

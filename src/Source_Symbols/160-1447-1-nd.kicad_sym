@@ -33,7 +33,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:LED_0603"
+		(property "Footprint" "digikey-footprints:LED_0603_H0.55mm"
 			(at 7.62 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)

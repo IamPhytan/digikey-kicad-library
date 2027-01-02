@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:TO-92-3_Formed_Leads"
+		(property "Footprint" "digikey-footprints:TO-92-3_Formed_Leads_TSSP58038"
 			(at 12.7 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -37,7 +37,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "digikey-footprints:Test_Jack_Horiz"
+		(property "Footprint" "digikey-footprints:Test_Jack_Horiz_Red"
 			(at 5.08 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)

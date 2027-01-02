@@ -1896,6 +1896,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "2N7002K-T1-E3CT-ND TrenchFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "2N7002K-T1-E3_0_1"
 			(polyline
 				(pts
@@ -3184,7 +3195,19 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "785-1001-1-ND"
+		(property "Replaces" "IRLML6401TRPBF, IRLML6402TRPBF"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "785-1001-1-ND IRLML6401TRPBF IRLML6402TRPBF"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8019,6 +8042,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "FQP27P06-ND QFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "FQP27P06_0_1"
 			(polyline
 				(pts
@@ -8439,6 +8473,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "FQP30N06L-ND QFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "FQP30N06L_Obsolete_0_1"
@@ -9296,6 +9341,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "IRF540NPBF-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "IRF540NPBF_0_1"
 			(polyline
 				(pts
@@ -9740,6 +9796,17 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "ki_keywords" "IRF9540NPBF-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "IRF9540NPBF_0_1"
@@ -10188,6 +10255,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "IRLB3034PBF-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "IRLB3034PBF_Obsolete_0_1"
 			(polyline
 				(pts
@@ -10634,6 +10712,17 @@
 				(justify left)
 			)
 		)
+		(property "ki_keywords" "IRLB8721PBF-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "IRLB8721PBF_Obsolete_0_1"
 			(polyline
 				(pts
@@ -10972,7 +11061,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "MOSFET N-CH 20V 1.2A SOT-23"
+		(property "Description" "MOSFET N-CH 20V 1.2A SOT-23. Replaced by IRLML6344TRPBF: same footprint and pins. Higher ratings: 30 V, 5 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11078,6 +11167,29 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "Replacement" "IRLML6344TRPBF (same footprint and pins). Higher ratings: 30 V, 5 A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "IRLML2402PBFCT-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "IRLML2402TRPBF_Obsolete_0_1"
@@ -11393,7 +11505,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "MOSFET N-CH 20V 4.2A SOT-23"
+		(property "Description" "MOSFET N-CH 20V 4.2A SOT-23. Replaced by IRLML6344TRPBF: same footprint and pins. Higher ratings: 30 V, 5 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11499,6 +11611,29 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "Replacement" "IRLML6344TRPBF (same footprint and pins). Higher ratings: 30 V, 5 A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "IRLML2502TRPBFCT-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "IRLML2502TRPBF_Obsolete_0_1"
@@ -11923,6 +12058,30 @@
 				(justify left)
 			)
 		)
+		(property "Replaces" "IRLML2402TRPBF, IRLML2502TRPBF"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "IRLML6344TRPBF IRLML2402TRPBF IRLML2502TRPBF"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
 		(symbol "IRLML6344TRPBF_0_1"
 			(polyline
 				(pts
@@ -12237,7 +12396,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "MOSFET P-CH 12V 4.3A SOT-23"
+		(property "Description" "MOSFET P-CH 12V 4.3A SOT-23. Replaced by AO3401A: same footprint and pins. Needs 2.5 V at the gate; the old part also works at 1.8 V"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12343,6 +12502,29 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "Replacement" "AO3401A (same footprint and pins). Needs 2.5 V at the gate; the old part also works at 1.8 V"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "IRLML6401PBFCT-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "IRLML6401TRPBF_Obsolete_0_1"
@@ -12659,7 +12841,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "MOSFET P-CH 20V 3.7A SOT-23"
+		(property "Description" "MOSFET P-CH 20V 3.7A SOT-23. Replaced by AO3401A: same footprint and pins. Higher ratings: 30 V, 4 A"
 			(at 5.08 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12765,6 +12947,29 @@
 					(size 1.524 1.524)
 				)
 				(justify left)
+			)
+		)
+		(property "Replacement" "AO3401A (same footprint and pins). Higher ratings: 30 V, 4 A"
+			(at 5.08 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "IRLML6402PBFCT-ND HEXFET®"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(symbol "IRLML6402TRPBF_Obsolete_0_1"

@@ -30,7 +30,7 @@ ENDDEF
 DEF TSSP58038 U 0 40 Y Y 1 F N
 F0 "U" -100 250 50 H V L C N N
 F1 "TSSP58038" 0 -250 50 H V C C N N
-F2 "digikey-footprints:TO-92-3_Formed_Leads" 200 200 60 H I L C N N
+F2 "digikey-footprints:TO-92-3_Formed_Leads_TSSP58038" 200 200 60 H I L C N N
 F3 "http://www.vishay.com/docs/82479/tssp58038.pdf" 200 300 60 H I L C N N
 F4 "TSSP58038-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "TSSP58038" 200 500 60 H I L CNN "MPN"

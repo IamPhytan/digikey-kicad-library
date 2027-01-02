@@ -6,7 +6,7 @@ EESchema-LIBRARY Version 2.3
 DEF ISO1540DR U 0 0 Y Y 1 F N
 F0 "U" -300 350 60 H V L C N N
 F1 "ISO1540DR" 200 -250 60 H V L C N N
-F2 "digikey-footprints:SOIC-8_W3.9mm" 200 200 60 H I L C N N
+F2 "digikey-footprints:SOIC-8_W3.9mm_Gap4.2mm" 200 200 60 H I L C N N
 F3 "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fiso1540" 200 300 60 H I L C N N
 F4 "296-34871-1-ND" 200 400 60 H I L CNN "Digi-Key_PN"
 F5 "ISO1540DR" 200 500 60 H I L CNN "MPN"

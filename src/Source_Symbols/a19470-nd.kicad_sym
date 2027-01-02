@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.54_Drill1.1mm"
+		(property "Footprint" "digikey-footprints:PinHeader_1x3_P2.54mm_640456-3"
 			(at 7.62 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
